@@ -1,0 +1,66 @@
+---
+import "@/styles/global.css";
+import Nav from "@/components/Nav.astro";
+import Footer from "@/components/Footer.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Octagon·Live — UFC Fight Tracker",
+  description = "Live UFC fight cards, results and countdowns. Fully client-side, no backend.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="top">
+    <!-- Fixed ambient background: grid + radial blood glow + grain -->
+    <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+      <div class="absolute inset-0 bg-radial-fade"></div>
+      <div
+        class="absolute inset-0 bg-grid opacity-[0.5] [background-size:64px_64px] [mask-image:radial-gradient(70%_60%_at_50%_0%,black,transparent)]"
+      >
+      </div>
+      <div
+        class="absolute left-1/2 top-[-10%] h-[480px] w-[820px] -translate-x-1/2 rounded-full bg-blood/20 blur-[140px]"
+      >
+      </div>
+      <!-- Balanced side glows so lighting reads symmetric -->
+      <div
+        class="absolute left-[-8%] top-[45%] h-[340px] w-[340px] rounded-full bg-blood/[0.07] blur-[150px]"
+      >
+      </div>
+      <div
+        class="absolute right-[-8%] top-[45%] h-[340px] w-[340px] rounded-full bg-gold/[0.07] blur-[150px]"
+      >
+      </div>
+    </div>
+
+    <Nav />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,22 @@
+# build output
+dist/
+.output/
+
+# deps
+node_modules/
+
+# astro
+.astro/
+
+# env
+.env
+.env.production
+
+# os
+.DS_Store
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+ufc-tracker-demo.webm

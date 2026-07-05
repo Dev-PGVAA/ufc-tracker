@@ -1,0 +1,77 @@
+---
+const links = [
+  { href: "#next", label: "Next Event" },
+  { href: "#calendar", label: "Calendar" },
+  { href: "#schedule", label: "Schedule" },
+  { href: "#results", label: "Results" },
+];
+---
+
+<header
+  id="site-nav"
+  class="fixed inset-x-0 top-0 z-50 transition-all duration-300"
+  data-nav
+>
+  <div class="container-wide">
+    <div
+      class="mt-4 flex items-center justify-between rounded-full border border-white/5 bg-ink-900/60 px-5 py-3 backdrop-blur-xl"
+      data-nav-bar
+    >
+      <a href="#top" class="group flex items-center gap-2.5">
+        <span
+          class="grid h-8 w-8 place-items-center rounded-lg bg-white shadow-glow transition-transform group-hover:rotate-6"
+        >
+          <span class="font-display text-[11px] leading-none tracking-tighter text-blood">UFC</span>
+        </span>
+        <span class="font-display text-lg tracking-wide">OCTAGON<span class="text-blood">·</span>LIVE</span>
+      </a>
+
+      <nav class="hidden items-center gap-1 md:flex">
+        {
+          links.map((l) => (
+            <a
+              href={l.href}
+              class="rounded-full px-4 py-1.5 text-sm font-medium text-white/60 transition-colors hover:bg-white/5 hover:text-white"
+            >
+              {l.label}
+            </a>
+          ))
+        }
+      </nav>
+
+      <a
+        id="live-link"
+        data-live="false"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="No live event right now"
+        class="group flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-semibold transition-transform data-[live=false]:pointer-events-none data-[live=false]:bg-white/10 data-[live=false]:text-white/40 data-[live=true]:bg-white data-[live=true]:text-ink-950 data-[live=true]:hover:scale-105"
+      >
+        <span class="relative flex h-2 w-2">
+          <span
+            class="absolute inline-flex h-full w-full rounded-full bg-blood opacity-0 group-data-[live=true]:animate-ping group-data-[live=true]:opacity-75"
+          ></span>
+          <span
+            class="relative inline-flex h-2 w-2 rounded-full bg-white/40 group-data-[live=true]:bg-blood"
+          ></span>
+        </span>
+        <span data-live-label>Offline</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Shrink / solidify the nav once the user scrolls past the hero fold.
+  const nav = document.querySelector("[data-nav-bar]");
+  const onScroll = () => {
+    if (!nav) return;
+    if (window.scrollY > 40) {
+      nav.classList.add("!bg-ink-950/85", "shadow-card");
+    } else {
+      nav.classList.remove("!bg-ink-950/85", "shadow-card");
+    }
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+</script>
