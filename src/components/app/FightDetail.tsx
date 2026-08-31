@@ -1,30 +1,13 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import type { Fight, Fighter, MmaEvent } from "@/types";
-import { fetchOdds, type FightOdds } from "@/lib/espn";
+import { toggleFavorite } from "@/lib/favorites";
 import { formatFullDate, formatTime, parseRecord, relativeTime } from "@/lib/format";
+import { useFavorites } from "./useFavorites";
 import { Photo } from "./Photo";
+import { RankBadge } from "./ui";
 
-function useOdds(eventId: string, compId: string) {
-  const [odds, setOdds] = useState<FightOdds | null>(null);
-  const [loading, setLoading] = useState(true);
-  useEffect(() => {
-    let cancelled = false;
-    setLoading(true);
-    fetchOdds(eventId, compId)
-      .then((o) => !cancelled && setOdds(o))
-      .finally(() => !cancelled && setLoading(false));
-    return () => {
-      cancelled = true;
-    };
-  }, [eventId, compId]);
-  return { odds, loading };
-}
-
-function fmtMoneyline(v?: number): string | null {
-  if (typeof v !== "number") return null;
-  return v > 0 ? `+${v}` : `${v}`;
-}
+const UNANNOUNCED = new Set(["TBA", "TBD"]);
 
 function TaleRow({
   a,
@@ -60,6 +43,27 @@ function TaleRow({
   );
 }
 
+function FollowButton({ name }: { name: string }) {
+  const following = useFavorites().has(name);
+  if (UNANNOUNCED.has(name.toUpperCase())) return null;
+  return (
+    <button
+      onClick={() => toggleFavorite(name)}
+      aria-pressed={following}
+      className={`mt-2 inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider transition-colors ${
+        following
+          ? "border-gold/40 bg-gold/15 text-gold"
+          : "border-white/10 text-white/40 hover:border-gold/30 hover:text-gold"
+      }`}
+    >
+      <svg viewBox="0 0 24 24" className="h-3 w-3" fill={following ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2">
+        <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z" strokeLinejoin="round" />
+      </svg>
+      {following ? "Following" : "Follow"}
+    </button>
+  );
+}
+
 function Corner({
   fighter,
   corner,
@@ -85,9 +89,21 @@ function Corner({
       >
         {fighter.name}
       </h3>
-      <p className="mt-1 text-xs text-white/45">{fighter.record ?? "—"}</p>
+      <div className="mt-1.5 flex items-center justify-center gap-1.5">
+        <RankBadge rank={fighter.rank} />
+        {fighter.record && (
+          <span className="text-xs text-white/45">{fighter.record}</span>
+        )}
+        {!fighter.rank && !fighter.record && (
+          <span className="text-xs text-white/45">—</span>
+        )}
+      </div>
+      <FollowButton name={fighter.name} />
       {won && (
-        <span className="mt-2 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[10px] font-bold uppercase text-emerald-400">
+        <span className="mt-2 inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-gradient-to-r from-emerald-500/25 to-emerald-500/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300 shadow-[0_0_18px_-4px_rgba(52,211,153,0.5)]">
+          <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden>
+            <path d="m5 13 4 4L19 7" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
           Winner
         </span>
       )}
@@ -137,6 +153,9 @@ function WinBar({
 }
 
 function WinRate({ a, b }: { a: Fighter; b: Fighter }) {
+  // Only meaningful when at least one career record is known (the UFC feed
+  // has no records, so this section usually shows for RAF/cached data only).
+  if (!parseRecord(a.record) && !parseRecord(b.record)) return null;
   return (
     <section>
       <h4 className="mb-2 text-center text-[10px] font-bold uppercase tracking-[0.25em] text-white/40">
@@ -161,7 +180,6 @@ export function FightDetail({
 }) {
   const [a, b] = fight.fighters;
   const finished = fight.state === "post";
-  const { odds, loading: oddsLoading } = useOdds(event.id, fight.id);
 
   // Esc to close + lock background scroll while open.
   useEffect(() => {
@@ -179,9 +197,7 @@ export function FightDetail({
     .filter(Boolean)
     .join(" · ");
 
-  const mlA = fmtMoneyline(odds?.moneylineA);
-  const mlB = fmtMoneyline(odds?.moneylineB);
-  const hasOdds = Boolean(odds && (odds.details || mlA || mlB));
+  const hasOdds = Boolean(a.odds || b.odds);
 
   return (
     <motion.div
@@ -212,7 +228,10 @@ export function FightDetail({
                 {fight.rounds} rounds
               </span>
               {fight.isMain && (
-                <span className="rounded-full bg-blood px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white">
+                <span className="inline-flex items-center gap-1 rounded-full border border-white/20 bg-gradient-to-r from-blood-deep via-blood to-blood-bright px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-glow">
+                  <svg viewBox="0 0 24 24" className="h-2.5 w-2.5" fill="currentColor" aria-hidden>
+                    <path d="M12 2 9.1 8.6 2 9.2l5.5 4.8L5.8 21 12 17.3 18.2 21l-1.7-7 5.5-4.8-7.1-.6L12 2Z" />
+                  </svg>
                   Main Event
                 </span>
               )}
@@ -260,11 +279,16 @@ export function FightDetail({
               Tale of the Tape
             </h4>
             <div className="divide-y divide-white/[0.04] rounded-xl border border-white/5 bg-white/[0.02] px-4">
-              <TaleRow
-                a={a.record ?? ""}
-                label="Record"
-                b={b.record ?? ""}
-              />
+              {(a.rank || b.rank) && (
+                <TaleRow
+                  a={a.rank?.toUpperCase() === "C" ? "Champion" : a.rank ?? ""}
+                  label="Rank"
+                  b={b.rank?.toUpperCase() === "C" ? "Champion" : b.rank ?? ""}
+                />
+              )}
+              {(a.record || b.record) && (
+                <TaleRow a={a.record ?? ""} label="Record" b={b.record ?? ""} />
+              )}
               <TaleRow a={a.country ?? ""} label="Country" b={b.country ?? ""} />
               <TaleRow
                 a={finished ? (a.winner ? "Win" : "Loss") : "—"}
@@ -278,42 +302,26 @@ export function FightDetail({
           {/* Win rate (computed from career records) */}
           <WinRate a={a} b={b} />
 
-          {/* Betting odds — only when the feed actually has them */}
-          {(hasOdds || oddsLoading) && (
+          {/* Betting odds — parsed off the event page when listed */}
+          {hasOdds && (
             <section>
-              <h4 className="mb-2 flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.25em] text-white/40">
-                <span>Betting Odds</span>
-                {odds?.provider && (
-                  <span className="font-medium normal-case tracking-normal text-white/30">
-                    {odds.provider}
-                  </span>
-                )}
+              <h4 className="mb-2 text-[10px] font-bold uppercase tracking-[0.25em] text-white/40">
+                Betting Odds
               </h4>
-              {hasOdds ? (
-                <div className="grid grid-cols-2 gap-3">
-                  <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 text-center">
-                    <p className="truncate text-xs text-white/50">{a.shortName}</p>
-                    <p className="mt-1 font-display text-2xl text-blood-bright">
-                      {mlA ?? "—"}
-                    </p>
-                  </div>
-                  <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 text-center">
-                    <p className="truncate text-xs text-white/50">{b.shortName}</p>
-                    <p className="mt-1 font-display text-2xl text-sky-400">
-                      {mlB ?? "—"}
-                    </p>
-                  </div>
-                  {odds?.details && (
-                    <p className="col-span-2 text-center text-xs text-white/40">
-                      {odds.details}
-                    </p>
-                  )}
+              <div className="grid grid-cols-2 gap-3">
+                <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 text-center">
+                  <p className="truncate text-xs text-white/50">{a.shortName}</p>
+                  <p className="mt-1 font-display text-2xl text-blood-bright">
+                    {a.odds ?? "—"}
+                  </p>
                 </div>
-              ) : (
-                <div className="rounded-xl border border-dashed border-white/10 bg-white/[0.01] px-4 py-3 text-center text-xs text-white/35">
-                  Checking the books…
+                <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 text-center">
+                  <p className="truncate text-xs text-white/50">{b.shortName}</p>
+                  <p className="mt-1 font-display text-2xl text-sky-400">
+                    {b.odds ?? "—"}
+                  </p>
                 </div>
-              )}
+              </div>
             </section>
           )}
 

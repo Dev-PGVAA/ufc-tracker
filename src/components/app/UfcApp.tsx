@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import type { MmaEvent } from "@/types";
+import type { League } from "@/lib/leagues";
 import { useEvents, splitEvents } from "./useEvents";
 import { Hero } from "./Hero";
 import { StatsBand } from "./StatsBand";
@@ -51,10 +52,8 @@ function ErrorState({ message, onRetry }: { message: string; onRetry: () => void
   );
 }
 
-const UFC_EVENTS_URL = "https://www.ufc.com/events";
-
-export default function UfcApp() {
-  const { status, events, stale, error, reload } = useEvents();
+export default function UfcApp({ league }: { league: League }) {
+  const { status, events, stale, error, reload } = useEvents(league.load);
   const [scheduleSel, setScheduleSel] = useState<string>();
   const [resultsSel, setResultsSel] = useState<string>();
 
@@ -80,7 +79,7 @@ export default function UfcApp() {
     const liveEvent = events.find((e) => e.state === "in");
     if (liveEvent) {
       el.dataset.live = "true";
-      el.href = liveEvent.url || UFC_EVENTS_URL;
+      el.href = liveEvent.url || league.eventsUrl;
       el.title = `Watch ${liveEvent.shortName}`;
       if (label) label.textContent = "Live";
     } else {
@@ -89,7 +88,7 @@ export default function UfcApp() {
       el.title = "No live event right now";
       if (label) label.textContent = "Offline";
     }
-  }, [events]);
+  }, [events, league]);
 
   if (status === "loading") return <Skeleton />;
   if (status === "error") {

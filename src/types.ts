@@ -15,6 +15,10 @@ export interface Fighter {
   photo?: string;
   /** Career record, e.g. "19-3-0". */
   record?: string;
+  /** Divisional rank as shown on ufc.com: "#3" or "C" for the champion. */
+  rank?: string;
+  /** Moneyline odds string as listed, e.g. "-245" or "+200". */
+  odds?: string;
   winner: boolean;
 }
 
@@ -49,7 +53,14 @@ export interface MmaEvent {
   state: FightState;
   venue?: EventVenue;
   broadcast?: string;
-  /** External event page (ESPN fightcenter), used for the live link. */
+  /** External event page (promotion site), used for the live link. */
   url?: string;
   fights: Fight[];
+}
+
+/** Result contract shared by every league loader. */
+export interface LoadResult {
+  events: MmaEvent[];
+  /** True when served from cache/snapshot because the live source failed. */
+  stale: boolean;
 }

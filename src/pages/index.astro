@@ -1,9 +1,11 @@
 ---
 import Base from "@/layouts/Base.astro";
-import UfcApp from "@/components/app/UfcApp.tsx";
+import AppShell from "@/components/app/AppShell.tsx";
 ---
 
 <Base>
-  <!-- Interactive, data-driven core (client-side only) -->
-  <UfcApp client:load />
+  <!-- Interactive, data-driven core. client:only skips build-time SSR of the
+       island: the initial league comes from localStorage, so server markup
+       would mismatch and React hydration would leave stale tab styling. -->
+  <AppShell client:only="react" />
 </Base>

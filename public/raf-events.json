@@ -1,0 +1,3659 @@
+[
+  {
+    "id": "raf01",
+    "name": "RAF01 | Nickal Vs Cardenas",
+    "shortName": "RAF01",
+    "date": "2025-08-29T20:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf01",
+    "venue": {
+      "city": "Cleveland, OH"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf01-0",
+        "weightClass": "LIGHT HEAVYWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Bo Nickal",
+            "shortName": "Nickal",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bc8_69cda22aa66103f5d3923b20_69b30ded382382664ceed4c5_Nickal_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Jacob Cardenas",
+            "shortName": "Cardenas",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea37_69ce7bf7ec75ddad91052822_69b30e7836502c21b3d4090e_Cardenas_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-1",
+        "weightClass": "HEAVYWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Wyatt Hendrickson",
+            "shortName": "Hendrickson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c1a_69b0ac1bf706f13c551a556c_Hendrickson_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Mostafa Elders",
+            "shortName": "Elders",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045db_69cf17e56f34ad572e7ded2e_69b334881a2266adf68cb279_frfr51.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe922_69cf11347dcbde1fcdcc4dfc_69b30f5bd80d2b17cd5e6ea7_Elders_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-2",
+        "weightClass": "CRUISERWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Dake",
+            "shortName": "Dake",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c722_Frame-2095585060.webp",
+            "winner": true
+          },
+          {
+            "name": "Dean Hamiti",
+            "shortName": "Hamiti",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeae7_69cdaa30a4bfddeb79b44068_69b0aedd42313b83c6b50e40_Hamiti_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-3",
+        "weightClass": "FEATHERWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Real Woods",
+            "shortName": "Woods",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed71_69f2503c63626cf60e7a89b5_Woods_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Darrion Caldwell",
+            "shortName": "Caldwell",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b408_69cda97022436d78c2720827_69b0af5fa62fa4d5c2905785_Caldwell_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-4",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Sarah Hildebrandt",
+            "shortName": "Hildebrandt",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa775_69cf14310b30bff524770420_6920aad1dd96ece37b4dc4c0_Hildebrandt_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Zeltzin Hernandez Guerra",
+            "shortName": "Guerra",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeaf0_68d13e5d7518a1a0269d5386_Hernandez_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-5",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Evan Wick",
+            "shortName": "Wick",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be1a_69cdaaf55852eb3275209964_69b09aab37a5f3b99f39a545_Wick_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Jason Nolf",
+            "shortName": "Nolf",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-6",
+        "weightClass": "LIGHTWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lance Palmer",
+            "shortName": "Palmer",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be20_69cee96d529255b3b6b45072_69b0ab444a6bc5391b8f6a4b_Palmer_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Austin Gomez",
+            "shortName": "Gomez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe917_69cd1685f9b72c085fd37a8e_69b311119bec57d4d70afa7b_Gomez_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-7",
+        "weightClass": "LIGHTWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Yianni Diakomihalis",
+            "shortName": "Diakomihalis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b40b_692e2e6a98bc2530e4df62b4_YianniD_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Bajrang Punia",
+            "shortName": "Punia",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045eb_69cf17c742806ef027dd46b7_69b3604fe1e7445e99552203_download-(16)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c90299d386c5f1035c_69cd16fa2122c7692a390122_69b311c4a2a4f7fe318ff533_Punia_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-8",
+        "weightClass": "BantamWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Nathan Tomasello",
+            "shortName": "Tomasello",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05bf1_69cf1266f458e81da0c76913_69b0a99a233d1fdb97cddda7_Tomasello_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Matt Ramos",
+            "shortName": "Ramos",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a3d_69cf178f4e6a2fbe790ffdfd_69b3609d15b43fd704852637_download-(16)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be04_69ceeb6bf41ed24a1352e041_69b3127c44d9b8ad20bfc232_Ramos_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf01-9",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2025-08-29T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Alejandra Rivera",
+            "shortName": "Rivera",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bc5_69cd096136c0fed9de5b3179_69b31cb444193f9dd4aa7c9b_Rivera_PNG1-(1).webp",
+            "winner": true
+          },
+          {
+            "name": "Holly Holm",
+            "shortName": "Holm",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd908b_69ce7bc2558c81b0a3b64913_69b31e9ee3698bd690d5b8a5_Holm.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf02",
+    "name": "RAF02 | Dake Vs Makoev",
+    "shortName": "RAF02",
+    "date": "2025-10-25T19:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf02",
+    "venue": {
+      "city": "Penn State University, PA"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf02-0",
+        "weightClass": "CRUISERWEIGHT",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Dake",
+            "shortName": "Dake",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c722_Frame-2095585060.webp",
+            "winner": true
+          },
+          {
+            "name": "Boris Makoev",
+            "shortName": "Makoev",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b80_69cf176460c3b50b22ea0f03_69b33b170fc857df5ae6e896_download-(6)-125.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a58_69cda2ec1466c2ba12ee964e_69b31a2a4a090da78892dd23_Boris_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-1",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Helen Maroulis",
+            "shortName": "Maroulis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c2e_69ce7b667e5fa78317f4fca1_69b3193144193f9dd4a9cfd0_Maroulis_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Samantha Stewart",
+            "shortName": "Stewart",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b77_69cf184c22fc6918bbb01c58_69b33a209ff5899ba6258e5c_Flag_of_Canada.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05beb_69cf13fb3643368b8b72dd79_69b3199baac692acc694b314_Stewart_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-2",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Nathan Tomasello",
+            "shortName": "Tomasello",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05bf1_69cf1266f458e81da0c76913_69b0a99a233d1fdb97cddda7_Tomasello_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Matt Ramos",
+            "shortName": "Ramos",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a3d_69cf178f4e6a2fbe790ffdfd_69b3609d15b43fd704852637_download-(16)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be04_69ceeb6bf41ed24a1352e041_69b3127c44d9b8ad20bfc232_Ramos_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-3",
+        "weightClass": "WELTERWEIGHT",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "David Carr",
+            "shortName": "Carr",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c24_69cda9aea1f08a070ef363cc_692b6635f1b4143c20bce07f_Carr-500x500.webp",
+            "winner": true
+          },
+          {
+            "name": "Amr Reda",
+            "shortName": "Reda",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045db_69cf17e56f34ad572e7ded2e_69b334881a2266adf68cb279_frfr51.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c1d_69cd0afffedca696b2cb2caa_69b318ac54dd0df06da773b3_AmrRedaHussen_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-4",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Pat Downey",
+            "shortName": "Downey",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe16_69cf12f6596ef9874eea6ef7_6904039bbd25e6ca6d60e7e9_Downey_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Jake Varner",
+            "shortName": "Varner",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aead8_69ce7c224e30af051330a5da_69b3182940d4a79cabd1c87f_Varner_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-5",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Carter Starocci",
+            "shortName": "Starocci",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea3d_69cda417b7fb43ddee0eb4a2_69b317a94dbb548471b37c20_Carter_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Nate Jackson",
+            "shortName": "Jackson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b3ee_69cf11e8c09afabd395d1c30_69b0aae54378eed0dc8e9dbf_NATE_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-6",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Mugzy",
+            "shortName": "Mugzy",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe928_69cf118805e76d0cb6aa04a1_69b0a64b386620e60b788f28_Keelon_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Cayden Henschel",
+            "shortName": "Henschel",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be07_69cda5006e6452bd5a57ea0e_69039701e3d4b7bb1d5a4276_Henschel_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-7",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Mason Parris",
+            "shortName": "Parris",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c90299d386c5f10352_69ceeb2b89965179d15461b8_6913d586cd99e54986b158d7_Parris_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Alexandr Romanov",
+            "shortName": "Romanov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a45_69cf179f1e0f67d901003610_69b3601f130967490f71963a_download-(15)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582ffde7744b33b38a62_69cea8411e9a0e6b543c2ffd_Romanov_PNG1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-8",
+        "weightClass": "WELTERWEIGHT",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "James Green",
+            "shortName": "Green",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa75b_69ce7c68b78a00659479b088_69b313b53e27138428f50eff_Green_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Tajmuraz Salkazanov",
+            "shortName": "Salkazanov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b80_69cf176460c3b50b22ea0f03_69b33b170fc857df5ae6e896_download-(6)-125.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd907d_6980ef3a2af21c482e5002dc_Salkazanov_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf02-9",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2025-10-25T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Austin Desanto",
+            "shortName": "Desanto",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a55_69cd165e5750d225478b8bfa_69b0a95265954c204edcbd41_Desanto_PNG.webp",
+            "winner": true
+          },
+          {
+            "name": "Nico Megaludis",
+            "shortName": "Megaludis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801b1_69cf12948fc534c1b80e21db_69b3132be10bf19c3b53b367_Megaludis_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf03",
+    "name": "RAF03 | Mendes Vs Chandler",
+    "shortName": "RAF03",
+    "date": "2025-11-29T21:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf03",
+    "venue": {
+      "city": "Chicago, IL"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf03-0",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Chad Mendes",
+            "shortName": "Mendes",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10337_69cda5428fb95d1d077f71e1_697262cf112c30a175ff7440_Mendes_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Michael Chandler",
+            "shortName": "Chandler",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd9097_69cf1013eb99d6e2c9dcfd06_69b31b557889586777037338_Chandler_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-1",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kennedy Blades",
+            "shortName": "Blades",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa772_69cee15850d56633eae82fa2_69b31c12084e9422b5af7776_Blades_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Alejandra Rivera",
+            "shortName": "Rivera",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bc5_69cd096136c0fed9de5b3179_69b31cb444193f9dd4aa7c9b_Rivera_PNG1-(1).webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-2",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Akhmed Tazhudinov",
+            "shortName": "Tazhudinov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4b_69cf185dc67c0fca2d783bc1_69b332c4d6b6782f188deb39_Flag_of_Bahrain.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea34_69cd08c0e04af45d37a7dd30_6984eb2d741e71180ecd303a_taz2.webp",
+            "winner": true
+          },
+          {
+            "name": "Anthony Cassioppi",
+            "shortName": "Cassioppi",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa762_69cd15fac1d0e57ad04200ac_69b320c52946edef60cd5bc9_Cassioppi_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-3",
+        "weightClass": "BANTAMWEIGHT",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Spencer Lee",
+            "shortName": "Lee",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88178_69cf14e3f4addbf82f44a4ca_69b32175fa76347f3d8164ef_Lee_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Andrii Yatsenko",
+            "shortName": "Yatsenko",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4e_69cf1759546ac164350f7efb_69b35fd4afa5ac302c2cdab0_download-(14)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd90a5_69cd1570df18a395b30543de_69b321908babcd37e75e470b_YATSENKO_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-4",
+        "weightClass": "LIGHTWEIGHT",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Austin O'Connor",
+            "shortName": "O'Connor",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bbb_69cd16b8c294945d09e550a2_69b32275657609e25ffe52f6_O-Connor_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Austin Gomez",
+            "shortName": "Gomez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe917_69cd1685f9b72c085fd37a8e_69b311119bec57d4d70afa7b_Gomez_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-5",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Real Woods",
+            "shortName": "Woods",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed71_69f2503c63626cf60e7a89b5_Woods_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Jordan Oliver",
+            "shortName": "Oliver",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05c13_69b0a4febf1f38f01d4aa97c_OLIVER_PNG1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-6",
+        "weightClass": "WELTERWEIGHT",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Clay Guida",
+            "shortName": "Guida",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a7f_69cda578ed4b53773ff0e373_69b0a5a30ab061529cb6b901_Guida_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Cayden Henschel",
+            "shortName": "Henschel",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be07_69cda5006e6452bd5a57ea0e_69039701e3d4b7bb1d5a4276_Henschel_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-7",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Joaquin Buckley",
+            "shortName": "Buckley",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd9074_69ce7d2599931e6cebf010ed_69b3237536ace5ddf7f76349_Buckley_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Pat Downey",
+            "shortName": "Downey",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe16_69cf12f6596ef9874eea6ef7_6904039bbd25e6ca6d60e7e9_Downey_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-8",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Bella Mir",
+            "shortName": "Mir",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a67_69cda155d541e936dd0ee5f3_69b32c7aa0707322e8e853db_MirPNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Alexis Gomez",
+            "shortName": "Gomez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe90e_69cd0a45e06a09f5cf7999d7_69b32c3794e3d379eafbb4c5_AGomez_PNG1-(1).webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf03-9",
+        "weightClass": "FEATHERWEIGHT",
+        "state": "post",
+        "date": "2025-11-29T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Bo Bassett",
+            "shortName": "Bassett",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa765_69cda1f4fc0e41ae7de1dc14_6949a3e570e2df65ac1a77cd_Bassett_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Darrion Caldwell",
+            "shortName": "Caldwell",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b408_69cda97022436d78c2720827_69b0af5fa62fa4d5c2905785_Caldwell_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf04",
+    "name": "RAF04 | Hendrickson vs Parris",
+    "shortName": "RAF04",
+    "date": "2025-12-20T19:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf04",
+    "venue": {
+      "city": "Fishers, IN"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf04-0",
+        "weightClass": "HEAVYWEIGHT",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Wyatt Hendrickson",
+            "shortName": "Hendrickson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c1a_69b0ac1bf706f13c551a556c_Hendrickson_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Mason Parris",
+            "shortName": "Parris",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c90299d386c5f10352_69ceeb2b89965179d15461b8_6913d586cd99e54986b158d7_Parris_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-1",
+        "weightClass": "LIGHT HEAVYWEIGHT",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Pat Downey",
+            "shortName": "Downey",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe16_69cf12f6596ef9874eea6ef7_6904039bbd25e6ca6d60e7e9_Downey_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Yoel Romero",
+            "shortName": "Romero",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a51_69cf182a54abf615015849c8_Flag_of_Cuba.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea49_69b0a77000daef69468f90c3_Romero_Png1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-2",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "David Carr",
+            "shortName": "Carr",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c24_69cda9aea1f08a070ef363cc_692b6635f1b4143c20bce07f_Carr-500x500.webp",
+            "winner": true
+          },
+          {
+            "name": "Belal Muhammad",
+            "shortName": "Muhammad",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045d8_69cf1797faf5d697e5b45b3a_69b35e9977217ae25ef98b37_download-(9)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a6a_69cda0e223cd5c0099743488_69b0ace3215c51e0b23a3a50_Belal_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-3",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kennedy Blades",
+            "shortName": "Blades",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa772_69cee15850d56633eae82fa2_69b31c12084e9422b5af7776_Blades_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Alara Boyd",
+            "shortName": "Boyd",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b3cc_69cd091edfb1003b2771c4b7_69b0adad2efe63073a5dec4b_Boyd_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-4",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kadik",
+            "shortName": "Kadik",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e7_69cf1856bb49d018e033d88f_69b35f5ec984dcf7ca938aab_download-(12)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10340_69cee0ec5ed3c193ed0c2470_6949981fa92a5b2b14dad17f_Kadik_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Dustin Plott",
+            "shortName": "Plott",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b3f1_69cdaab89b9304fe85e7ecbc_69b0ae373dfc1f6df19aeb8e_Plott_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-5",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Evan Wick",
+            "shortName": "Wick",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be1a_69cdaaf55852eb3275209964_69b09aab37a5f3b99f39a545_Wick_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Dean Hamiti",
+            "shortName": "Hamiti",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeae7_69cdaa30a4bfddeb79b44068_69b0aedd42313b83c6b50e40_Hamiti_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-6",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zahid Valencia",
+            "shortName": "Valencia",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bd1_69499660b322167ab7184194_Valencia_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Parker Keckeisen",
+            "shortName": "Keckeisen",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88183_69cf12c537b15734c442c6eb_6983084ba7674d32564c3e42_Keckeisen_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-7",
+        "weightClass": "LIGHT HEAVYWEIGHT",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jacob Cardenas",
+            "shortName": "Cardenas",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea37_69ce7bf7ec75ddad91052822_69b30e7836502c21b3d4090e_Cardenas_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Trent Hidlay",
+            "shortName": "Hidlay",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be11_69b08d8a73348e15caae1998_Hidlay_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf04-8",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2025-12-20T19:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jason Nolf",
+            "shortName": "Nolf",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Andy Varela",
+            "shortName": "Varela",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec8817d_69cd15a024a9d26f0583e0f8_69b31acfcc4161e3a99b58f3_Varela_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf05",
+    "name": "RAF05 | Covington vs Rockhold",
+    "shortName": "RAF05",
+    "date": "2026-01-10T20:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf05",
+    "venue": {
+      "city": "Miami, FL"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf05-0",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Colby Covington",
+            "shortName": "Covington",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858aa0299d386c5f0ed55_69cda88267f4eabc7839fb3b_69b08ca4a29c76a8ee71f293_Covington_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Luke Rockhold",
+            "shortName": "Rockhold",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe934_69ceea28a222a13e2f863ab6_69b0a6b62ce40eafe58ce48d_Rockhold_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-1",
+        "weightClass": "LIGHT HEAVYWEIGHT",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Yoel Romero",
+            "shortName": "Romero",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a51_69cf182a54abf615015849c8_Flag_of_Cuba.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea49_69b0a77000daef69468f90c3_Romero_Png1.webp",
+            "winner": false
+          },
+          {
+            "name": "Stephen Buchanan",
+            "shortName": "Buchanan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd90a2_6979068253c37134ea2acf2a_Buchanan.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-2",
+        "weightClass": "CRUISERWEIGHT",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Dake",
+            "shortName": "Dake",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c722_Frame-2095585060.webp",
+            "winner": true
+          },
+          {
+            "name": "Kadik",
+            "shortName": "Kadik",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e7_69cf1856bb49d018e033d88f_69b35f5ec984dcf7ca938aab_download-(12)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10340_69cee0ec5ed3c193ed0c2470_6949981fa92a5b2b14dad17f_Kadik_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-3",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jordan Oliver",
+            "shortName": "Oliver",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05c13_69b0a4febf1f38f01d4aa97c_OLIVER_PNG1.png",
+            "winner": true
+          },
+          {
+            "name": "Real Woods",
+            "shortName": "Woods",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed71_69f2503c63626cf60e7a89b5_Woods_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-4",
+        "weightClass": "BANTAMWEIGHT",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Nathan Tomasello",
+            "shortName": "Tomasello",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05bf1_69cf1266f458e81da0c76913_69b0a99a233d1fdb97cddda7_Tomasello_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Austin Desanto",
+            "shortName": "Desanto",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a55_69cd165e5750d225478b8bfa_69b0a95265954c204edcbd41_Desanto_PNG.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-5",
+        "weightClass": "FEATHERWEIGHT",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Pat Lugo",
+            "shortName": "Lugo",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dd7509ec6f78fc8a2f_69cf17a79d36c545dbf1ba53_69b3337d86f1e3643d3de7fa_download-(2).webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858aa0299d386c5f0ed4e_69cf132f9bfe4ba1c85fe9d1_69b0aa19a2c09d5225017939_Lugo.webp",
+            "winner": true
+          },
+          {
+            "name": "Johnni DiJulius",
+            "shortName": "DiJulius",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05bf4_69ce7d66f09da3aba3b5ed15_69935a7ae26de03cae5afe37_DiJulius.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-6",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Mugzy",
+            "shortName": "Mugzy",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe928_69cf118805e76d0cb6aa04a1_69b0a64b386620e60b788f28_Keelon_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Georgio Poullas",
+            "shortName": "Poullas",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be17_69ce7afb539557f28697999c_697b90373cad104f57d6b923_Georgio_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-7",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zahid Valencia",
+            "shortName": "Valencia",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bd1_69499660b322167ab7184194_Valencia_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Nate Jackson",
+            "shortName": "Jackson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b3ee_69cf11e8c09afabd395d1c30_69b0aae54378eed0dc8e9dbf_NATE_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-8",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lance Palmer",
+            "shortName": "Palmer",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be20_69cee96d529255b3b6b45072_69b0ab444a6bc5391b8f6a4b_Palmer_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-9",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Bo Bassett",
+            "shortName": "Bassett",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa765_69cda1f4fc0e41ae7de1dc14_6949a3e570e2df65ac1a77cd_Bassett_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Cayden Henschel",
+            "shortName": "Henschel",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be07_69cda5006e6452bd5a57ea0e_69039701e3d4b7bb1d5a4276_Henschel_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf05-10",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-01-10T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Mostafa Elders",
+            "shortName": "Elders",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045db_69cf17e56f34ad572e7ded2e_69b334881a2266adf68cb279_frfr51.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe922_69cf11347dcbde1fcdcc4dfc_69b30f5bd80d2b17cd5e6ea7_Elders_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Steve Mocco",
+            "shortName": "Mocco",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe38_694ee10a6b65b0b5ad04d6a3_Mocco.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf06",
+    "name": "RAF06 | Cejudo vs Faber",
+    "shortName": "RAF06",
+    "date": "2026-02-28T21:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf06",
+    "venue": {
+      "city": "Tempe, AZ"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf06-0",
+        "weightClass": "LIGHTweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Henry Cejudo",
+            "shortName": "Cejudo",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeaea_69ce7b988515fa4e2c611b0c_69a51bcac60903686b1eba0d_Cejudo.webp",
+            "winner": true
+          },
+          {
+            "name": "Urijah Faber",
+            "shortName": "Faber",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe28_69b08fa001c6d3c9fc8b033f_Faber.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-1",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Georgio Poullas",
+            "shortName": "Poullas",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be17_69ce7afb539557f28697999c_697b90373cad104f57d6b923_Georgio_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-2",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "David Carr",
+            "shortName": "Carr",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c24_69cda9aea1f08a070ef363cc_692b6635f1b4143c20bce07f_Carr-500x500.webp",
+            "winner": true
+          },
+          {
+            "name": "Bubba Jenkins",
+            "shortName": "Jenkins",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10331_69cda3807df31d609e234639_69b08f50b86c7483c2dc2860_Bubba.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-3",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Andrew Alirez",
+            "shortName": "Alirez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801bd_69cd153e071e4a312a955249_69b0905313951d465fa0da3f_Alirez.webp",
+            "winner": true
+          },
+          {
+            "name": "Bryce Meredith",
+            "shortName": "Meredith",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c725_69cda3308e254c65b579ef2c_695715b1580311d2f5a6e570_Merideth.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-4",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Stephen Buchanan",
+            "shortName": "Buchanan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd90a2_6979068253c37134ea2acf2a_Buchanan.webp",
+            "winner": false
+          },
+          {
+            "name": "Givi Matcharashvili",
+            "shortName": "Matcharashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe1c_69ce7b3d6b8ae21fc5d1bd83_69b098186a21229d6c14f5dc_Matcharashvili.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-5",
+        "weightClass": "LIGHTWEIGHT",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lucia Yepez",
+            "shortName": "Yepez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045f2_69cf17eec42e73d0f5f3d51a_69b33b874d53d535a2653966_Flag_of_Ecuador.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582dfde7744b33b38a3a_69cee9f2b16424db5bfed238_69b098944217161ad9cbdf48_Guzman.webp",
+            "winner": true
+          },
+          {
+            "name": "Everest Leydecker",
+            "shortName": "Leydecker",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05be2_69ce7a6cbef1d75327db4c61_69b099175a5742bd6e31178f_Leydecker.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-6",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Tajmuraz Salkazanov",
+            "shortName": "Salkazanov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b80_69cf176460c3b50b22ea0f03_69b33b170fc857df5ae6e896_download-(6)-125.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd907d_6980ef3a2af21c482e5002dc_Salkazanov_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Keegan O'toole",
+            "shortName": "O'toole",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa74f_69cee12785fb8a375cbb7a66_69b099a65a5742bd6e3126f2_o-toole.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-7",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kadik",
+            "shortName": "Kadik",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e7_69cf1856bb49d018e033d88f_69b35f5ec984dcf7ca938aab_download-(12)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10340_69cee0ec5ed3c193ed0c2470_6949981fa92a5b2b14dad17f_Kadik_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Evan Wick",
+            "shortName": "Wick",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be1a_69cdaaf55852eb3275209964_69b09aab37a5f3b99f39a545_Wick_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-8",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zahid Valencia",
+            "shortName": "Valencia",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bd1_69499660b322167ab7184194_Valencia_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Mahmoud Sebie",
+            "shortName": "Sebie",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045db_69cf17e56f34ad572e7ded2e_69b334881a2266adf68cb279_frfr51.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe32_69ceea68a4f01e46f3d1818c_69b09bddf9c8395555009255_Sebie.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-9",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Aljamain Sterling",
+            "shortName": "Sterling",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeadb_69cd0ac0e378f96d4e120c9b_69b0a09a4a298091c9a1b86f_Sterling.webp",
+            "winner": true
+          },
+          {
+            "name": "Benson Henderson",
+            "shortName": "Henderson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be14_69cda1b6c8f013b3571c9780_69b0a1594b0d2e2300e0680f_Henderson.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-10",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jordan Oliver",
+            "shortName": "Oliver",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05c13_69b0a4febf1f38f01d4aa97c_OLIVER_PNG1.png",
+            "winner": true
+          },
+          {
+            "name": "Beau Bartlett",
+            "shortName": "Bartlett",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea4f_69cda053000cc1ff7ec2a234_69b0a45fe3891adb3d29b316_Bartlett.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf06-11",
+        "weightClass": "WELTERWEIGHT",
+        "state": "post",
+        "date": "2026-02-28T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Clay Guida",
+            "shortName": "Guida",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a7f_69cda578ed4b53773ff0e373_69b0a5a30ab061529cb6b901_Guida_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Mugzy",
+            "shortName": "Mugzy",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe928_69cf118805e76d0cb6aa04a1_69b0a64b386620e60b788f28_Keelon_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf07",
+    "name": "RAF07 | Tsarukyan vs Poullas",
+    "shortName": "RAF07",
+    "date": "2026-03-28T20:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf07",
+    "venue": {
+      "city": "Tampa, FL"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf07-0",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Georgio Poullas",
+            "shortName": "Poullas",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be17_69ce7afb539557f28697999c_697b90373cad104f57d6b923_Georgio_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-1",
+        "weightClass": "MIDDLEWEIGHT",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Colby Covington",
+            "shortName": "Covington",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858aa0299d386c5f0ed55_69cda88267f4eabc7839fb3b_69b08ca4a29c76a8ee71f293_Covington_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Dillon Danis",
+            "shortName": "Danis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa755_69cdaa725852eb3275209102_69cae9d3a05af4abc1d1f035_Danis.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-2",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Dake",
+            "shortName": "Dake",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c722_Frame-2095585060.webp",
+            "winner": true
+          },
+          {
+            "name": "Parker Keckeisen",
+            "shortName": "Keckeisen",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88183_69cf12c537b15734c442c6eb_6983084ba7674d32564c3e42_Keckeisen_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-3",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Akhmed Tazhudinov",
+            "shortName": "Tazhudinov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4b_69cf185dc67c0fca2d783bc1_69b332c4d6b6782f188deb39_Flag_of_Bahrain.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea34_69cd08c0e04af45d37a7dd30_6984eb2d741e71180ecd303a_taz2.webp",
+            "winner": false
+          },
+          {
+            "name": "Kyle Snyder",
+            "shortName": "Snyder",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88186_69cee918c27c126fc920a8fa_69ceaab119adc43f809a3e3c_Snyder2.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-4",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kennedy Blades",
+            "shortName": "Blades",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa772_69cee15850d56633eae82fa2_69b31c12084e9422b5af7776_Blades_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Milana Dudieva",
+            "shortName": "Dudieva",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a42_69cf176c723124bf1f1143ec_69b33ad46b242860ff266edc_download-(5)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c5b_69cf10fb1f6ed345e1cce852_69caeab1e16b066f655b1f70_Dudieva1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-5",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Wyatt Hendrickson",
+            "shortName": "Hendrickson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c1a_69b0ac1bf706f13c551a556c_Hendrickson_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Trent Hillger",
+            "shortName": "Hillger",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec8816f_69caea714755e7df2c7ef34d_Hillger.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-6",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Bo Bassett",
+            "shortName": "Bassett",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa765_69cda1f4fc0e41ae7de1dc14_6949a3e570e2df65ac1a77cd_Bassett_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Vladimer Khinchegashvili",
+            "shortName": "Khinchegashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801a1_69cae8d49edba31aa0dea239_Khinchegashvili.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-7",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Khidir Saipudinov",
+            "shortName": "Saipudinov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4b_69cf185dc67c0fca2d783bc1_69b332c4d6b6782f188deb39_Flag_of_Bahrain.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe911_69cee2b25ed3c193ed0c54c5_69caebb5e32e3f302137fd7a_Saipudinov.webp",
+            "winner": false
+          },
+          {
+            "name": "Aeoden Sinclair",
+            "shortName": "Sinclair",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd908e_69cd081ffdf72b956a7a8565_69caeb34b9e34b8128d1b26c_Sinclair_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-8",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "David Mistulov",
+            "shortName": "Mistulov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a42_69cf176c723124bf1f1143ec_69b33ad46b242860ff266edc_download-(5)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88175_69cda9ea000b53c1a93ba2df_69c9ba3b72dd1386620b1549_Mistulov.webp",
+            "winner": false
+          },
+          {
+            "name": "Jason Nolf",
+            "shortName": "Nolf",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-9",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Pat Downey",
+            "shortName": "Downey",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe16_69cf12f6596ef9874eea6ef7_6904039bbd25e6ca6d60e7e9_Downey_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Trent Hidlay",
+            "shortName": "Hidlay",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be11_69b08d8a73348e15caae1998_Hidlay_PNG1.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf07-10",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-03-28T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Johnni DiJulius",
+            "shortName": "DiJulius",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05bf4_69ce7d66f09da3aba3b5ed15_69935a7ae26de03cae5afe37_DiJulius.webp",
+            "winner": true
+          },
+          {
+            "name": "Conor Beebe",
+            "shortName": "Beebe",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed85_Frame-2095585060.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf08",
+    "name": "RAF08 | Tsarukyan vs Faber",
+    "shortName": "RAF08",
+    "date": "2026-04-18T20:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf08",
+    "venue": {
+      "city": "Philadelphia, PA"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf08-0",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Urijah Faber",
+            "shortName": "Faber",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe28_69b08fa001c6d3c9fc8b033f_Faber.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-1",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Snyder",
+            "shortName": "Snyder",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88186_69cee918c27c126fc920a8fa_69ceaab119adc43f809a3e3c_Snyder2.webp",
+            "winner": true
+          },
+          {
+            "name": "Rizabek Aitmukhan",
+            "shortName": "Aitmukhan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/69cae6bb955ad08145a73889_Flag_of_Kazakhstan.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe35_69cf138f7e0822bbc388f649_69cae694836d1b90013d1426_Aitmukhan.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-2",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zahid Valencia",
+            "shortName": "Valencia",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bd1_69499660b322167ab7184194_Valencia_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Aeoden Sinclair",
+            "shortName": "Sinclair",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd908e_69cd081ffdf72b956a7a8565_69caeb34b9e34b8128d1b26c_Sinclair_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-3",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Anthony Cassioppi",
+            "shortName": "Cassioppi",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa762_69cd15fac1d0e57ad04200ac_69b320c52946edef60cd5bc9_Cassioppi_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Shamil Sharipov",
+            "shortName": "Sharipov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4b_69cf185dc67c0fca2d783bc1_69b332c4d6b6782f188deb39_Flag_of_Bahrain.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858780299d386c5f0c708_69cf14b0fe50301cd58ff71c_69c1a25cfd809ed5eac150d7_Sharipov-(1).webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-4",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Helen Maroulis",
+            "shortName": "Maroulis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c2e_69ce7b667e5fa78317f4fca1_69b3193144193f9dd4a9cfd0_Maroulis_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Alexis Janiak",
+            "shortName": "Janiak",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd90ab_69cd0a84e378f96d4e11fd27_69bb532c65364cbfec8e0779_Janiak.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-5",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Real Woods",
+            "shortName": "Woods",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed71_69f2503c63626cf60e7a89b5_Woods_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Anthony Ashnault",
+            "shortName": "Ashnault",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c716_69cd15ccd1093681d4a7cfed_69c1a23b7a88780b98ae01a1_Ashnault.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-6",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jason Nolf",
+            "shortName": "Nolf",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Joey Blaze",
+            "shortName": "Blaze",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeac9_69ceea9a5badfa04b9b1b586_69cebc59f35807958a4e485e_Blaze.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-7",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Vladimer Khinchegashvili",
+            "shortName": "Khinchegashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801a1_69cae8d49edba31aa0dea239_Khinchegashvili.webp",
+            "winner": true
+          },
+          {
+            "name": "Johnni DiJulius",
+            "shortName": "DiJulius",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05bf4_69ce7d66f09da3aba3b5ed15_69935a7ae26de03cae5afe37_DiJulius.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-8",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lance Palmer",
+            "shortName": "Palmer",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be20_69cee96d529255b3b6b45072_69b0ab444a6bc5391b8f6a4b_Palmer_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Cayden Henschel",
+            "shortName": "Henschel",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be07_69cda5006e6452bd5a57ea0e_69039701e3d4b7bb1d5a4276_Henschel_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-9",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jordan Oliver",
+            "shortName": "Oliver",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586d3eb10cf8e0c05c13_69b0a4febf1f38f01d4aa97c_OLIVER_PNG1.png",
+            "winner": true
+          },
+          {
+            "name": "Mike Vanbrill",
+            "shortName": "Vanbrill",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c39_69cf10b21cdbe0c9aa48d7b4_69a8a083ef92f7e37a77042c_Vanbrill.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf08-10",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-04-18T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Darian Cruz",
+            "shortName": "Cruz",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b6c_69cf18449f5fd9193f4cf69a_Flag_of_Puerto_Rico.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe92e_69cda9316fbd7893d0fb46ea_69cd681724de7964bc347a82_Cruz.webp",
+            "winner": false
+          },
+          {
+            "name": "Lucas Byrd",
+            "shortName": "Byrd",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b3bb_69cee9b726e85ecc6f372081_69cd67e3550af4a2f2b31dcd_Byrd.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf09",
+    "name": "RAF09 | Steveson vs Romanov",
+    "shortName": "RAF09",
+    "date": "2026-05-30T20:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf09",
+    "venue": {
+      "city": "Dallas, TX"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf09-0",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Snyder",
+            "shortName": "Snyder",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88186_69cee918c27c126fc920a8fa_69ceaab119adc43f809a3e3c_Snyder2.webp",
+            "winner": true
+          },
+          {
+            "name": "Givi Matcharashvili",
+            "shortName": "Matcharashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe1c_69ce7b3d6b8ae21fc5d1bd83_69b098186a21229d6c14f5dc_Matcharashvili.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-1",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Gable Steveson",
+            "shortName": "Steveson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb8019b_69ce7ace1b3e59efc632cbde_69cae37d8ebf126455857a25_Steveson.webp",
+            "winner": true
+          },
+          {
+            "name": "Alexandr Romanov",
+            "shortName": "Romanov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a45_69cf179f1e0f67d901003610_69b3601f130967490f71963a_download-(15)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582ffde7744b33b38a62_69cea8411e9a0e6b543c2ffd_Romanov_PNG1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-2",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Colby Covington",
+            "shortName": "Covington",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858aa0299d386c5f0ed55_69cda88267f4eabc7839fb3b_69b08ca4a29c76a8ee71f293_Covington_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Chris Weidman",
+            "shortName": "Weidman",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c735_69d5169feb72955235877b15_Weidman-Training---Copy.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-3",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Snyder",
+            "shortName": "Snyder",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88186_69cee918c27c126fc920a8fa_69ceaab119adc43f809a3e3c_Snyder2.webp",
+            "winner": true
+          },
+          {
+            "name": "Givi Matcharashvili",
+            "shortName": "Matcharashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe1c_69ce7b3d6b8ae21fc5d1bd83_69b098186a21229d6c14f5dc_Matcharashvili.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-4",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Merab Dvalishvili",
+            "shortName": "Dvalishvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb80198_69efaef3089c7104af6ded4f_Merab.webp",
+            "winner": true
+          },
+          {
+            "name": "Frankie Edgar",
+            "shortName": "Edgar",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeae1_69efaed9e520e300e0adc8fd_Edgar.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-5",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Real Woods",
+            "shortName": "Woods",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed71_69f2503c63626cf60e7a89b5_Woods_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Ibragim Ilyasov",
+            "shortName": "Ilyasov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a42_69cf176c723124bf1f1143ec_69b33ad46b242860ff266edc_download-(5)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe22_69f24ea6ac9ad3c6244f20a9_Ilyasov.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-6",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jason Nolf",
+            "shortName": "Nolf",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Christopher Minto",
+            "shortName": "Minto",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f1032e_69f4f0581b6cf6de14908763_Minto.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-7",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Parker Keckeisen",
+            "shortName": "Keckeisen",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88183_69cf12c537b15734c442c6eb_6983084ba7674d32564c3e42_Keckeisen_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Georgios Kougioumtsidis",
+            "shortName": "Kougioumtsidis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045de_69cf17cf4e6a2fbe790fffe9_69b35f90288119b6faf1c216_download-(13)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582efde7744b33b38a47_69f24f58ac9ad3c6244f3c0b_kougioumtsidis.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-8",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zain Retherford",
+            "shortName": "Retherford",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10322_69e2626be55bc8e01ef38697_Retherford.webp",
+            "winner": true
+          },
+          {
+            "name": "Antrell Taylor",
+            "shortName": "Taylor",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a73_6a0bc5c915fc769905dffbc9_Taylor.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-9",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Bajrang Punia",
+            "shortName": "Punia",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045eb_69cf17c742806ef027dd46b7_69b3604fe1e7445e99552203_download-(16)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c90299d386c5f1035c_69cd16fa2122c7692a390122_69b311c4a2a4f7fe318ff533_Punia_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Ridge Lovett",
+            "shortName": "Lovett",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a76_69f24f0e01ff91c4daaf5f4f_Lovett.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-10",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lucia Yepez",
+            "shortName": "Yepez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045f2_69cf17eec42e73d0f5f3d51a_69b33b874d53d535a2653966_Flag_of_Ecuador.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582dfde7744b33b38a3a_69cee9f2b16424db5bfed238_69b098944217161ad9cbdf48_Guzman.webp",
+            "winner": true
+          },
+          {
+            "name": "Cameron Guerin",
+            "shortName": "Guerin",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec8818c_69e262d14a0d44357d6e46b4_Guerin.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf09-11",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-05-30T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Mugzy",
+            "shortName": "Mugzy",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe928_69cf118805e76d0cb6aa04a1_69b0a64b386620e60b788f28_Keelon_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf10",
+    "name": "RAF10 | Khamzat Chimaev vs Dillon Danis",
+    "shortName": "RAF10",
+    "date": "2026-06-13T20:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf10",
+    "venue": {
+      "city": "St. Louis, MO"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf10-0",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Khamzat Chimaev",
+            "shortName": "Chimaev",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/69dec73a14b452879c1e3af2_Flag_of_the_United_Arab_Emirates.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b3fa_6a03b972b0e23a5d590b3ca2_Chimeav.webp",
+            "winner": true
+          },
+          {
+            "name": "Dillon Danis",
+            "shortName": "Danis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa755_69cdaa725852eb3275209102_69cae9d3a05af4abc1d1f035_Danis.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-1",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Tony Ferguson",
+            "shortName": "Ferguson",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05be8_69f4f24c827df7bf2a9c479e_Ferguson.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-2",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lance Palmer",
+            "shortName": "Palmer",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be20_69cee96d529255b3b6b45072_69b0ab444a6bc5391b8f6a4b_Palmer_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Aaron Pico",
+            "shortName": "Pico",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585f0299d386c5f0b420_69f4f25fd17943a3ee7ccb8f_pico.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-3",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Lucia Yepez",
+            "shortName": "Yepez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045f2_69cf17eec42e73d0f5f3d51a_69b33b874d53d535a2653966_Flag_of_Ecuador.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582dfde7744b33b38a3a_69cee9f2b16424db5bfed238_69b098944217161ad9cbdf48_Guzman.webp",
+            "winner": true
+          },
+          {
+            "name": "Kendra Ryan",
+            "shortName": "Ryan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeacf_6a21bc38ced8cb3be75e5212_Kendra-Ryan-500x500.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-4",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Austin Desanto",
+            "shortName": "Desanto",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a55_69cd165e5750d225478b8bfa_69b0a95265954c204edcbd41_Desanto_PNG.webp",
+            "winner": true
+          },
+          {
+            "name": "Reineri Ortega",
+            "shortName": "Ortega",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a51_69cf182a54abf615015849c8_Flag_of_Cuba.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858aa0299d386c5f0ed5e_6a1880424d684cd5f5ab125b_Ortega.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-5",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Hayden Zillmer",
+            "shortName": "Zillmer",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aead5_6a04b03e480469875138b7e8_Zillmer.webp",
+            "winner": false
+          },
+          {
+            "name": "Rizabek Aitmukhan",
+            "shortName": "Aitmukhan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/69cae6bb955ad08145a73889_Flag_of_Kazakhstan.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe35_69cf138f7e0822bbc388f649_69cae694836d1b90013d1426_Aitmukhan.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-6",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Sebastian Rivera",
+            "shortName": "Rivera",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b6c_69cf18449f5fd9193f4cf69a_Flag_of_Puerto_Rico.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a5e_6a04ae428c3ab416311b6ae7_S_Rivera_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Haji Aliyev",
+            "shortName": "Aliyev",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b6f_6a04ad35428360ccb8c10a27_Flag_of_Azerbaijan.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c738_6a04adc4a50f8a90bdba3b59_Aliyev.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-7",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Keegan O'toole",
+            "shortName": "O'toole",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa74f_69cee12785fb8a375cbb7a66_69b099a65a5742bd6e3126f2_o-toole.webp",
+            "winner": true
+          },
+          {
+            "name": "Bekzod Abdurakhmonov",
+            "shortName": "Abdurakhmonov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dbf1c97380c24901b2_6a187cbc10633147e02a3f86_Flag_of_Uzbekistan-(1).svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa758_6a187c8410633147e02a2f01_ABDURAKHMMONOV.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-8",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Andrew Alirez",
+            "shortName": "Alirez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801bd_69cd153e071e4a312a955249_69b0905313951d465fa0da3f_Alirez.webp",
+            "winner": true
+          },
+          {
+            "name": "Jaydin Eierman",
+            "shortName": "Eierman",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb8019e_6a04c5b237a8f485536607bd_Eierman.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-9",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Shamil Sharipov",
+            "shortName": "Sharipov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4b_69cf185dc67c0fca2d783bc1_69b332c4d6b6782f188deb39_Flag_of_Bahrain.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858780299d386c5f0c708_69cf14b0fe50301cd58ff71c_69c1a25cfd809ed5eac150d7_Sharipov-(1).webp",
+            "winner": true
+          },
+          {
+            "name": "Yonger Bastida",
+            "shortName": "Bastida",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a51_69cf182a54abf615015849c8_Flag_of_Cuba.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd909f_6a13a515a2474669908b3bb4_Bastida.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf10-10",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-13T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arsen Harutyunyan",
+            "shortName": "Harutyunyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe931_6a04c575dee7025006480525_Harutyunyan.webp",
+            "winner": true
+          },
+          {
+            "name": "Caleb Smith",
+            "shortName": "Smith",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea31_6a1f43e24421d789e4acd366_Smith.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf-georgia",
+    "name": "RAF GEORGIA | Dvalishvili vs Cejudo",
+    "shortName": "RAF-GEORGIA",
+    "date": "2026-07-11T12:00:00.000Z",
+    "state": "post",
+    "url": "https://www.realamericanfreestyle.com/events/raf-georgia",
+    "venue": {
+      "city": "Tbilisi, Georgia"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf-georgia-0",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Merab Dvalishvili",
+            "shortName": "Dvalishvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb80198_69efaef3089c7104af6ded4f_Merab.webp",
+            "winner": true
+          },
+          {
+            "name": "Henry Cejudo",
+            "shortName": "Cejudo",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeaea_69ce7b988515fa4e2c611b0c_69a51bcac60903686b1eba0d_Cejudo.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-1",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Snyder",
+            "shortName": "Snyder",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88186_69cee918c27c126fc920a8fa_69ceaab119adc43f809a3e3c_Snyder2.webp",
+            "winner": true
+          },
+          {
+            "name": "Abdulrashid Sadulaev",
+            "shortName": "Sadulaev",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a42_69cf176c723124bf1f1143ec_69b33ad46b242860ff266edc_download-(5)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea60_a.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-2",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Kyle Dake",
+            "shortName": "Dake",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c722_Frame-2095585060.webp",
+            "winner": true
+          },
+          {
+            "name": "Vladimeri Gamkrelidze",
+            "shortName": "Gamkrelidze",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be37_6a33f30e9cb5784cf09f68a0_wdwd.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-3",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Vladimer Khinchegashvili",
+            "shortName": "Khinchegashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801a1_69cae8d49edba31aa0dea239_Khinchegashvili.webp",
+            "winner": true
+          },
+          {
+            "name": "Conor Beebe",
+            "shortName": "Beebe",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed85_Frame-2095585060.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-4",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Enazar Akhmataliev",
+            "shortName": "Akhmataliev",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/69e260a6c1ccc2f33272867e_Flag_of_Kyrgyzstan.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582efde7744b33b38a54_ew.webp",
+            "winner": true
+          },
+          {
+            "name": "Zain Retherford",
+            "shortName": "Retherford",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f10322_69e2626be55bc8e01ef38697_Retherford.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-5",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zach Elam",
+            "shortName": "Elam",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe42_Frame-2095585060.webp",
+            "winner": false
+          },
+          {
+            "name": "Givi Matcharashvili",
+            "shortName": "Matcharashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe1c_69ce7b3d6b8ae21fc5d1bd83_69b098186a21229d6c14f5dc_Matcharashvili.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-6",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Geno Petriashvili",
+            "shortName": "Petriashvili",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a48_69cf17d66377b88e6d6973db_69b339468f6df1bd86d2981e_Flag_of_Georgia.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b418_6a26b97412cd98a7a94825fa_Gemini_Generated_Image_svschasvschasvsc-(1)-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Jake Varner",
+            "shortName": "Varner",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aead8_69ce7c224e30af051330a5da_69b3182940d4a79cabd1c87f_Varner_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-7",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Helen Maroulis",
+            "shortName": "Maroulis",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c2e_69ce7b667e5fa78317f4fca1_69b3193144193f9dd4a9cfd0_Maroulis_PNG1.webp",
+            "winner": true
+          },
+          {
+            "name": "Anhelina Lysak",
+            "shortName": "Lysak",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e1_Flag_of_Poland.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ed3d39901f4ec88194_Frame-2095585060.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-8",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Jarrett Jacques",
+            "shortName": "Jacques",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Razambek Zhamalov",
+            "shortName": "Zhamalov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a42_69cf176c723124bf1f1143ec_69b33ad46b242860ff266edc_download-(5)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe942_6a349597a8be885a940a7213_Jamalov-2.webp",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-9",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Anastasia Nichita",
+            "shortName": "Nichita",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a45_69cf179f1e0f67d901003610_69b3601f130967490f71963a_download-(15)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c43_6a2aaf8897486bebe7390281_Anastasia-Nichita-1920x1080-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Sangeeta Phogat",
+            "shortName": "Phogat",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045eb_69cf17c742806ef027dd46b7_69b3604fe1e7445e99552203_download-(16)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c90299d386c5f10359_6a2ab004dc8e4dafe2ba5f83_Sangita-Phogat-1920x1080-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-10",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Brock Hardy",
+            "shortName": "Hardy",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed88_Frame-2095585060.webp",
+            "winner": true
+          },
+          {
+            "name": "Alibeg Alibegov",
+            "shortName": "Alibegov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a4b_69cf185dc67c0fca2d783bc1_69b332c4d6b6782f188deb39_Flag_of_Bahrain.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c746_Frame-2095585060.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf-georgia-11",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-07-11T12:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": true
+          },
+          {
+            "name": "Kuat Khamitov",
+            "shortName": "Khamitov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/69cae6bb955ad08145a73889_Flag_of_Kazakhstan.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582efde7744b33b38a44_6a202ba82357750bd376d94f_Gemini_Generated_Image_qih9lbqih9lbqih9-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf11",
+    "name": "RAF11 | Tsarukyan vs Covington",
+    "shortName": "RAF11",
+    "date": "2026-07-18T20:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.realamericanfreestyle.com/events/raf11",
+    "venue": {
+      "city": "Milwaukee, WI"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf11-0",
+        "weightClass": "Catchweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Arman Tsarukyan",
+            "shortName": "Tsarukyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea69_Frame-2095585060-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Colby Covington",
+            "shortName": "Covington",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858aa0299d386c5f0ed55_69cda88267f4eabc7839fb3b_69b08ca4a29c76a8ee71f293_Covington_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-1",
+        "weightClass": "Cruiserweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Ben Askren",
+            "shortName": "Askren",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58585e0299d386c5f0b40e_6a1f4490a8d80608a99edae5_Askren.webp",
+            "winner": false
+          },
+          {
+            "name": "Belal Muhammad",
+            "shortName": "Muhammad",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045d8_69cf1797faf5d697e5b45b3a_69b35e9977217ae25ef98b37_download-(9)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a6a_69cda0e223cd5c0099743488_69b0ace3215c51e0b23a3a50_Belal_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-2",
+        "weightClass": "Catchweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Clay Guida",
+            "shortName": "Guida",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a7f_69cda578ed4b53773ff0e373_69b0a5a30ab061529cb6b901_Guida_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Frankie Edgar",
+            "shortName": "Edgar",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589219039946fa7aeae1_69efaed9e520e300e0adc8fd_Edgar.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-3",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Keegan O'toole",
+            "shortName": "O'toole",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa74f_69cee12785fb8a375cbb7a66_69b099a65a5742bd6e3126f2_o-toole.webp",
+            "winner": false
+          },
+          {
+            "name": "Christopher Minto",
+            "shortName": "Minto",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c80299d386c5f1032e_69f4f0581b6cf6de14908763_Minto.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-4",
+        "weightClass": "Cruiserweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Adeline Gray",
+            "shortName": "Gray",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c58_6a3497ae47df3603f98bf718_Adeline-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Skylar Grote",
+            "shortName": "Grote",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858790299d386c5f0c75b_6a349848f0bb9659674da975_Skylar-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-5",
+        "weightClass": "Bantamweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Arsen Harutyunyan",
+            "shortName": "Harutyunyan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b7a_69cf186bb82843734dd4b7ea_69b35f25788d6f0b7740d022_download-(11)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe931_6a04c575dee7025006480525_Harutyunyan.webp",
+            "winner": false
+          },
+          {
+            "name": "Ben Davino",
+            "shortName": "Davino",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd90ae_6a3588dd5224b51b6f6a2b82_Gemini_Generated_Image_o2pz1bo2pz1bo2pz-1-(1)-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-6",
+        "weightClass": "Light Heavyweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Trent Hidlay",
+            "shortName": "Hidlay",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be11_69b08d8a73348e15caae1998_Hidlay_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Magomedkhan Magomedov",
+            "shortName": "Magomedov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b6f_6a04ad35428360ccb8c10a27_Flag_of_Azerbaijan.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea4c_6a3af4776b3a7dedada13f89_Magomedov.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-7",
+        "weightClass": "Cruiserweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Aeoden Sinclair",
+            "shortName": "Sinclair",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd908e_69cd081ffdf72b956a7a8565_69caeb34b9e34b8128d1b26c_Sinclair_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Magomed Ramazanov",
+            "shortName": "Ramazanov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a54e402fbb935ec54efe8e4_bul.svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58591729fcddf5a6fcea63_6a349d18ac0571991aba118e_Ramazanov-(1)-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-8",
+        "weightClass": "Light Heavyweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Pat Downey",
+            "shortName": "Downey",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe16_69cf12f6596ef9874eea6ef7_6904039bbd25e6ca6d60e7e9_Downey_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Zac Braunagel",
+            "shortName": "Braunagel",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801b4_6a13a57b418a4b94fda817b5_Braunagel.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-9",
+        "weightClass": "Heavyweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Anthony Cassioppi",
+            "shortName": "Cassioppi",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa762_69cd15fac1d0e57ad04200ac_69b320c52946edef60cd5bc9_Cassioppi_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Mostafa Elders",
+            "shortName": "Elders",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045db_69cf17e56f34ad572e7ded2e_69b334881a2266adf68cb279_frfr51.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858d25538ad94bfefe922_69cf11347dcbde1fcdcc4dfc_69b30f5bd80d2b17cd5e6ea7_Elders_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-10",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Michael Caliendo",
+            "shortName": "Caliendo",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa781_6a3bd8302ea3489007b38b87_Caliendo-(2)-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Mirzo Khayitov",
+            "shortName": "Khayitov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857dbf1c97380c24901b2_6a187cbc10633147e02a3f86_Flag_of_Uzbekistan-(1).svg",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c46_6a3bd784451d94d7beafa1bc_Mirzo-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf11-11",
+        "weightClass": "Catchweight",
+        "state": "pre",
+        "date": "2026-07-18T20:00:00.000Z",
+        "detail": "July 18, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Lucia Yepez",
+            "shortName": "Yepez",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045f2_69cf17eec42e73d0f5f3d51a_69b33b874d53d535a2653966_Flag_of_Ecuador.svg-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58582dfde7744b33b38a3a_69cee9f2b16424db5bfed238_69b098944217161ad9cbdf48_Guzman.webp",
+            "winner": false
+          },
+          {
+            "name": "Felicity Taylor",
+            "shortName": "Taylor",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858c90299d386c5f1036a_6a3bda9fe8fa57e7bce08733_Taylor-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "raf12",
+    "name": "RAF12 | Burroughs vs Brady",
+    "shortName": "RAF12",
+    "date": "2026-08-22T20:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.realamericanfreestyle.com/events/raf12",
+    "venue": {
+      "city": "Cleveland, OH"
+    },
+    "broadcast": "Fox Nation",
+    "fights": [
+      {
+        "id": "raf12-0",
+        "weightClass": "Catchweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Jordan Burroughs",
+            "shortName": "Burroughs",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed75_6a482e13e00cea450c221447_Jordan-Burroughs-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Sean Brady",
+            "shortName": "Brady",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801a5_6a482e06db730710dcedee9e_Sean-Brady-Headshot.webp",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-1",
+        "weightClass": "Catchweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Real Tarzan",
+            "shortName": "Tarzan",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858ab0299d386c5f0ed82_6a2dfe20154c8415ce8095b0_B64AB53F-FF2A-44F3-9D69-C8AA91C47307-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Larry Wheels",
+            "shortName": "Wheels",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585888782cd15bbfb801cc_6a2dfe2cd2d7b8fbe0cf3783_53DFA6B4-CC8F-4543-A2A5-81F91DAFD563-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-2",
+        "weightClass": "Light heavyweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Bo Nickal",
+            "shortName": "Nickal",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58586c3eb10cf8e0c05bc8_69cda22aa66103f5d3923b20_69b30ded382382664ceed4c5_Nickal_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Max McEnelly",
+            "shortName": "McEnelly",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be28_6a39b2c960766fd43c07bb64_Gemini_Generated_Image_8fzp3t8fzp3t8fzp-1-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-3",
+        "weightClass": "Cruiserweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Tyron Woodley",
+            "shortName": "Woodley",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858490999d73febcabe3f_6a33faca4dc24cf064e671c9_Gemini_Generated_Image_d30j2qd30j2qd30j-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Joaquin Buckley",
+            "shortName": "Buckley",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd9074_69ce7d2599931e6cebf010ed_69b3237536ace5ddf7f76349_Buckley_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-4",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Evan Wick",
+            "shortName": "Wick",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be1a_69cdaaf55852eb3275209964_69b09aab37a5f3b99f39a545_Wick_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Jason Nolf",
+            "shortName": "Nolf",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58589ff33b5772a7b99c0f_6a34945a7f19ea8c03c3d490_Jacques-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-5",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "David Carr",
+            "shortName": "Carr",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858a0f33b5772a7b99c24_69cda9aea1f08a070ef363cc_692b6635f1b4143c20bce07f_Carr-500x500.webp",
+            "winner": false
+          },
+          {
+            "name": "Tajmuraz Salkazanov",
+            "shortName": "Salkazanov",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b80_69cf176460c3b50b22ea0f03_69b33b170fc857df5ae6e896_download-(6)-125.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd907d_6980ef3a2af21c482e5002dc_Salkazanov_PNG1.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-6",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Kennedy Blades",
+            "shortName": "Blades",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a58590a4e60ac66cefaa772_69cee15850d56633eae82fa2_69b31c12084e9422b5af7776_Blades_PNG1.webp",
+            "winner": false
+          },
+          {
+            "name": "Diana Avsaragova",
+            "shortName": "Avsaragova",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857df7509ec6f78fc8a42_69cf176c723124bf1f1143ec_69b33ad46b242860ff266edc_download-(5)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a585838793acea6ebd22a4e_6a41d04b2d19d3a3d0dbb9db_Diana.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "raf12-7",
+        "weightClass": "Bantamweight",
+        "state": "pre",
+        "date": "2026-08-22T20:00:00.000Z",
+        "detail": "August 22, 2026 · 8:00 PM",
+        "fighters": [
+          {
+            "name": "Masanosuke Ono",
+            "shortName": "Ono",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857ed19039946fa7a9b73_69cf17b3c8549ac6ba213c80_69b33a850af32fc0f964ea13_download-(4)-1.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858409c179ff2c916be0d_ChatGPT-Image-Jul-3--2026-at-10_18_37-AM-2.webp",
+            "winner": false
+          },
+          {
+            "name": "Ben Davino",
+            "shortName": "Davino",
+            "flag": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5857e45340b216711045e4_Flag_of_the_United_States.svg.webp",
+            "photo": "https://cdn.prod.website-files.com/6894e4ad1ccbead79b5fd57b/6a5858fccff8596170bd90ae_6a3588dd5224b51b6f6a2b82_Gemini_Generated_Image_o2pz1bo2pz1bo2pz-1-(1)-2.webp",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  }
+]

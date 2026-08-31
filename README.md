@@ -11,30 +11,43 @@ results, countdowns and per-bout detail — no backend, no database, no API keys
 
 ## Data
 
-All data is fetched **directly from the browser** against ESPN's public,
-unofficial MMA API (it sends `access-control-allow-origin: *`, so no proxy is
-needed):
+No APIs at all — both leagues are **parsed straight from the promotions' own
+sites** (server-rendered HTML), with the same two-layer model each:
 
-- `…/sports/mma/ufc/scoreboard?dates=<year>` → the whole season in one request
-  (events, fight cards, fighters, records, results).
-- Fighter headshots: `a.espncdn.com/i/headshots/mma/players/full/<id>.png`
-  (falls back to a monogram avatar when a fighter has no photo).
-- Betting odds are attempted from ESPN's core API per bout, but the free feed
-  usually returns nothing — the odds panel hides itself when there's no data
-  (no fake numbers).
+| League | Source | Build-time snapshot | Live client loader |
+|---|---|---|---|
+| UFC | `ufc.com/events` + event pages | [scripts/scrape-ufc.mjs](scripts/scrape-ufc.mjs) → `public/ufc-events.json` | [src/lib/ufc.ts](src/lib/ufc.ts) via CORS proxy |
+| RAF | `realamericanfreestyle.com` | [scripts/scrape-raf.mjs](scripts/scrape-raf.mjs) → `public/raf-events.json` | [src/lib/raf.ts](src/lib/raf.ts) via CORS proxy |
 
-The season is normalized into clean types ([src/types.ts](src/types.ts)) and
-cached in `localStorage` (10 min TTL) with a **stale-fallback**: if the network
-is down, the last good cache is shown instead of an error. Bump the cache key
-version in [src/lib/espn.ts](src/lib/espn.ts) whenever the normalized shape
-changes.
+- The UFC parser ([src/lib/ufc-parse.mjs](src/lib/ufc-parse.mjs)) is **shared
+  verbatim** between the Node build scraper and the browser loader — one source
+  of truth for the selectors. It extracts fight cards, ranks, countries,
+  photos, betting odds and (once finished) per-corner win/loss with
+  method/round/time.
+- Neither site sends CORS headers, so the browser fetches through public CORS
+  proxies (`corsproxy.io`, `allorigins`) with fallthrough.
+- Load order: fresh `localStorage` cache → live scrape (merged with the bundled
+  snapshot, which doubles as the deep results archive) → stale cache → snapshot
+  alone. The site keeps working fully offline from the snapshot.
+- Everything is normalized into clean types ([src/types.ts](src/types.ts));
+  bump the loader cache-key version whenever the shape changes.
+
+Snapshots refresh automatically on every `pnpm build` (`prebuild` runs both
+scrapers), or manually via `pnpm scrape:ufc` / `pnpm scrape:raf`.
 
 ## Features
 
-- Hero with the next event, headline bout (photos + flags) and a live countdown.
-- Animated **schedule** and **results** boards: event rail + full fight card.
-- Click any bout → detail modal: photos, tale of the tape, result/method,
-  venue & location, broadcast, odds (when available).
+- Hero with the next event, headline bout and a live countdown.
+- Animated **schedule** and **results** boards: event rail + full fight card,
+  search by fighter or event.
+- Click any bout → detail modal: photos, tale of the tape (rank, record,
+  country), result/method, venue & location, betting odds (when listed).
+- **Follow fighters** — star anyone in the bout modal; followed fighters are
+  highlighted on cards, events featuring them get a star in the rail, and a
+  one-tap filter shows only their cards (persisted in `localStorage`).
+- **Add to calendar** — download any upcoming card as an `.ics` file (hero
+  button + per-event button on the schedule board).
+- League switcher (UFC / RAF) with per-league theming, shared UI.
 - Responsive, reduced-motion aware, dark UFC-styled theme.
 
 ## Develop

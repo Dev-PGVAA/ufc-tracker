@@ -5,6 +5,29 @@
 @layer base {
   :root {
     color-scheme: dark;
+
+    /* Accent palette (space-separated RGB channels for Tailwind's
+       `rgb(var(--x) / <alpha>)` colors). Default = UFC. */
+    --c-primary: 225 29 42;
+    --c-primary-bright: 255 38 56;
+    --c-primary-deep: 161 15 26;
+    --c-secondary: 245 196 81;
+  }
+
+  /* UFC — blood red + gold (the original identity). */
+  :root[data-theme="ufc"] {
+    --c-primary: 225 29 42;
+    --c-primary-bright: 255 38 56;
+    --c-primary-deep: 161 15 26;
+    --c-secondary: 245 196 81;
+  }
+
+  /* RAF — electric azure + cyan. A cool, distinct identity vs UFC's red. */
+  :root[data-theme="raf"] {
+    --c-primary: 45 130 255;
+    --c-primary-bright: 96 165 250;
+    --c-primary-deep: 30 64 175;
+    --c-secondary: 34 211 238;
   }
 
   html {

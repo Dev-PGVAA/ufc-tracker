@@ -22,6 +22,29 @@ export function Flag({ src, name }: { src?: string; name: string }) {
   );
 }
 
+/**
+ * Divisional rank chip. The champion ("C" in the feed) gets a gold crown
+ * badge; numbered contenders get a subtle bordered chip.
+ */
+export function RankBadge({ rank }: { rank?: string }) {
+  if (!rank) return null;
+  if (rank.toUpperCase() === "C") {
+    return (
+      <span className="inline-flex items-center gap-1 rounded-full border border-gold/50 bg-gradient-to-r from-gold/25 via-gold/10 to-gold/25 px-2 py-px text-[9px] font-bold uppercase tracking-wider text-gold shadow-glow-gold">
+        <svg viewBox="0 0 24 24" className="h-2.5 w-2.5" fill="currentColor" aria-hidden>
+          <path d="M3 17 2 7l5.5 4L12 4l4.5 7L22 7l-1 10H3Zm0 2h18v2H3v-2Z" />
+        </svg>
+        Champion
+      </span>
+    );
+  }
+  return (
+    <span className="inline-flex items-center rounded-full border border-white/15 bg-white/[0.06] px-1.5 py-px text-[9px] font-bold tracking-wide text-white/65">
+      {rank}
+    </span>
+  );
+}
+
 export function WeightTag({ value }: { value: string }) {
   return (
     <span className="rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white/55">

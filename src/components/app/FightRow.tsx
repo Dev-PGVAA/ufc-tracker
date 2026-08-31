@@ -1,18 +1,22 @@
 import { motion } from "framer-motion";
 import type { Fight, Fighter } from "@/types";
 import { formatTime } from "@/lib/format";
+import { useFavorites } from "./useFavorites";
 import { Photo } from "./Photo";
+import { RankBadge } from "./ui";
 
 function FighterCell({
   fighter,
   corner,
   align,
   state,
+  favorite,
 }: {
   fighter: Fighter;
   corner: "red" | "blue";
   align: "left" | "right";
   state: Fight["state"];
+  favorite: boolean;
 }) {
   const showResult = state === "post";
   const won = showResult && fighter.winner;
@@ -37,15 +41,30 @@ function FighterCell({
           >
             {fighter.name}
           </p>
+          {favorite && (
+            <svg
+              viewBox="0 0 24 24"
+              aria-label="Followed fighter"
+              className="h-3 w-3 shrink-0 text-gold"
+              fill="currentColor"
+            >
+              <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z" />
+            </svg>
+          )}
           {won && (
             <span className="rounded bg-emerald-500/20 px-1 py-px text-[9px] font-bold uppercase text-emerald-400">
               W
             </span>
           )}
         </div>
-        {fighter.record && (
-          <p className="mt-0.5 text-[11px] tabular-nums text-white/35">
-            {fighter.record}
+        {(fighter.rank || fighter.record) && (
+          <p
+            className={`mt-1 flex items-center gap-1.5 text-[11px] tabular-nums text-white/35 ${
+              align === "right" ? "flex-row-reverse" : ""
+            }`}
+          >
+            <RankBadge rank={fighter.rank} />
+            {fighter.record && <span>{fighter.record}</span>}
           </p>
         )}
       </div>
@@ -91,6 +110,7 @@ export function FightRow({
   onSelect: (fight: Fight) => void;
 }) {
   const [a, b] = fight.fighters;
+  const favorites = useFavorites();
 
   return (
     <motion.button
@@ -108,13 +128,16 @@ export function FightRow({
       }`}
     >
       {fight.isMain && (
-        <span className="absolute -top-2 left-1/2 -translate-x-1/2 rounded-full bg-blood px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-glow">
+        <span className="absolute -top-2 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 rounded-full border border-white/20 bg-gradient-to-r from-blood-deep via-blood to-blood-bright px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-glow">
+          <svg viewBox="0 0 24 24" className="h-2.5 w-2.5" fill="currentColor" aria-hidden>
+            <path d="M12 2 9.1 8.6 2 9.2l5.5 4.8L5.8 21 12 17.3 18.2 21l-1.7-7 5.5-4.8-7.1-.6L12 2Z" />
+          </svg>
           Main Event
         </span>
       )}
-      <FighterCell fighter={a} corner="red" align="left" state={fight.state} />
+      <FighterCell fighter={a} corner="red" align="left" state={fight.state} favorite={favorites.has(a.name)} />
       <Center fight={fight} />
-      <FighterCell fighter={b} corner="blue" align="right" state={fight.state} />
+      <FighterCell fighter={b} corner="blue" align="right" state={fight.state} favorite={favorites.has(b.name)} />
 
       {/* hover overlay: dim the whole row, accent label on top */}
       <span className="pointer-events-none absolute inset-0 grid place-items-center rounded-2xl bg-ink-950/70 opacity-0 backdrop-blur-[2px] transition-opacity duration-200 group-hover:opacity-100">

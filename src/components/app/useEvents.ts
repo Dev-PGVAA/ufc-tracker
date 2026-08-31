@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
-import { loadEvents } from "@/lib/espn";
-import type { MmaEvent } from "@/types";
+import type { LoadResult, MmaEvent } from "@/types";
 
 export type LoadStatus = "loading" | "ready" | "error";
 
@@ -11,8 +10,14 @@ export interface EventsState {
   error?: string;
 }
 
-/** Loads the season once on mount, with cache + graceful failure handling. */
-export function useEvents(): EventsState & { reload: () => void } {
+/**
+ * Loads a league's season once on mount (and whenever the loader changes), with
+ * cache + graceful failure handling. The loader is injected so the same hook
+ * drives both the live ESPN feed and the static RAF feed.
+ */
+export function useEvents(
+  load: () => Promise<LoadResult>
+): EventsState & { reload: () => void } {
   const [state, setState] = useState<EventsState>({
     status: "loading",
     events: [],
@@ -24,7 +29,7 @@ export function useEvents(): EventsState & { reload: () => void } {
     let cancelled = false;
     setState((s) => ({ ...s, status: "loading" }));
 
-    loadEvents()
+    load()
       .then(({ events, stale }) => {
         if (cancelled) return;
         setState({ status: "ready", events, stale });
@@ -42,12 +47,22 @@ export function useEvents(): EventsState & { reload: () => void } {
     return () => {
       cancelled = true;
     };
-  }, [nonce]);
+  }, [nonce, load]);
 
   return { ...state, reload: () => setNonce((n) => n + 1) };
 }
 
 // --- derived selectors -------------------------------------------------------
+
+/**
+ * An event stops being "upcoming" the moment it starts: either the feed marks
+ * it live/finished, or its start time has passed (feeds don't always flip the
+ * state right away). Started-but-unfinished cards land in `past` so they show
+ * on the results board with whatever bout results exist so far.
+ */
+function hasStarted(e: MmaEvent): boolean {
+  return e.state !== "pre" || +new Date(e.date) <= Date.now();
+}
 
 export function splitEvents(events: MmaEvent[]): {
   next?: MmaEvent;
@@ -55,10 +70,10 @@ export function splitEvents(events: MmaEvent[]): {
   past: MmaEvent[];
 } {
   const upcoming = events
-    .filter((e) => e.state !== "post")
+    .filter((e) => !hasStarted(e))
     .sort((a, b) => +new Date(a.date) - +new Date(b.date));
   const past = events
-    .filter((e) => e.state === "post")
+    .filter(hasStarted)
     .sort((a, b) => +new Date(b.date) - +new Date(a.date));
   return { next: upcoming[0], upcoming, past };
 }

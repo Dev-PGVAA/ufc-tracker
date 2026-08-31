@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
 import type { MmaEvent } from "@/types";
 import { formatFullDate, formatTime } from "@/lib/format";
+import { downloadEventIcs } from "@/lib/ics";
 import { Countdown } from "./Countdown";
 import { Photo } from "./Photo";
+import { RankBadge } from "./ui";
 
 function Corner({
   event,
@@ -45,6 +47,7 @@ function Corner({
         <div
           className={`mt-2 flex items-center gap-2 ${side === "blue" ? "flex-row-reverse" : ""}`}
         >
+          <RankBadge rank={fighter.rank} />
           {fighter.record && (
             <span className="text-xs font-medium text-white/45">{fighter.record}</span>
           )}
@@ -85,8 +88,8 @@ export function Hero({ event }: { event: MmaEvent }) {
             />
             <defs>
               <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stopColor="#e11d2a" />
-                <stop offset="1" stopColor="#f5c451" />
+                <stop offset="0" style={{ stopColor: "rgb(var(--c-primary))" }} />
+                <stop offset="1" style={{ stopColor: "rgb(var(--c-secondary))" }} />
               </linearGradient>
             </defs>
           </motion.svg>
@@ -100,7 +103,8 @@ export function Hero({ event }: { event: MmaEvent }) {
             <polygon
               points="70,28 130,28 172,70 172,130 130,172 70,172 28,130 28,70"
               fill="none"
-              stroke="#e11d2a"
+              className="text-blood"
+              stroke="currentColor"
               strokeWidth="0.5"
             />
           </motion.svg>
@@ -180,6 +184,17 @@ export function Hero({ event }: { event: MmaEvent }) {
             >
               Latest results
             </a>
+            <button
+              onClick={() => downloadEventIcs(event)}
+              title="Download .ics for your calendar"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/5"
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5" strokeLinecap="round" />
+              </svg>
+              Add to calendar
+            </button>
           </div>
         </div>
       </div>

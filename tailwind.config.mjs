@@ -11,25 +11,28 @@ export default {
           700: "#1a1a22",
           600: "#26262f",
         },
+        // Accent palette is driven by CSS variables (see global.css) so the
+        // active league's `data-theme` recolors every `blood`/`gold` class at
+        // once. `blood` = primary accent, `gold` = secondary accent.
         blood: {
-          DEFAULT: "#e11d2a",
-          bright: "#ff2638",
-          deep: "#a10f1a",
+          DEFAULT: "rgb(var(--c-primary) / <alpha-value>)",
+          bright: "rgb(var(--c-primary-bright) / <alpha-value>)",
+          deep: "rgb(var(--c-primary-deep) / <alpha-value>)",
         },
-        gold: "#f5c451",
+        gold: "rgb(var(--c-secondary) / <alpha-value>)",
       },
       fontFamily: {
         display: ["'Anton'", "system-ui", "sans-serif"],
         sans: ["'Inter'", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        glow: "0 0 40px -8px rgba(225,29,42,0.55)",
-        "glow-gold": "0 0 38px -10px rgba(245,196,81,0.55)",
+        glow: "0 0 40px -8px rgb(var(--c-primary) / 0.55)",
+        "glow-gold": "0 0 38px -10px rgb(var(--c-secondary) / 0.55)",
         card: "0 24px 60px -24px rgba(0,0,0,0.85)",
       },
       backgroundImage: {
         "radial-fade":
-          "radial-gradient(60% 60% at 50% 0%, rgba(225,29,42,0.16) 0%, rgba(7,7,8,0) 70%)",
+          "radial-gradient(60% 60% at 50% 0%, rgb(var(--c-primary) / 0.16) 0%, rgba(7,7,8,0) 70%)",
         grid: "linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)",
       },
       keyframes: {
