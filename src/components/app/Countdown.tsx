@@ -15,7 +15,7 @@ function Unit({ value, label }: { value: number; label: string }) {
             animate={{ y: "0%", opacity: 1 }}
             exit={{ y: "100%", opacity: 0 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display text-3xl tabular-nums text-white sm:text-4xl"
+            className="font-display text-3xl font-bold tabular-nums text-white sm:text-4xl"
           >
             {text}
           </motion.span>

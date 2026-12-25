@@ -16,12 +16,19 @@ export function allowedSource(raw) {
 const MAX_REDIRECTS = 3;
 const CACHE_TTL_MS = 30 * 60 * 1000;
 
+const FETCH_HEADERS = {
+  "User-Agent":
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  "Accept-Language": "en-US,en;q=0.9",
+};
+
 async function fetchAllowed(initialUrl) {
   let current = initialUrl;
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
     const response = await fetch(current, {
-      headers: { "User-Agent": "Mozilla/5.0 (Octagon-Live)" },
-      signal: AbortSignal.timeout(7_000),
+      headers: FETCH_HEADERS,
+      signal: AbortSignal.timeout(12_000),
       redirect: "manual",
     });
     if (response.status >= 300 && response.status < 400) {

@@ -10,7 +10,7 @@ const PROXIES = [
   "https://api.allorigins.win/raw?url=",
 ];
 
-const PROXY_TIMEOUT_MS = 8_000;
+const PROXY_TIMEOUT_MS = 12_000;
 
 export interface FetchProxyOptions {
   force?: boolean;

@@ -5,12 +5,13 @@
   "description": "UFC fight tracker — landing-style mini-site, data parsed from the promotions' own sites, no backend.",
   "scripts": {
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
-    "dev": "astro dev",
-    "start": "astro dev",
+    "scrape": "node scripts/refresh-data.mjs",
     "scrape:raf": "node scripts/scrape-raf.mjs",
     "scrape:ufc": "node scripts/scrape-ufc.mjs",
-    "prebuild": "node scripts/scrape-ufc.mjs && node scripts/scrape-raf.mjs",
-    "build": "astro build",
+    "dev": "pnpm test && node scripts/refresh-data.mjs --soft && astro dev",
+    "dev:fast": "astro dev",
+    "start": "pnpm dev",
+    "build": "pnpm test && node scripts/refresh-data.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },

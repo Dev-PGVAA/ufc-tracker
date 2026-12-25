@@ -32,7 +32,7 @@ function Stat({ value, label, run }: { value: number; label: string; run: boolea
   const n = useCountUp(value, run);
   return (
     <div className="text-center">
-      <div className="font-display text-4xl text-white sm:text-5xl">{n}</div>
+      <div className="font-display text-4xl font-bold tabular-nums text-white sm:text-5xl">{n}</div>
       <div className="mt-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-white/40">
         {label}
       </div>

@@ -120,7 +120,7 @@ export function SectionHeader({
         </span>
       </Reveal>
       <Reveal delay={0.05}>
-        <h2 className="mt-3 font-display text-4xl uppercase leading-[0.95] tracking-tight sm:text-5xl">
+        <h2 className="mt-3 font-display text-4xl font-extrabold uppercase leading-none tracking-wide sm:text-5xl">
           {title}
         </h2>
       </Reveal>

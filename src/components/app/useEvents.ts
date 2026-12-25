@@ -16,6 +16,8 @@ export interface EventsState {
  * cache + graceful failure handling. The loader is injected so the same hook
  * drives both promotion scrapers.
  */
+const AUTO_REFRESH_MS = 30 * 60 * 1000;
+
 export function useEvents(
   load: (options?: LoadOptions) => Promise<LoadResult>
 ): EventsState & { reload: () => void } {
@@ -25,16 +27,16 @@ export function useEvents(
     stale: false,
     refreshing: true,
   });
-  const [nonce, setNonce] = useState(0);
+  const [request, setRequest] = useState({ seq: 0, force: false });
 
   useEffect(() => {
     let cancelled = false;
     setState((s) => ({
       ...s,
-      // Keep the current board visible during manual refreshes instead of
+      // Keep the current board visible during manual/auto refreshes instead of
       // flashing back to the full-page loading skeleton.
       status: s.events.length > 0 ? "ready" : "loading",
-      refreshing: true,
+      refreshing: request.force || s.events.length === 0 || s.stale,
     }));
 
     const onUpdate = ({ events, stale }: LoadResult) => {
@@ -48,7 +50,7 @@ export function useEvents(
       }
     };
 
-    load({ onUpdate, force: nonce > 0 })
+    load({ onUpdate, force: request.force })
       .then(onDone)
       .catch((err: unknown) => {
         if (cancelled) return;
@@ -68,9 +70,27 @@ export function useEvents(
     return () => {
       cancelled = true;
     };
-  }, [nonce, load]);
+  }, [request, load]);
 
-  return { ...state, reload: () => setNonce((n) => n + 1) };
+  // Periodically check for fresh live data and re-check when returning to the
+  // tab; `force: false` lets the loader reuse the 30-min cache when still fresh.
+  useEffect(() => {
+    const checkFresh = () => setRequest((r) => ({ seq: r.seq + 1, force: false }));
+    const id = setInterval(checkFresh, AUTO_REFRESH_MS);
+    const onVisible = () => {
+      if (document.visibilityState === "visible") checkFresh();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
+  return {
+    ...state,
+    reload: () => setRequest((r) => ({ seq: r.seq + 1, force: true })),
+  };
 }
 
 // --- derived selectors -------------------------------------------------------

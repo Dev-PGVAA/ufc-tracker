@@ -83,7 +83,7 @@ export function Calendar({
   return (
     <div className="card-surface p-4">
       <div className="mb-3 flex items-center justify-between">
-        <h3 className="font-display text-base uppercase tracking-tight">
+        <h3 className="font-display text-lg font-bold uppercase tracking-wide">
           {MONTHS[month]} <span className="text-white/40">{year}</span>
         </h3>
         <div className="flex gap-1">

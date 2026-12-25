@@ -22,8 +22,8 @@ export default {
         gold: "rgb(var(--c-secondary) / <alpha-value>)",
       },
       fontFamily: {
-        display: ["'Anton'", "system-ui", "sans-serif"],
-        sans: ["'Inter'", "system-ui", "sans-serif"],
+        display: ["'Barlow Condensed'", "'Oswald'", "system-ui", "sans-serif"],
+        sans: ["'Inter'", "system-ui", "-apple-system", "sans-serif"],
       },
       boxShadow: {
         glow: "0 0 40px -8px rgb(var(--c-primary) / 0.55)",

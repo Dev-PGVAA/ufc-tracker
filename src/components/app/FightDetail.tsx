@@ -92,7 +92,7 @@ function Corner({
         {corner} corner
       </span>
       <h3
-        className={`mt-1 font-display text-xl uppercase leading-none sm:text-2xl ${
+        className={`mt-1 font-display text-xl font-bold uppercase leading-tight tracking-wide sm:text-2xl ${
           lost ? "text-white/50" : "text-white"
         }`}
       >
@@ -138,7 +138,7 @@ function WinBar({
           corner === "blue" ? "flex-row-reverse" : ""
         }`}
       >
-        <span className={`font-display text-2xl ${text}`}>
+        <span className={`font-display text-2xl font-bold tabular-nums ${text}`}>
           {stats ? `${pct}%` : "—"}
         </span>
         <span className="text-[11px] text-white/40">
@@ -262,7 +262,7 @@ export function FightDetail({
           <div className="mt-6 flex items-start gap-3">
             <Corner fighter={a} corner="red" state={fight.state} hasWinner={hasWinner} />
             <div className="flex flex-col items-center pt-6">
-              <span className="font-display text-3xl italic text-white/70">VS</span>
+              <span className="font-display text-3xl font-extrabold italic tracking-wider text-white/70">VS</span>
               {finished ? (
                 <span className="mt-1 text-center text-[10px] font-semibold uppercase tracking-wider text-white/35">
                   {fight.detail || "Final"}
@@ -334,13 +334,13 @@ export function FightDetail({
               <div className="grid grid-cols-2 gap-3">
                 <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 text-center">
                   <p className="truncate text-xs text-white/50">{a.shortName}</p>
-                  <p className="mt-1 font-display text-2xl text-blood-bright">
+                  <p className="mt-1 font-display text-2xl font-bold tabular-nums text-blood-bright">
                     {a.odds ?? "—"}
                   </p>
                 </div>
                 <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 text-center">
                   <p className="truncate text-xs text-white/50">{b.shortName}</p>
-                  <p className="mt-1 font-display text-2xl text-sky-400">
+                  <p className="mt-1 font-display text-2xl font-bold tabular-nums text-sky-400">
                     {b.odds ?? "—"}
                   </p>
                 </div>
@@ -353,7 +353,7 @@ export function FightDetail({
             <h4 className="text-[10px] font-bold uppercase tracking-[0.25em] text-white/40">
               Event
             </h4>
-            <p className="mt-2 font-display text-lg uppercase leading-tight">
+            <p className="mt-2 font-display text-xl font-bold uppercase leading-tight tracking-wide">
               {event.name}
             </p>
             <dl className="mt-3 grid grid-cols-1 gap-2 text-sm sm:grid-cols-2">

@@ -64,6 +64,11 @@
 }
 
 @layer components {
+  .font-display {
+    font-weight: 700;
+    letter-spacing: 0.015em;
+  }
+
   .container-wide {
     @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
   }
@@ -82,8 +87,9 @@
   }
 
   .text-stroke {
-    -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.18);
+    -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.34);
     color: transparent;
+    paint-order: stroke fill;
   }
 }
 

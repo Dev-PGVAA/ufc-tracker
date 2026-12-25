@@ -80,12 +80,12 @@ function Center({ fight }: { fight: Fight }) {
   const method =
     finished && fight.detail && fight.detail !== "Final" ? fight.detail : null;
   return (
-    <div className="flex w-16 shrink-0 flex-col items-center gap-1 sm:w-40">
+    <div className="flex w-16 shrink-0 flex-col items-center gap-1 sm:w-36">
       <span className="hidden max-w-full truncate whitespace-nowrap rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-white/55 sm:block">
         {fight.weightClass}
       </span>
       <span
-        className={`font-display text-sm italic leading-none ${
+        className={`font-display text-base font-bold italic leading-none tracking-wider ${
           live ? "text-blood-bright" : finished ? "text-white/30" : "text-white/70"
         }`}
       >

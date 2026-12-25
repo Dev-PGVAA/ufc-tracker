@@ -40,8 +40,9 @@ legacy official page templates, filters translated sitemap duplicates, and
 converts full/abbreviated dates across regional timezones with daylight-saving
 rules.
 
-Snapshots refresh automatically on every `pnpm build` (`prebuild` runs both
-scrapers), or manually via `pnpm scrape:ufc` / `pnpm scrape:raf`.
+Snapshots refresh automatically on every `pnpm dev` and `pnpm build` (both run
+`pnpm test` and scrape UFC + RAF in parallel), or manually via `pnpm scrape`,
+`pnpm scrape:ufc`, or `pnpm scrape:raf`.
 Static hosting should rebuild regularly: public proxy access is best-effort,
 so a static deployment cannot guarantee live freshness by itself.
 
@@ -64,9 +65,10 @@ so a static deployment cannot guarantee live freshness by itself.
 
 ```bash
 pnpm install
-pnpm dev       # http://localhost:4321
+pnpm dev       # runs tests + refreshes UFC/RAF snapshots + starts http://localhost:4321
+pnpm dev:fast  # starts Astro dev server immediately without re-scraping
 pnpm test      # data parsing, cache and fallback regression tests
-pnpm build     # static site -> dist/
+pnpm build     # runs tests + refreshes snapshots + builds static site -> dist/
 pnpm preview
 ```
 

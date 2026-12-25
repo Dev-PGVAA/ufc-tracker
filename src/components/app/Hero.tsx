@@ -42,7 +42,7 @@ function Corner({
         <span className={`text-[11px] font-bold uppercase tracking-[0.3em] ${accent}`}>
           {side} corner
         </span>
-        <h3 className="mt-1 break-words font-display text-xl uppercase leading-none sm:text-3xl lg:text-4xl">
+        <h3 className="mt-1 break-words font-display text-2xl font-bold uppercase leading-tight tracking-wide sm:text-3xl lg:text-4xl">
           {fighter.name}
         </h3>
         <div
@@ -137,7 +137,7 @@ export function Hero({
             </span>
             Next Event
           </span>
-          <h1 className="mt-4 max-w-4xl font-display text-4xl uppercase leading-[0.92] tracking-tight sm:text-6xl lg:text-7xl">
+          <h1 className="mt-4 max-w-4xl font-display text-4xl font-extrabold uppercase leading-[1.02] tracking-wide sm:text-6xl lg:text-7xl">
             {event.name}
           </h1>
           <p className="mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-white/50">
@@ -169,7 +169,7 @@ export function Hero({
             className="relative grid h-12 w-12 place-items-center sm:h-20 sm:w-20"
           >
             <span className="absolute inset-0 animate-pulse-ring rounded-full border border-blood/40" />
-            <span className="font-display text-2xl italic text-white sm:text-3xl">
+            <span className="font-display text-2xl font-extrabold italic tracking-wider text-white sm:text-3xl">
               VS
             </span>
           </motion.div>
