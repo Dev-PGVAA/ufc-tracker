@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { MmaEvent } from "@/types";
 import type { League } from "@/lib/leagues";
-import { useEvents, splitEvents, hasStarted, isCurrentlyLive } from "./useEvents";
+import { useEvents, splitEvents, hasStarted, effectiveEventState, isCurrentlyLive } from "./useEvents";
 import { Hero } from "./Hero";
 import { StatsBand } from "./StatsBand";
 import { Marquee } from "./Marquee";
@@ -70,6 +70,9 @@ export default function UfcApp({ league }: { league: League }) {
     });
   };
 
+  const { next, upcoming, past } = splitEvents(events);
+  const featured = next ?? past.find((event) => effectiveEventState(event) === "post");
+
   // Drive the static nav "Live" button from real data: active + linked when a
   // card is actually in progress, disabled otherwise.
   useEffect(() => {
@@ -92,12 +95,18 @@ export default function UfcApp({ league }: { league: League }) {
     }
   }, [events, league]);
 
+  useEffect(() => {
+    const link = document.querySelector<HTMLElement>('[data-featured-link]');
+    if (!link) return;
+    link.textContent = next ? "Next Event" : "Latest Event";
+    link.hidden = !featured;
+  }, [next, featured]);
+
   if (status === "loading") return <Skeleton />;
   if (status === "error") {
     return <ErrorState message={error ?? "Unknown error"} onRetry={reload} />;
   }
 
-  const { next, upcoming, past } = splitEvents(events);
   const showBanner = stale || refreshing;
 
   return (
@@ -122,11 +131,12 @@ export default function UfcApp({ league }: { league: League }) {
         </div>
       )}
 
-      {next ? (
+      {featured ? (
         <Hero
-          event={next}
+          event={featured}
+          upcoming={Boolean(next)}
           compactTop={showBanner}
-          onViewCard={() => pickEvent(next)}
+          onViewCard={() => pickEvent(featured)}
         />
       ) : (
         <div
@@ -134,7 +144,7 @@ export default function UfcApp({ league }: { league: League }) {
             showBanner ? "pt-12" : "pt-40"
           }`}
         >
-          No upcoming events scheduled right now.
+          Check the schedule and results below.
         </div>
       )}
 
@@ -152,22 +162,24 @@ export default function UfcApp({ league }: { league: League }) {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
           {/* Left: schedule + results */}
           <div className="min-w-0 space-y-20">
-            <section id="schedule" className="scroll-mt-32">
-              <SectionHeader
-                eyebrow="Schedule"
-                title={<>Upcoming <span className="text-stroke">Cards</span></>}
-                desc="Every announced card. Search by fighter or event, then pick one for the full fight order."
-              />
-              <Reveal delay={0.1}>
-                <EventBoard
-                  events={upcoming}
-                  emptyLabel="No upcoming cards announced."
-                  searchable
-                  selectedId={scheduleSel}
-                  onSelectId={setScheduleSel}
+            {upcoming.length > 0 && (
+              <section id="schedule" className="scroll-mt-32">
+                <SectionHeader
+                  eyebrow="Schedule"
+                  title={<>Upcoming <span className="text-stroke">Cards</span></>}
+                  desc="Every announced card. Search by fighter or event, then pick one for the full fight order."
                 />
-              </Reveal>
-            </section>
+                <Reveal delay={0.1}>
+                  <EventBoard
+                    events={upcoming}
+                    emptyLabel="No upcoming cards announced."
+                    searchable
+                    selectedId={scheduleSel}
+                    onSelectId={setScheduleSel}
+                  />
+                </Reveal>
+              </section>
+            )}
 
             <section id="results" className="scroll-mt-32">
               <SectionHeader
@@ -185,6 +197,27 @@ export default function UfcApp({ league }: { league: League }) {
                 />
               </Reveal>
             </section>
+
+            {upcoming.length === 0 && (
+              <section id="schedule" className="scroll-mt-32 rounded-2xl border border-white/10 px-5 py-5 sm:px-6">
+                <h2 className="font-display text-xl font-bold uppercase">Upcoming cards</h2>
+                <p className="mt-2 text-sm text-white/60">
+                  {league.id === "pfl"
+                    ? "PFL concluded its schedule in Lyon. Its MMA events move to the MVP brand in 2027."
+                    : "No upcoming cards are listed yet."}
+                </p>
+                <a
+                  href={league.id === "pfl"
+                    ? "https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena/"
+                    : league.eventsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-block text-sm font-semibold text-gold underline-offset-4 hover:underline"
+                >
+                  {league.id === "pfl" ? "Read the PFL announcement" : "Check the official schedule"}
+                </a>
+              </section>
+            )}
           </div>
 
           {/* Right: sticky compact calendar, top-aligned with the boards */}

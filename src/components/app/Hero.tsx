@@ -66,10 +66,12 @@ function Corner({
 export function Hero({
   event,
   compactTop = false,
+  upcoming = true,
   onViewCard,
 }: {
   event: MmaEvent;
   compactTop?: boolean;
+  upcoming?: boolean;
   onViewCard?: () => void;
 }) {
   const main = event.fights.find((f) => f.isMain) ?? event.fights[0];
@@ -80,7 +82,7 @@ export function Hero({
   return (
     <section
       id="next"
-      className={`relative scroll-mt-24 overflow-x-clip ${
+      className={`relative scroll-mt-32 overflow-x-clip ${
         compactTop ? "pt-10 sm:pt-12" : "pt-32 sm:pt-40"
       }`}
     >
@@ -132,10 +134,10 @@ export function Hero({
         >
           <span className="eyebrow">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blood opacity-75" />
+              {upcoming && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blood opacity-75" />}
               <span className="relative inline-flex h-2 w-2 rounded-full bg-blood" />
             </span>
-            Next Event
+            {upcoming ? "Next Event" : "Latest Results"}
           </span>
           <h1 className="mt-4 max-w-4xl font-display text-4xl font-extrabold uppercase leading-[1.02] tracking-wide sm:text-6xl lg:text-7xl">
             {event.name}
@@ -184,10 +186,10 @@ export function Hero({
 
         {/* Countdown + CTAs */}
         <div className="mt-12 flex flex-col items-center gap-8">
-          <Countdown iso={event.date} />
+          {upcoming && <Countdown iso={event.date} />}
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a
-              href="#schedule"
+              href={upcoming ? "#schedule" : "#results"}
               onClick={
                 onViewCard
                   ? (e) => {
@@ -198,25 +200,29 @@ export function Hero({
               }
               className="rounded-full bg-blood px-6 py-3 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-105"
             >
-              View full card
+              {upcoming ? "View full card" : "View results"}
             </a>
-            <a
-              href="#results"
-              className="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/5"
-            >
-              Latest results
-            </a>
-            <button
-              onClick={() => downloadEventIcs(event)}
-              title="Download .ics for your calendar"
-              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/5"
-            >
-              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
-                <rect x="3" y="5" width="18" height="16" rx="2" />
-                <path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5" strokeLinecap="round" />
-              </svg>
-              Add to calendar
-            </button>
+            {upcoming && (
+              <>
+                <a
+                  href="#results"
+                  className="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/5"
+                >
+                  Latest results
+                </a>
+                <button
+                  onClick={() => downloadEventIcs(event)}
+                  title="Download .ics for your calendar"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white/80 transition-colors hover:bg-white/5"
+                >
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
+                    <rect x="3" y="5" width="18" height="16" rx="2" />
+                    <path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5" strokeLinecap="round" />
+                  </svg>
+                  Add to calendar
+                </button>
+              </>
+            )}
           </div>
         </div>
       </div>
