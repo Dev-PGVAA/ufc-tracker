@@ -10,7 +10,7 @@ export interface Countdown {
 
 export function countdownTo(iso: string, now: number = Date.now()): Countdown {
   const diff = new Date(iso).getTime() - now;
-  if (diff <= 0) {
+  if (!Number.isFinite(diff) || diff <= 0) {
     return { days: 0, hours: 0, minutes: 0, seconds: 0, done: true };
   }
   const seconds = Math.floor(diff / 1000) % 60;
@@ -31,6 +31,13 @@ const TIME_FMT = new Intl.DateTimeFormat("en-US", {
   minute: "2-digit",
 });
 
+const FULL_DATE_FMT = new Intl.DateTimeFormat("en-US", {
+  weekday: "long",
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+});
+
 export function formatDate(iso: string): string {
   return DATE_FMT.format(new Date(iso));
 }
@@ -40,23 +47,19 @@ export function formatTime(iso: string): string {
 }
 
 export function formatFullDate(iso: string): string {
-  return new Intl.DateTimeFormat("en-US", {
-    weekday: "long",
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-  }).format(new Date(iso));
+  return FULL_DATE_FMT.format(new Date(iso));
 }
 
 export function pad(n: number): string {
   return n.toString().padStart(2, "0");
 }
 
-/** Short relative label until an event, e.g. "in 3d", "in 4h", "in 12m", "Now". */
+/** Short relative label until an event, e.g. "in 3d 4h", "in 12m", "in <1m", "Live now". */
 export function relativeTime(iso: string, now: number = Date.now()): string {
   const diff = new Date(iso).getTime() - now;
-  if (diff <= 0) return "Done";
+  if (!Number.isFinite(diff) || diff <= 0) return "Live now";
   const mins = Math.floor(diff / 60000);
+  if (mins < 1) return "in <1m";
   if (mins < 60) return `in ${mins}m`;
   const hours = Math.floor(mins / 60);
   if (hours < 24) return `in ${hours}h ${mins % 60}m`;
@@ -86,12 +89,13 @@ export function parseRecord(record?: string): RecordStats | null {
   return { wins, losses, draws, total, winPct: Math.round((wins / total) * 100) };
 }
 
-/** Country flag emoji is unreliable from ESPN; we just expose initials fallback. */
+/** Monogram initials fallback when a fighter photo is unavailable. */
 export function initials(name: string): string {
-  return name
-    .split(/\s+/)
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "?";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return parts
     .map((p) => p[0])
-    .filter(Boolean)
     .slice(0, 2)
     .join("")
     .toUpperCase();

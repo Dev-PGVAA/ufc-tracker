@@ -1,16 +1,23 @@
 import type { MmaEvent } from "@/types";
 
+const PLACEHOLDER_RE = /^(?:tba|tbd)$/i;
+
 export function Marquee({ events }: { events: MmaEvent[] }) {
   const names = Array.from(
     new Set(
       events
         .flatMap((e) => e.fights.filter((f) => f.isMain))
         .flatMap((f) => f.fighters.map((x) => x.name))
+        .filter((name) => name && !PLACEHOLDER_RE.test(name.trim()))
     )
   ).slice(0, 16);
 
   if (names.length === 0) return null;
-  const loop = [...names, ...names];
+
+  // Repeat short lists so each half-track fills wide viewports without a gap.
+  const tile: string[] = [];
+  while (tile.length < 8) tile.push(...names);
+  const loop = [...tile, ...tile];
 
   return (
     <div className="relative overflow-hidden border-y border-white/5 py-5 [mask-image:linear-gradient(90deg,transparent,black_12%,black_88%,transparent)]">

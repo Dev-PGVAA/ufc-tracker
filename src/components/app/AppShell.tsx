@@ -13,9 +13,11 @@ const LEAGUE_STORAGE_KEY = "octagon:league";
 function initialLeague(): LeagueId {
   // Guarded because the island is also rendered at build time (SSR), where
   // localStorage doesn't exist.
-  if (typeof localStorage !== "undefined") {
+  try {
     const saved = localStorage.getItem(LEAGUE_STORAGE_KEY);
     if (saved && saved in LEAGUES) return saved as LeagueId;
+  } catch {
+    // Private browsing may deny storage access entirely.
   }
   return "ufc";
 }
@@ -24,12 +26,14 @@ export default function AppShell() {
   const [active, setActive] = useState<LeagueId>(initialLeague);
   const league = LEAGUES[active];
 
-  // Drive the global palette + the static nav brand from the active league,
-  // and remember the choice for the next visit.
+  // Drive the global palette + the static nav/footer brand from the active
+  // league, and remember the choice for the next visit.
   useEffect(() => {
     document.documentElement.dataset.theme = league.theme;
-    const brand = document.querySelector("[data-brand-label]");
-    if (brand) brand.textContent = league.label;
+    document.title = `Octagon·Live — ${league.label} Fight Tracker`;
+    for (const el of document.querySelectorAll("[data-brand-label]")) {
+      el.textContent = league.label;
+    }
     try {
       localStorage.setItem(LEAGUE_STORAGE_KEY, league.id);
     } catch {

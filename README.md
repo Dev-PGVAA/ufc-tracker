@@ -5,7 +5,7 @@ results, countdowns and per-bout detail — no backend, no database, no API keys
 
 ## Stack
 
-- **Astro 4** (static output) — shell + landing sections
+- **Astro 7** (static output) — shell + landing sections
 - **React islands** + **Framer Motion** — interactive, animated tracker
 - **Tailwind CSS** — design system
 
@@ -24,16 +24,26 @@ sites** (server-rendered HTML), with the same two-layer model each:
   of truth for the selectors. It extracts fight cards, ranks, countries,
   photos, betting odds and (once finished) per-corner win/loss with
   method/round/time.
-- Neither site sends CORS headers, so the browser fetches through public CORS
-  proxies (`corsproxy.io`, `allorigins`) with fallthrough.
-- Load order: fresh `localStorage` cache → live scrape (merged with the bundled
-  snapshot, which doubles as the deep results archive) → stale cache → snapshot
-  alone. The site keeps working fully offline from the snapshot.
+- Neither site sends CORS headers. Local development uses a same-origin,
+  allowlisted `/__scrape` endpoint to fetch official pages directly. Static
+  deployments try AllOrigins; `corsproxy.io` is no longer used because it
+  requires an API key.
+- Load order: merge the bundled snapshot with validated saved data, render it
+  immediately, then refresh live when the cache expires or Refresh is clicked.
+  A failed live request keeps the saved schedule visible. Empty scrapes fail
+  without replacing snapshots, and refreshes preserve older archived events.
 - Everything is normalized into clean types ([src/types.ts](src/types.ts));
   bump the loader cache-key version whenever the shape changes.
 
+RAF parsing is shared between the browser and build, supports the current and
+legacy official page templates, filters translated sitemap duplicates, and
+converts full/abbreviated dates across regional timezones with daylight-saving
+rules.
+
 Snapshots refresh automatically on every `pnpm build` (`prebuild` runs both
 scrapers), or manually via `pnpm scrape:ufc` / `pnpm scrape:raf`.
+Static hosting should rebuild regularly: public proxy access is best-effort,
+so a static deployment cannot guarantee live freshness by itself.
 
 ## Features
 
@@ -55,8 +65,9 @@ scrapers), or manually via `pnpm scrape:ufc` / `pnpm scrape:raf`.
 ```bash
 pnpm install
 pnpm dev       # http://localhost:4321
+pnpm test      # data parsing, cache and fallback regression tests
 pnpm build     # static site -> dist/
 pnpm preview
 ```
 
-> Demo project. Not affiliated with the UFC or ESPN.
+> Demo project. Not affiliated with the UFC or RAF.

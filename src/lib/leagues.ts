@@ -1,4 +1,4 @@
-import type { LoadResult } from "@/types";
+import type { LoadOptions, LoadResult } from "@/types";
 import { loadUfcEvents } from "@/lib/ufc";
 import { loadRafEvents } from "@/lib/raf";
 
@@ -19,7 +19,7 @@ export interface League {
   /** External events page for the nav "Live" fallback link. */
   eventsUrl: string;
   /** Loads (and caches) this league's events. */
-  load: () => Promise<LoadResult>;
+  load: (options?: LoadOptions) => Promise<LoadResult>;
 }
 
 export const LEAGUES: Record<LeagueId, League> = {

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { MmaEvent } from "@/types";
 import type { League } from "@/lib/leagues";
-import { useEvents, splitEvents } from "./useEvents";
+import { useEvents, splitEvents, hasStarted, isCurrentlyLive } from "./useEvents";
 import { Hero } from "./Hero";
 import { StatsBand } from "./StatsBand";
 import { Marquee } from "./Marquee";
@@ -53,14 +53,14 @@ function ErrorState({ message, onRetry }: { message: string; onRetry: () => void
 }
 
 export default function UfcApp({ league }: { league: League }) {
-  const { status, events, stale, error, reload } = useEvents(league.load);
+  const { status, events, stale, refreshing, error, reload } = useEvents(league.load);
   const [scheduleSel, setScheduleSel] = useState<string>();
   const [resultsSel, setResultsSel] = useState<string>();
 
-  // Calendar → board: select the event in the right board and scroll to it so
-  // the full card (all bouts) is shown, not just the headline bout.
+  // Calendar / Hero → board: select the event in the right board and scroll to
+  // it so the full card (all bouts) is shown, not just the headline bout.
   const pickEvent = (event: MmaEvent) => {
-    const isPast = event.state === "post";
+    const isPast = hasStarted(event);
     if (isPast) setResultsSel(event.id);
     else setScheduleSel(event.id);
     requestAnimationFrame(() => {
@@ -71,19 +71,21 @@ export default function UfcApp({ league }: { league: League }) {
   };
 
   // Drive the static nav "Live" button from real data: active + linked when a
-  // bout is in progress, disabled otherwise.
+  // card is actually in progress, disabled otherwise.
   useEffect(() => {
     const el = document.getElementById("live-link") as HTMLAnchorElement | null;
     if (!el) return;
     const label = el.querySelector("[data-live-label]");
-    const liveEvent = events.find((e) => e.state === "in");
+    const liveEvent = events.find((e) => isCurrentlyLive(e));
     if (liveEvent) {
       el.dataset.live = "true";
+      el.removeAttribute("aria-disabled");
       el.href = liveEvent.url || league.eventsUrl;
       el.title = `Watch ${liveEvent.shortName}`;
       if (label) label.textContent = "Live";
     } else {
       el.dataset.live = "false";
+      el.setAttribute("aria-disabled", "true");
       el.removeAttribute("href");
       el.title = "No live event right now";
       if (label) label.textContent = "Offline";
@@ -96,21 +98,42 @@ export default function UfcApp({ league }: { league: League }) {
   }
 
   const { next, upcoming, past } = splitEvents(events);
+  const showBanner = stale || refreshing;
 
   return (
     <>
-      {stale && (
-        <div className="container-wide pt-28">
+      {showBanner && (
+        <div className="container-wide pt-32 sm:pt-36">
           <div className="rounded-xl border border-gold/30 bg-gold/10 px-4 py-2.5 text-center text-xs text-gold">
-            Showing cached data — live feed is temporarily unreachable.
+            {refreshing ? (
+              <span className="inline-flex items-center gap-2">
+                <span className="h-1.5 w-1.5 animate-ping rounded-full bg-gold" />
+                Refreshing live data…
+              </span>
+            ) : (
+              <>
+                Showing saved data — live updates may be unavailable.
+                <button onClick={reload} className="ml-3 underline hover:text-white">
+                  Refresh
+                </button>
+              </>
+            )}
           </div>
         </div>
       )}
 
       {next ? (
-        <Hero event={next} />
+        <Hero
+          event={next}
+          compactTop={showBanner}
+          onViewCard={() => pickEvent(next)}
+        />
       ) : (
-        <div className="container-wide pt-40 text-center text-white/50">
+        <div
+          className={`container-wide text-center text-white/50 ${
+            showBanner ? "pt-12" : "pt-40"
+          }`}
+        >
           No upcoming events scheduled right now.
         </div>
       )}

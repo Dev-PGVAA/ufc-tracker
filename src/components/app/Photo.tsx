@@ -10,8 +10,8 @@ const RING: Record<Corner, string> = {
 };
 
 /**
- * Fighter headshot with a graceful monogram fallback. ESPN headshots 404 for
- * lesser-known fighters, so we always render *something* on error.
+ * Fighter headshot with a graceful monogram fallback when a promotion photo is
+ * missing or fails to load.
  */
 export function Photo({
   fighter,
@@ -26,14 +26,17 @@ export function Photo({
   dim?: boolean;
   glow?: boolean;
 }) {
-  const [failed, setFailed] = useState(false);
+  // Key error state by URL so swapping fighters resets fallback cleanly.
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const [failedFlagSrc, setFailedFlagSrc] = useState<string | null>(null);
   const dims = {
     md: "h-12 w-12 text-base",
     lg: "h-20 w-20 text-xl",
     xl: "h-28 w-28 text-3xl sm:h-32 sm:w-32",
   }[size];
 
-  const hasPhoto = Boolean(fighter.photo) && !failed;
+  const hasPhoto = Boolean(fighter.photo) && failedSrc !== fighter.photo;
+  const hasFlag = Boolean(fighter.flag) && failedFlagSrc !== fighter.flag;
 
   return (
     <span className={`relative inline-grid shrink-0 place-items-center ${dims}`}>
@@ -49,7 +52,7 @@ export function Photo({
             alt={fighter.name}
             loading="lazy"
             decoding="async"
-            onError={() => setFailed(true)}
+            onError={() => setFailedSrc(fighter.photo ?? null)}
             className={`h-full w-full scale-110 object-cover object-top ${
               dim ? "opacity-50 grayscale" : ""
             }`}
@@ -65,7 +68,7 @@ export function Photo({
           {initials(fighter.name)}
         </span>
       )}
-      {fighter.flag && (
+      {hasFlag && (
         <img
           src={fighter.flag}
           alt={fighter.country ?? ""}
@@ -73,9 +76,7 @@ export function Photo({
           decoding="async"
           width={22}
           height={16}
-          onError={(e) => {
-            e.currentTarget.style.display = "none";
-          }}
+          onError={() => setFailedFlagSrc(fighter.flag ?? null)}
           className="absolute -bottom-1 right-0 h-4 w-[22px] rounded-[2px] object-cover ring-2 ring-ink-900"
         />
       )}

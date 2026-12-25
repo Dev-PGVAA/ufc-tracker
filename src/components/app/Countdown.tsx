@@ -32,7 +32,14 @@ export function Countdown({ iso }: { iso: string }) {
   const [c, setC] = useState<CountdownT>(() => countdownTo(iso));
 
   useEffect(() => {
-    const id = setInterval(() => setC(countdownTo(iso)), 1000);
+    const initial = countdownTo(iso);
+    setC(initial);
+    if (initial.done) return;
+    const id = setInterval(() => {
+      const next = countdownTo(iso);
+      setC(next);
+      if (next.done) clearInterval(id);
+    }, 1000);
     return () => clearInterval(id);
   }, [iso]);
 
@@ -43,7 +50,7 @@ export function Countdown({ iso }: { iso: string }) {
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blood opacity-75" />
           <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-blood" />
         </span>
-        Fight week is live
+        Fight night is live
       </div>
     );
   }

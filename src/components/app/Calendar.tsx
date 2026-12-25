@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Fight, MmaEvent } from "@/types";
 import { formatTime } from "@/lib/format";
 
@@ -37,16 +37,25 @@ export function Calendar({
   const initial = useMemo(() => {
     const now = Date.now();
     const next =
-      events.find((e) => +new Date(e.date) >= now) ?? events[events.length - 1];
+      events.find((e) => Date.parse(e.date) >= now) ?? events[events.length - 1];
     return next ? new Date(next.date) : new Date();
   }, [events]);
+
+  const initialKey = dayKey(initial);
+  const touched = useRef(false);
 
   const [cursor, setCursor] = useState(
     () => new Date(initial.getFullYear(), initial.getMonth(), 1)
   );
-  const [selectedKey, setSelectedKey] = useState<string | null>(() =>
-    dayKey(initial)
-  );
+  const [selectedKey, setSelectedKey] = useState<string | null>(initialKey);
+
+  // Follow live refreshes to the newly discovered next event until the user
+  // manually browses another month or day.
+  useEffect(() => {
+    if (touched.current) return;
+    setCursor(new Date(initial.getFullYear(), initial.getMonth(), 1));
+    setSelectedKey(initialKey);
+  }, [initialKey, initial]);
 
   const year = cursor.getFullYear();
   const month = cursor.getMonth();
@@ -58,7 +67,15 @@ export function Calendar({
   for (let d = 1; d <= daysInMonth; d++) cells.push(d);
   while (cells.length % 7 !== 0) cells.push(null);
 
-  const shift = (delta: number) => setCursor(new Date(year, month + delta, 1));
+  const shift = (delta: number) => {
+    touched.current = true;
+    setCursor(new Date(year, month + delta, 1));
+  };
+
+  const pickDay = (key: string) => {
+    touched.current = true;
+    setSelectedKey(key);
+  };
 
   const selectedEvents = selectedKey ? byDay.get(selectedKey) ?? [] : [];
   const todayKey = dayKey(new Date());
@@ -105,7 +122,7 @@ export function Calendar({
             <button
               key={i}
               disabled={!has}
-              onClick={() => setSelectedKey(key)}
+              onClick={() => pickDay(key)}
               className={`relative grid aspect-square place-items-center rounded-md text-xs transition-colors ${
                 isSelected && has
                   ? "bg-blood font-semibold text-white shadow-glow"
@@ -129,7 +146,7 @@ export function Calendar({
       <div className="mt-4 border-t border-white/5 pt-3">
         {selectedEvents.length === 0 ? (
           <p className="py-2 text-center text-[11px] text-white/30">
-            Red days have fights — tap one.
+            Highlighted days have fights — tap one.
           </p>
         ) : (
           <div className="flex flex-col gap-2">

@@ -9,8 +9,8 @@ interface Props {
 }
 
 const {
-  title = "Octagon·Live — UFC Fight Tracker",
-  description = "Live UFC fight cards, results and countdowns. Fully client-side, no backend.",
+  title = "Octagon·Live — UFC & RAF Fight Tracker",
+  description = "Live UFC and RAF fight cards, results and countdowns. Fully client-side, no backend.",
 } = Astro.props;
 ---
 
@@ -33,6 +33,12 @@ const {
       href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script is:inline>
+      try {
+        var l = localStorage.getItem("octagon:league");
+        if (l === "ufc" || l === "raf") document.documentElement.dataset.theme = l;
+      } catch (e) {}
+    </script>
   </head>
   <body id="top">
     <!-- Fixed ambient background: grid + radial blood glow + grain -->

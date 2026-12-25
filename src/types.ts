@@ -1,5 +1,4 @@
-// Normalized domain types. The raw ESPN payload is messy and deeply nested;
-// everything in the UI consumes these clean shapes instead.
+// Normalized domain types shared across every promotion scraper and the UI.
 
 export type FightState = "pre" | "in" | "post";
 
@@ -7,7 +6,7 @@ export interface Fighter {
   id?: string;
   name: string;
   shortName: string;
-  /** Country flag image URL, when ESPN provides one. */
+  /** Country flag image URL, when provided by the promotion site. */
   flag?: string;
   /** Country display name, from the flag's alt text. */
   country?: string;
@@ -63,4 +62,10 @@ export interface LoadResult {
   events: MmaEvent[];
   /** True when served from cache/snapshot because the live source failed. */
   stale: boolean;
+}
+
+/** Initial saved data can render while a live refresh is still running. */
+export interface LoadOptions {
+  force?: boolean;
+  onUpdate?: (result: LoadResult) => void;
 }

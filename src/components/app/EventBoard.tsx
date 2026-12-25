@@ -1,8 +1,9 @@
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { Fight, MmaEvent } from "@/types";
 import { formatDate, formatTime } from "@/lib/format";
 import { downloadEventIcs } from "@/lib/ics";
+import { effectiveEventState, hasStarted } from "./useEvents";
 import { FightRow } from "./FightRow";
 import { FightDetail } from "./FightDetail";
 import { useFavorites } from "./useFavorites";
@@ -17,11 +18,13 @@ function EventRailItem({
   event,
   active,
   starred,
+  railLayoutId,
   onSelect,
 }: {
   event: MmaEvent;
   active: boolean;
   starred: boolean;
+  railLayoutId: string;
   onSelect: () => void;
 }) {
   const main = event.fights.find((f) => f.isMain) ?? event.fights[0];
@@ -36,7 +39,7 @@ function EventRailItem({
     >
       {active && (
         <motion.span
-          layoutId="rail-active"
+          layoutId={railLayoutId}
           className="absolute inset-y-2 left-0 w-[3px] rounded-full bg-blood"
           transition={{ type: "spring", stiffness: 400, damping: 32 }}
         />
@@ -50,7 +53,7 @@ function EventRailItem({
           )}
           {formatDate(event.date)}
         </span>
-        <StatePill state={event.state} />
+        <StatePill state={effectiveEventState(event)} />
       </div>
       <p className="mt-1 truncate text-sm font-semibold text-white/90">
         {event.shortName}
@@ -66,6 +69,8 @@ function matchesQuery(event: MmaEvent, q: string): boolean {
   const needle = q.trim().toLowerCase();
   if (!needle) return true;
   if (event.name.toLowerCase().includes(needle)) return true;
+  if (event.shortName.toLowerCase().includes(needle)) return true;
+  if (event.venue?.city?.toLowerCase().includes(needle)) return true;
   return event.fights.some((f) =>
     f.fighters.some((x) => x.name.toLowerCase().includes(needle))
   );
@@ -85,6 +90,7 @@ export function EventBoard({
   selectedId?: string;
   onSelectId?: (id: string) => void;
 }) {
+  const railLayoutId = `rail-active-${useId()}`;
   const [query, setQuery] = useState("");
   const [favOnly, setFavOnly] = useState(false);
   const [internalId, setInternalId] = useState(events[0]?.id);
@@ -97,11 +103,18 @@ export function EventBoard({
     onSelectId?.(id);
   };
 
-  // Clear the search filter whenever selection changes so the picked event is
-  // always visible (e.g. when chosen from the calendar).
+  // Only reset filters when a parent-driven selection (e.g. from the calendar
+  // or hero button) targets an event hidden by the active filter — clicking a
+  // search result in the rail keeps the user's query intact.
   useEffect(() => {
-    setQuery("");
-  }, [selectedId]);
+    if (!controlledId) return;
+    const target = events.find((e) => e.id === controlledId);
+    if (!target) return;
+    if (query && !matchesQuery(target, query)) setQuery("");
+    if (favOnly && favorites.size > 0 && !hasFavorite(target, favorites)) {
+      setFavOnly(false);
+    }
+  }, [controlledId, events]);
 
   const filtered = searchable
     ? events.filter(
@@ -112,6 +125,10 @@ export function EventBoard({
     : events;
   const selected =
     filtered.find((e) => e.id === selectedId) ?? filtered[0] ?? events[0];
+
+  useEffect(() => {
+    setOpenFight(null);
+  }, [selected?.id]);
 
   if (events.length === 0 || !selected) {
     return (
@@ -124,6 +141,7 @@ export function EventBoard({
   const place = [selected.venue?.city, selected.venue?.country]
     .filter(Boolean)
     .join(", ");
+  const isUpcoming = !hasStarted(selected);
 
   return (
     <div className="grid gap-5 xl:grid-cols-[260px_1fr]">
@@ -147,9 +165,22 @@ export function EventBoard({
               <input
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
+                aria-label="Search fighter or event"
                 placeholder="Search fighter or event…"
-                className="w-full rounded-lg border border-white/10 bg-ink-900/60 py-2 pl-9 pr-3 text-sm text-white/90 outline-none placeholder:text-white/30 focus:border-blood/50"
+                className="w-full rounded-lg border border-white/10 bg-ink-900/60 py-2 pl-9 pr-8 text-sm text-white/90 outline-none placeholder:text-white/30 focus:border-blood/50"
               />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery("")}
+                  aria-label="Clear search"
+                  className="absolute right-2 top-1/2 grid h-5 w-5 -translate-y-1/2 place-items-center rounded text-white/40 transition-colors hover:text-white"
+                >
+                  <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.2">
+                    <path d="M6 6l12 12M18 6 6 18" strokeLinecap="round" />
+                  </svg>
+                </button>
+              )}
             </div>
             {favorites.size > 0 && (
               <button
@@ -183,6 +214,7 @@ export function EventBoard({
                 event={e}
                 active={e.id === selected?.id}
                 starred={hasFavorite(e, favorites)}
+                railLayoutId={railLayoutId}
                 onSelect={() => selectId(e.id)}
               />
             ))
@@ -225,7 +257,7 @@ export function EventBoard({
                 </p>
               </div>
               <div className="flex items-center gap-2">
-                {selected.state === "pre" && (
+                {isUpcoming && (
                   <button
                     onClick={() => downloadEventIcs(selected)}
                     title="Add to calendar (.ics)"

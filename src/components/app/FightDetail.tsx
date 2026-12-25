@@ -9,6 +9,13 @@ import { RankBadge } from "./ui";
 
 const UNANNOUNCED = new Set(["TBA", "TBD"]);
 
+function resultLabel(fighter: Fighter, hasWinner: boolean, detail: string): string {
+  if (hasWinner) return fighter.winner ? "Win" : "Loss";
+  if (/no contest|could not continue|\bnc\b/i.test(detail)) return "NC";
+  if (/draw|decision/i.test(detail)) return "Draw";
+  return "—";
+}
+
 function TaleRow({
   a,
   label,
@@ -68,13 +75,15 @@ function Corner({
   fighter,
   corner,
   state,
+  hasWinner,
 }: {
   fighter: Fighter;
   corner: "red" | "blue";
   state: Fight["state"];
+  hasWinner: boolean;
 }) {
   const won = state === "post" && fighter.winner;
-  const lost = state === "post" && !fighter.winner;
+  const lost = state === "post" && hasWinner && !fighter.winner;
   const accent = corner === "red" ? "text-blood" : "text-sky-400";
   return (
     <div className="flex flex-1 flex-col items-center text-center">
@@ -153,8 +162,7 @@ function WinBar({
 }
 
 function WinRate({ a, b }: { a: Fighter; b: Fighter }) {
-  // Only meaningful when at least one career record is known (the UFC feed
-  // has no records, so this section usually shows for RAF/cached data only).
+  // Only meaningful when at least one career record is known.
   if (!parseRecord(a.record) && !parseRecord(b.record)) return null;
   return (
     <section>
@@ -180,6 +188,8 @@ export function FightDetail({
 }) {
   const [a, b] = fight.fighters;
   const finished = fight.state === "post";
+  const live = fight.state === "in";
+  const hasWinner = a.winner || b.winner;
 
   // Esc to close + lock background scroll while open.
   useEffect(() => {
@@ -210,6 +220,7 @@ export function FightDetail({
       <motion.div
         role="dialog"
         aria-modal="true"
+        aria-label={`${a.name} vs ${b.name}`}
         onClick={(e) => e.stopPropagation()}
         initial={{ opacity: 0, y: 30, scale: 0.98 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -249,12 +260,20 @@ export function FightDetail({
 
           {/* matchup */}
           <div className="mt-6 flex items-start gap-3">
-            <Corner fighter={a} corner="red" state={fight.state} />
+            <Corner fighter={a} corner="red" state={fight.state} hasWinner={hasWinner} />
             <div className="flex flex-col items-center pt-6">
               <span className="font-display text-3xl italic text-white/70">VS</span>
               {finished ? (
                 <span className="mt-1 text-center text-[10px] font-semibold uppercase tracking-wider text-white/35">
                   {fight.detail || "Final"}
+                </span>
+              ) : live ? (
+                <span className="mt-1.5 inline-flex items-center gap-1.5 rounded-full bg-blood/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-blood-bright">
+                  <span className="relative flex h-1.5 w-1.5">
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blood opacity-75" />
+                    <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-blood" />
+                  </span>
+                  Live
                 </span>
               ) : (
                 <div className="mt-1.5 flex flex-col items-center">
@@ -267,7 +286,7 @@ export function FightDetail({
                 </div>
               )}
             </div>
-            <Corner fighter={b} corner="blue" state={fight.state} />
+            <Corner fighter={b} corner="blue" state={fight.state} hasWinner={hasWinner} />
           </div>
         </div>
 
@@ -289,12 +308,16 @@ export function FightDetail({
               {(a.record || b.record) && (
                 <TaleRow a={a.record ?? ""} label="Record" b={b.record ?? ""} />
               )}
-              <TaleRow a={a.country ?? ""} label="Country" b={b.country ?? ""} />
+              {(a.country || b.country) && (
+                <TaleRow a={a.country ?? ""} label="Country" b={b.country ?? ""} />
+              )}
               <TaleRow
-                a={finished ? (a.winner ? "Win" : "Loss") : "—"}
+                a={finished ? resultLabel(a, hasWinner, fight.detail) : "—"}
                 label="Result"
-                b={finished ? (b.winner ? "Win" : "Loss") : "—"}
-                highlight={finished ? (a.winner ? "a" : "b") : undefined}
+                b={finished ? resultLabel(b, hasWinner, fight.detail) : "—"}
+                highlight={
+                  finished && hasWinner ? (a.winner ? "a" : "b") : undefined
+                }
               />
             </div>
           </section>

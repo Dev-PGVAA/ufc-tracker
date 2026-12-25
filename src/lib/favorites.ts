@@ -29,6 +29,19 @@ function persist(next: ReadonlySet<string>): void {
   }
 }
 
+function notify(): void {
+  for (const l of listeners) l();
+}
+
+// Keep followed fighters in sync across open tabs.
+if (typeof window !== "undefined") {
+  window.addEventListener("storage", (e) => {
+    if (e.key !== STORAGE_KEY) return;
+    snapshot = load();
+    notify();
+  });
+}
+
 export function getFavorites(): ReadonlySet<string> {
   return snapshot;
 }
@@ -39,7 +52,7 @@ export function toggleFavorite(name: string): void {
   else next.add(name);
   snapshot = next;
   persist(next);
-  for (const l of listeners) l();
+  notify();
 }
 
 export function subscribeFavorites(listener: Listener): () => void {

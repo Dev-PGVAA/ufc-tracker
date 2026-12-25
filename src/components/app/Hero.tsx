@@ -18,16 +18,17 @@ function Corner({
   const fromX = side === "red" ? -60 : 60;
   const accent = side === "red" ? "text-blood" : "text-sky-400";
   const finished = main.state === "post";
+  const hasWinner = main.fighters[0].winner || main.fighters[1].winner;
   const won = finished && fighter.winner;
-  const lost = finished && !fighter.winner;
+  const lost = finished && hasWinner && !fighter.winner;
 
   return (
     <motion.div
       initial={{ opacity: 0, x: fromX }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
-      className={`flex items-center gap-4 ${
-        side === "red" ? "flex-row text-left" : "flex-row-reverse text-right"
+      className={`flex min-w-0 flex-col items-center gap-3 text-center sm:gap-4 ${
+        side === "red" ? "sm:flex-row sm:text-left" : "sm:flex-row-reverse sm:text-right"
       }`}
     >
       <Photo
@@ -37,15 +38,15 @@ function Corner({
         dim={lost}
         glow={won}
       />
-      <div className={side === "red" ? "items-start" : "items-end"}>
+      <div className="min-w-0">
         <span className={`text-[11px] font-bold uppercase tracking-[0.3em] ${accent}`}>
           {side} corner
         </span>
-        <h3 className="mt-1 font-display text-2xl uppercase leading-none sm:text-3xl lg:text-4xl">
+        <h3 className="mt-1 break-words font-display text-xl uppercase leading-none sm:text-3xl lg:text-4xl">
           {fighter.name}
         </h3>
         <div
-          className={`mt-2 flex items-center gap-2 ${side === "blue" ? "flex-row-reverse" : ""}`}
+          className={`mt-2 flex items-center justify-center gap-2 ${side === "blue" ? "sm:flex-row-reverse sm:justify-start" : "sm:justify-start"}`}
         >
           <RankBadge rank={fighter.rank} />
           {fighter.record && (
@@ -62,14 +63,27 @@ function Corner({
   );
 }
 
-export function Hero({ event }: { event: MmaEvent }) {
+export function Hero({
+  event,
+  compactTop = false,
+  onViewCard,
+}: {
+  event: MmaEvent;
+  compactTop?: boolean;
+  onViewCard?: () => void;
+}) {
   const main = event.fights.find((f) => f.isMain) ?? event.fights[0];
   const place = [event.venue?.city, event.venue?.country]
     .filter(Boolean)
     .join(", ");
 
   return (
-    <section id="next" className="relative scroll-mt-24 overflow-x-clip pt-32 sm:pt-40">
+    <section
+      id="next"
+      className={`relative scroll-mt-24 overflow-x-clip ${
+        compactTop ? "pt-10 sm:pt-12" : "pt-32 sm:pt-40"
+      }`}
+    >
       <div className="container-wide">
         {/* Rotating octagon cage backdrop — centered, counter-rotating rings */}
         <div className="pointer-events-none absolute left-1/2 top-[42%] -z-10 h-[620px] w-[620px] -translate-x-1/2 -translate-y-1/2">
@@ -146,13 +160,13 @@ export function Hero({ event }: { event: MmaEvent }) {
         </motion.div>
 
         {/* Headline bout */}
-        <div className="mt-12 grid grid-cols-[1fr_auto_1fr] items-center gap-3 sm:gap-6">
+        <div className="mt-12 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3 sm:gap-6">
           <Corner event={event} side="red" />
           <motion.div
             initial={{ scale: 0.6, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 0.45, type: "spring", stiffness: 220, damping: 14 }}
-            className="relative grid h-16 w-16 place-items-center sm:h-20 sm:w-20"
+            className="relative grid h-12 w-12 place-items-center sm:h-20 sm:w-20"
           >
             <span className="absolute inset-0 animate-pulse-ring rounded-full border border-blood/40" />
             <span className="font-display text-2xl italic text-white sm:text-3xl">
@@ -174,6 +188,14 @@ export function Hero({ event }: { event: MmaEvent }) {
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a
               href="#schedule"
+              onClick={
+                onViewCard
+                  ? (e) => {
+                      e.preventDefault();
+                      onViewCard();
+                    }
+                  : undefined
+              }
               className="rounded-full bg-blood px-6 py-3 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-105"
             >
               View full card

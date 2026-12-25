@@ -21,17 +21,27 @@ export function englishUrl(url) {
 }
 
 const NUMBERED_EVENT_RE = /^UFC \d+$/;
+const SUFFIX_RE = /^(?:Jr\.?|Sr\.?|II|III|IV|V)$/i;
 
 function decode(s) {
   return s
     .replace(/&amp;/g, "&")
-    .replace(/&#x27;/g, "'")
-    .replace(/&#0?39;/g, "'")
+    .replace(/&apos;|&#(?:x27|0?39);/gi, "'")
     .replace(/&quot;/g, '"')
-    .replace(/&nbsp;/g, " ");
+    .replace(/&nbsp;/g, " ")
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)));
 }
 
 const clean = (s) => decode(s ?? "").replace(/\s+/g, " ").trim();
+
+function shortName(name) {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length >= 2 && SUFFIX_RE.test(parts[parts.length - 1])) {
+    return `${parts[parts.length - 2]} ${parts[parts.length - 1]}`;
+  }
+  return parts[parts.length - 1] || name;
+}
 
 /** Strip tags and collapse whitespace-separated text lines. */
 function textLines(html) {
@@ -58,7 +68,13 @@ export function parseEventsListing(html) {
       /c-card-event--result__headline">\s*<a href="([^"]+)">([^<]+)<\/a>/
     );
     if (!head) continue;
-    const url = UFC_ORIGIN + head[1].split("#")[0];
+    let url;
+    try {
+      const parsed = new URL(decode(head[1]).split("#")[0], UFC_ORIGIN);
+      url = `${parsed.origin}${parsed.pathname}`;
+    } catch {
+      continue;
+    }
     if (seen.has(url)) continue;
     seen.add(url);
     const ts = card.match(/data-main-card-timestamp="(\d+)"/);
@@ -76,7 +92,7 @@ export function parseEventsListing(html) {
 function parseCornerName(block, corner) {
   const m = block.match(
     new RegExp(
-      `c-listing-fight__corner-name c-listing-fight__corner-name--${corner}"([\\s\\S]*?)</div>\\s*<`
+      `c-listing-fight__corner-name--${corner}\\b[^>]*>([\\s\\S]*?)<\\/div>`
     )
   );
   if (!m) return "TBA";
@@ -85,10 +101,10 @@ function parseCornerName(block, corner) {
   const name = [given?.[1], family?.[1]].map(clean).filter(Boolean).join(" ");
   // Some fighters (and "TBD" slots) render as bare link text without the
   // given/family spans — take the first line that looks like a name.
-  return name || textLines(m[1]).find((l) => /[A-Za-z]/.test(l)) || "TBA";
+  return name || textLines(m[1]).find((l) => /\p{L}/u.test(l)) || "TBA";
 }
 
-/** Outcome ("win"/"loss") lives inside the per-corner body block. */
+/** Outcome ("win"/"loss"/"draw"/"nc") lives inside the per-corner body block. */
 function parseCornerOutcome(block, corner) {
   const start = block.indexOf(`c-listing-fight__corner-body--${corner}`);
   if (start < 0) return undefined;
@@ -97,8 +113,8 @@ function parseCornerOutcome(block, corner) {
   const rest = block.slice(start + 1);
   const next = rest.search(/c-listing-fight__corner-body--/);
   const section = next >= 0 ? rest.slice(0, next) : rest;
-  const m = section.match(/c-listing-fight__outcome--(win|loss)/);
-  return m?.[1];
+  const m = section.match(/c-listing-fight__outcome--(win|loss|draw|nc)\b/i);
+  return m?.[1]?.toLowerCase();
 }
 
 function parseFightBlock(block, slug, index, eventIso, eventState) {
@@ -110,15 +126,19 @@ function parseFightBlock(block, slug, index, eventIso, eventState) {
   const isTitle = /title/i.test(weightClass);
 
   // Desktop headshots + ranks + countries + odds repeat in mobile markup —
-  // the first red/blue pair is always the desktop one.
+  // the first red/blue pair is always the desktop one. Preserve empty rank
+  // containers so a single ranked fighter's mobile duplicate can't spill into
+  // the unranked opponent's slot.
   const photos = [
     ...block.matchAll(
       /<img[^>]*src="([^"]+)"[^>]*image-style-event-fight-card-upper-body-of-standing-athlete/g
     ),
   ].map((m) => m[1]);
   const ranks = [
-    ...block.matchAll(/c-listing-fight__corner-rank[^>]*>\s*<span>([^<]*)</g),
-  ].map((m) => clean(m[1]));
+    ...block.matchAll(
+      /<([a-z][\w-]*)\b[^>]*c-listing-fight__corner-rank[^>]*>([\s\S]*?)<\/\1>/gi
+    ),
+  ].map((m) => textLines(m[2])[0] ?? "");
   const countries = [
     ...block.matchAll(/c-listing-fight__country-text">([^<]*)</g),
   ].map((m) => clean(m[1]));
@@ -128,18 +148,28 @@ function parseFightBlock(block, slug, index, eventIso, eventState) {
 
   const outcomeA = parseCornerOutcome(block, "red");
   const outcomeB = parseCornerOutcome(block, "blue");
-  const decided = Boolean(outcomeA || outcomeB);
-
-  const live =
-    /c-listing-fight__banner--live(?!\s+hidden)(?![^"]*hidden)/.test(block);
-  const state = decided ? "post" : live ? "in" : eventState;
 
   // "Decision - Split · R5 5:00" — built from the result strip.
   const method = block.match(/c-listing-fight__result-text method">([^<]*)</);
   const round = block.match(/c-listing-fight__result-text round">([^<]*)</);
   const time = block.match(/c-listing-fight__result-text time">([^<]*)</);
+  const methodText = clean(method?.[1]);
+  const decided = Boolean(outcomeA || outcomeB || methodText);
+
+  const live =
+    /c-listing-fight__banner--live(?!\s+hidden)(?![^"]*hidden)/.test(block);
+  const state = decided ? "post" : live ? "in" : eventState;
+
+  const isDraw = outcomeA === "draw" || outcomeB === "draw";
+  const isNc = outcomeA === "nc" || outcomeB === "nc";
+  const outcomePrefix = isDraw && !/\bdraw\b/i.test(methodText)
+    ? "Draw"
+    : isNc && !/\bno contest\b/i.test(methodText)
+      ? "No Contest"
+      : "";
   const finish = [
-    clean(method?.[1]),
+    outcomePrefix,
+    methodText,
     [round?.[1] && `R${clean(round[1])}`, clean(time?.[1])]
       .filter(Boolean)
       .join(" "),
@@ -147,21 +177,23 @@ function parseFightBlock(block, slug, index, eventIso, eventState) {
     .filter(Boolean)
     .join(" · ");
 
-  const fighter = (corner, i) => ({
-    id: undefined,
-    name: parseCornerName(block, corner),
-    shortName: undefined, // filled below
-    flag: undefined,
-    country: countries[i] || undefined,
-    photo: photos[i] || undefined,
-    record: undefined,
-    rank: ranks[i] || undefined,
-    odds: /^[+-]\d+$/.test(odds[i] ?? "") ? odds[i] : undefined,
-    winner: (i === 0 ? outcomeA : outcomeB) === "win",
-  });
+  const fighter = (corner, i) => {
+    const name = parseCornerName(block, corner);
+    return {
+      id: undefined,
+      name,
+      shortName: shortName(name),
+      flag: undefined,
+      country: countries[i] || undefined,
+      photo: photos[i] || undefined,
+      record: undefined,
+      rank: ranks[i] || undefined,
+      odds: /^[+-]\d+$/.test(odds[i] ?? "") ? odds[i] : undefined,
+      winner: (i === 0 ? outcomeA : outcomeB) === "win",
+    };
+  };
   const a = fighter("red", 0);
   const b = fighter("blue", 1);
-  for (const f of [a, b]) f.shortName = f.name.split(" ").slice(-1)[0] || f.name;
 
   const fmid = block.match(/data-fmid="(\d+)"/);
   return {
@@ -196,27 +228,36 @@ function parseVenue(html) {
 export function parseUfcEventPage(html, url, listing = {}) {
   const slug = url.split("/").filter(Boolean).pop() ?? "ufc";
 
-  const h1 = clean(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? "");
-  const shortName = h1 || slug.toUpperCase().replace(/-/g, " ");
+  const h1 = textLines(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? "").join(" ");
+  const shortTitle = h1 || slug.toUpperCase().replace(/-/g, " ");
   const headline = listing.headline;
+  const sameOrPrefixed =
+    headline &&
+    (headline.toLowerCase() === shortTitle.toLowerCase() ||
+      headline.toLowerCase().startsWith(`${shortTitle.toLowerCase()}:`) ||
+      NUMBERED_EVENT_RE.test(headline));
   const name =
-    headline && !NUMBERED_EVENT_RE.test(headline)
-      ? `${shortName}: ${headline}`
-      : headline || shortName;
+    headline && !sameOrPrefixed
+      ? `${shortTitle}: ${headline}`
+      : headline || shortTitle;
 
   const ts =
     html.match(/c-hero__headline-suffix[^>]*data-timestamp="(\d+)"/)?.[1] ??
     listing.timestamp;
-  const eventIso = ts
-    ? new Date(Number(ts) * 1000).toISOString()
-    : new Date().toISOString();
+  if (!ts || !Number.isFinite(Number(ts)) || Number(ts) <= 0) return null;
+  const timestamp = new Date(Number(ts) * 1000);
+  if (!Number.isFinite(+timestamp)) return null;
+  const eventIso = timestamp.toISOString();
 
   const blocks = html.split(/<div class="c-listing-fight"/).slice(1);
-  const started = new Date(eventIso) <= new Date();
-  const anyDecided = blocks.some((b) =>
-    b.includes("c-listing-fight__outcome--win")
+  const started = +timestamp <= Date.now();
+  const allDecided = blocks.length > 0 && blocks.every((b) =>
+    /c-listing-fight__outcome--(win|loss|draw|nc)\b/i.test(b) ||
+    /c-listing-fight__result-text method">\s*[^<\s]/.test(b)
   );
-  const eventState = anyDecided || started ? "post" : "pre";
+  // Results from prelims do not make an ongoing main card a completed event.
+  const expired = Date.now() - +timestamp > 12 * 60 * 60 * 1000;
+  const eventState = allDecided || (started && expired) ? "post" : started ? "in" : "pre";
 
   const fights = blocks.map((b, i) =>
     parseFightBlock(b, slug, i, eventIso, eventState)
@@ -228,7 +269,7 @@ export function parseUfcEventPage(html, url, listing = {}) {
   return {
     id: slug,
     name,
-    shortName,
+    shortName: shortTitle,
     date: eventIso,
     state,
     url,

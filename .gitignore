@@ -4,6 +4,7 @@ dist/
 
 # deps
 node_modules/
+.pnpm-store/
 
 # astro
 .astro/
@@ -20,3 +21,8 @@ node_modules/
 npm-debug.log*
 pnpm-debug.log*
 ufc-tracker-demo.webm
+
+# local tooling
+.claude/
+.graphifyignore
+graphify-out/

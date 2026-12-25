@@ -10,17 +10,19 @@ function FighterCell({
   corner,
   align,
   state,
+  hasWinner,
   favorite,
 }: {
   fighter: Fighter;
   corner: "red" | "blue";
   align: "left" | "right";
   state: Fight["state"];
+  hasWinner: boolean;
   favorite: boolean;
 }) {
   const showResult = state === "post";
   const won = showResult && fighter.winner;
-  const lost = showResult && !fighter.winner;
+  const lost = showResult && hasWinner && !fighter.winner;
   return (
     <div
       className={`flex min-w-0 items-center gap-3 ${
@@ -75,9 +77,11 @@ function FighterCell({
 function Center({ fight }: { fight: Fight }) {
   const finished = fight.state === "post";
   const live = fight.state === "in";
+  const method =
+    finished && fight.detail && fight.detail !== "Final" ? fight.detail : null;
   return (
-    <div className="flex w-16 shrink-0 flex-col items-center gap-1 sm:w-36">
-      <span className="hidden whitespace-nowrap rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-white/55 sm:block">
+    <div className="flex w-16 shrink-0 flex-col items-center gap-1 sm:w-40">
+      <span className="hidden max-w-full truncate whitespace-nowrap rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-white/55 sm:block">
         {fight.weightClass}
       </span>
       <span
@@ -90,6 +94,13 @@ function Center({ fight }: { fight: Fight }) {
       {!finished && !live && fight.date ? (
         <span className="whitespace-nowrap text-[10px] font-semibold tabular-nums text-gold sm:text-[11px]">
           {formatTime(fight.date)}
+        </span>
+      ) : method ? (
+        <span
+          title={method}
+          className="hidden max-w-full truncate text-[9px] font-medium tracking-wide text-white/40 sm:block"
+        >
+          {method}
         </span>
       ) : (
         <span className="hidden text-[9px] font-medium uppercase tracking-wider text-white/30 sm:block">
@@ -110,6 +121,7 @@ export function FightRow({
   onSelect: (fight: Fight) => void;
 }) {
   const [a, b] = fight.fighters;
+  const hasWinner = a.winner || b.winner;
   const favorites = useFavorites();
 
   return (
@@ -135,9 +147,23 @@ export function FightRow({
           Main Event
         </span>
       )}
-      <FighterCell fighter={a} corner="red" align="left" state={fight.state} favorite={favorites.has(a.name)} />
+      <FighterCell
+        fighter={a}
+        corner="red"
+        align="left"
+        state={fight.state}
+        hasWinner={hasWinner}
+        favorite={favorites.has(a.name)}
+      />
       <Center fight={fight} />
-      <FighterCell fighter={b} corner="blue" align="right" state={fight.state} favorite={favorites.has(b.name)} />
+      <FighterCell
+        fighter={b}
+        corner="blue"
+        align="right"
+        state={fight.state}
+        hasWinner={hasWinner}
+        favorite={favorites.has(b.name)}
+      />
 
       {/* hover overlay: dim the whole row, accent label on top */}
       <span className="pointer-events-none absolute inset-0 grid place-items-center rounded-2xl bg-ink-950/70 opacity-0 backdrop-blur-[2px] transition-opacity duration-200 group-hover:opacity-100">

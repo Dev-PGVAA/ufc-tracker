@@ -8,7 +8,7 @@
 //
 // Re-run on every build (or manually via `pnpm scrape:ufc`).
 
-import { writeFile, mkdir } from "node:fs/promises";
+import { saveSnapshot } from "./save-snapshot.mjs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -30,6 +30,7 @@ const LISTING_PAGES = 3;
 async function fetchText(url) {
   const res = await fetch(url, {
     headers: { "User-Agent": "Mozilla/5.0 (ufc-scraper)" },
+    signal: AbortSignal.timeout(15_000),
   });
   if (!res.ok) throw new Error(`${url} → ${res.status}`);
   return res.text();
@@ -64,19 +65,18 @@ async function main() {
         entry.url,
         entry
       );
-      if (ev) events.push(ev);
+      if (!ev) throw new Error("No fight card parsed");
+      events.push(ev);
       console.log(
-        `  ✓ ${(ev?.shortName ?? "?").padEnd(18)} ${String(ev?.fights.length ?? 0).padStart(2)} bouts  ${ev?.state ?? "-"}  ${ev?.venue?.city ?? ""}`
+        `  ✓ ${ev.shortName.padEnd(18)} ${String(ev.fights.length).padStart(2)} bouts  ${ev.state}  ${ev.venue?.city ?? ""}`
       );
     } catch (err) {
       console.warn(`  ✗ ${entry.url}: ${err.message}`);
     }
   }
 
-  events.sort((a, b) => +new Date(a.date) - +new Date(b.date));
-  await mkdir(dirname(OUT), { recursive: true });
-  await writeFile(OUT, JSON.stringify(events, null, 2));
-  console.log(`\nWrote ${events.length} events → ${OUT}`);
+  const count = await saveSnapshot(OUT, events);
+  console.log(`\nWrote ${count} events (${events.length} refreshed) → ${OUT}`);
 }
 
 main().catch((e) => {
