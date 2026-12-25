@@ -54,7 +54,7 @@ export default function AppShell() {
                 aria-pressed={on}
                 onClick={() => setActive(id)}
                 className={
-                  "shrink-0 rounded-full px-2 py-2 text-xs font-bold uppercase tracking-wide transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-white sm:px-5 sm:text-sm " +
+                  "shrink-0 rounded-full px-1.5 py-2 text-xs font-bold uppercase tracking-normal transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-white sm:px-5 sm:text-sm sm:tracking-wide " +
                   (on
                     ? "bg-blood text-white shadow-glow"
                     : "text-white/50 hover:text-white hover:bg-white/5")

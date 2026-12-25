@@ -149,7 +149,7 @@ export default function UfcApp({ league }: { league: League }) {
       </div>
 
       <div className="container-wide pt-24">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
           {/* Left: schedule + results */}
           <div className="min-w-0 space-y-20">
             <section id="schedule" className="scroll-mt-32">

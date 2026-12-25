@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { createPortal } from "react-dom";
 import { motion } from "framer-motion";
 import type { Fight, Fighter, MmaEvent } from "@/types";
 import { toggleFavorite } from "@/lib/favorites";
@@ -209,9 +210,9 @@ export function FightDetail({
 
   const hasOdds = Boolean(a.odds || b.odds);
 
-  return (
+  return createPortal(
     <motion.div
-      className="fixed inset-0 z-[60] grid place-items-end overflow-y-auto bg-black/70 p-3 backdrop-blur-md sm:place-items-center sm:p-6"
+      className="fixed inset-0 z-[60] grid grid-cols-1 place-items-end bg-black/70 p-3 backdrop-blur-md sm:place-items-center sm:p-6"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
@@ -226,12 +227,12 @@ export function FightDetail({
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: 20, scale: 0.98 }}
         transition={{ type: "spring", stiffness: 260, damping: 26 }}
-        className="card-surface relative w-full max-w-2xl overflow-hidden shadow-card"
+        className="card-surface relative max-h-[calc(100dvh-1.5rem)] w-full max-w-2xl overflow-y-auto shadow-card sm:max-h-[calc(100dvh-3rem)]"
       >
         {/* glow header band */}
         <div className="relative border-b border-white/5 bg-gradient-to-b from-blood/[0.12] to-transparent px-5 pb-6 pt-5 sm:px-7">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
+          <div className="flex items-start justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white/60">
                 {fight.weightClass}
               </span>
@@ -250,7 +251,7 @@ export function FightDetail({
             <button
               onClick={onClose}
               aria-label="Close"
-              className="grid h-8 w-8 place-items-center rounded-full border border-white/10 text-white/60 transition-colors hover:bg-white/10 hover:text-white"
+              className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-white/10 text-white/60 transition-colors hover:bg-white/10 hover:text-white"
             >
               <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M6 6l12 12M18 6 6 18" strokeLinecap="round" />
@@ -374,7 +375,8 @@ export function FightDetail({
           </section>
         </div>
       </motion.div>
-    </motion.div>
+    </motion.div>,
+    document.body
   );
 }
 

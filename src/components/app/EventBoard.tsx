@@ -144,7 +144,7 @@ export function EventBoard({
   const isUpcoming = !hasStarted(selected);
 
   return (
-    <div className="grid gap-5 xl:grid-cols-[260px_1fr]">
+    <div className="grid grid-cols-1 gap-5 xl:grid-cols-[260px_minmax(0,1fr)]">
       {/* Event rail */}
       <div className="card-surface flex max-h-[420px] flex-col p-2 xl:max-h-[560px]">
         {searchable && (
@@ -231,7 +231,7 @@ export function EventBoard({
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.3 }}
-            className="p-5 sm:p-6"
+            className="p-3 sm:p-6"
           >
             <div className="flex flex-wrap items-start justify-between gap-3 border-b border-white/5 pb-5">
               <div>

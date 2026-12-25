@@ -25,14 +25,14 @@ function FighterCell({
   const lost = showResult && hasWinner && !fighter.winner;
   return (
     <div
-      className={`flex min-w-0 items-center gap-3 ${
-        align === "right" ? "flex-row-reverse text-right" : "text-left"
+      className={`flex min-w-0 flex-col items-center gap-1 text-center sm:gap-3 ${
+        align === "right" ? "sm:flex-row-reverse sm:text-right" : "sm:flex-row sm:text-left"
       }`}
     >
       <Photo fighter={fighter} corner={corner} size="md" dim={lost} glow={won} />
-      <div className="min-w-0">
+      <div className="min-w-0 max-w-full">
         <div
-          className={`flex items-center gap-1.5 ${
+          className={`flex min-w-0 items-center justify-center gap-1.5 sm:justify-start ${
             align === "right" ? "flex-row-reverse" : ""
           }`}
         >
@@ -54,14 +54,14 @@ function FighterCell({
             </svg>
           )}
           {won && (
-            <span className="rounded bg-emerald-500/20 px-1 py-px text-[9px] font-bold uppercase text-emerald-400">
+            <span className="shrink-0 rounded bg-emerald-500/20 px-1 py-px text-[9px] font-bold uppercase text-emerald-400">
               W
             </span>
           )}
         </div>
         {(fighter.rank || fighter.record) && (
           <p
-            className={`mt-1 flex items-center gap-1.5 text-[11px] tabular-nums text-white/35 ${
+            className={`mt-1 flex flex-wrap items-center justify-center gap-1.5 text-[11px] tabular-nums text-white/35 sm:justify-start ${
               align === "right" ? "flex-row-reverse" : ""
             }`}
           >
@@ -133,7 +133,7 @@ export function FightRow({
       transition={{ duration: 0.35, delay: index * 0.04, ease: "easeOut" }}
       whileHover={{ scale: 1.01 }}
       whileTap={{ scale: 0.99 }}
-      className={`group relative grid w-full grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-2xl border px-3 py-3 text-left transition-colors sm:gap-4 sm:px-5 ${
+      className={`group relative grid w-full grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 rounded-2xl border px-3 py-3 text-left transition-colors sm:gap-4 sm:px-5 ${
         fight.isMain
           ? "border-blood/30 bg-gradient-to-r from-blood/[0.10] via-transparent to-blood/[0.10] hover:border-blood/50"
           : "border-white/5 bg-white/[0.02] hover:border-white/15 hover:bg-white/[0.05]"
