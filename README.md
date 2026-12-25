@@ -1,75 +1,47 @@
-# Octagon·Live — UFC Fight Tracker
+# Octagon·Live
 
-A landing-style, **fully client-side** UFC fight tracker. Live event cards,
-results, countdowns and per-bout detail — no backend, no database, no API keys.
+A combat sports tracker for UFC, PFL, ONE Championship, OKTAGON MMA, BKFC and Real American Freestyle. Browse upcoming cards, check results, follow fighters and export events to your calendar. Dates and times appear in your local time zone.
 
-## Stack
+Built with Astro, React, Tailwind CSS and Framer Motion. The production site is static. No account, database or API key is required.
 
-- **Astro 7** (static output) — shell + landing sections
-- **React islands** + **Framer Motion** — interactive, animated tracker
-- **Tailwind CSS** — design system
+## Quick start
 
-## Data
+Use Node.js 22.12+ and pnpm.
 
-No APIs at all — both leagues are **parsed straight from the promotions' own
-sites** (server-rendered HTML), with the same two-layer model each:
-
-| League | Source | Build-time snapshot | Live client loader |
-|---|---|---|---|
-| UFC | `ufc.com/events` + event pages | [scripts/scrape-ufc.mjs](scripts/scrape-ufc.mjs) → `public/ufc-events.json` | [src/lib/ufc.ts](src/lib/ufc.ts) via CORS proxy |
-| RAF | `realamericanfreestyle.com` | [scripts/scrape-raf.mjs](scripts/scrape-raf.mjs) → `public/raf-events.json` | [src/lib/raf.ts](src/lib/raf.ts) via CORS proxy |
-
-- The UFC parser ([src/lib/ufc-parse.mjs](src/lib/ufc-parse.mjs)) is **shared
-  verbatim** between the Node build scraper and the browser loader — one source
-  of truth for the selectors. It extracts fight cards, ranks, countries,
-  photos, betting odds and (once finished) per-corner win/loss with
-  method/round/time.
-- Neither site sends CORS headers. Local development uses a same-origin,
-  allowlisted `/__scrape` endpoint to fetch official pages directly. Static
-  deployments try AllOrigins; `corsproxy.io` is no longer used because it
-  requires an API key.
-- Load order: merge the bundled snapshot with validated saved data, render it
-  immediately, then refresh live when the cache expires or Refresh is clicked.
-  A failed live request keeps the saved schedule visible. Empty scrapes fail
-  without replacing snapshots, and refreshes preserve older archived events.
-- Everything is normalized into clean types ([src/types.ts](src/types.ts));
-  bump the loader cache-key version whenever the shape changes.
-
-RAF parsing is shared between the browser and build, supports the current and
-legacy official page templates, filters translated sitemap duplicates, and
-converts full/abbreviated dates across regional timezones with daylight-saving
-rules.
-
-Snapshots refresh automatically on every `pnpm dev` and `pnpm build` (both run
-`pnpm test` and scrape UFC + RAF in parallel), or manually via `pnpm scrape`,
-`pnpm scrape:ufc`, or `pnpm scrape:raf`.
-Static hosting should rebuild regularly: public proxy access is best-effort,
-so a static deployment cannot guarantee live freshness by itself.
-
-## Features
-
-- Hero with the next event, headline bout and a live countdown.
-- Animated **schedule** and **results** boards: event rail + full fight card,
-  search by fighter or event.
-- Click any bout → detail modal: photos, tale of the tape (rank, record,
-  country), result/method, venue & location, betting odds (when listed).
-- **Follow fighters** — star anyone in the bout modal; followed fighters are
-  highlighted on cards, events featuring them get a star in the rail, and a
-  one-tap filter shows only their cards (persisted in `localStorage`).
-- **Add to calendar** — download any upcoming card as an `.ics` file (hero
-  button + per-event button on the schedule board).
-- League switcher (UFC / RAF) with per-league theming, shared UI.
-- Responsive, reduced-motion aware, dark UFC-styled theme.
-
-## Develop
-
-```bash
-pnpm install
-pnpm dev       # runs tests + refreshes UFC/RAF snapshots + starts http://localhost:4321
-pnpm dev:fast  # starts Astro dev server immediately without re-scraping
-pnpm test      # data parsing, cache and fallback regression tests
-pnpm build     # runs tests + refreshes snapshots + builds static site -> dist/
-pnpm preview
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-> Demo project. Not affiliated with the UFC or RAF.
+Open [localhost:4321](http://localhost:4321). The dev command runs tests and refreshes all six leagues in parallel. If a refresh fails, the dev server uses the saved snapshot for that league.
+
+| Command | What it does |
+| --- | --- |
+| `pnpm dev:fast` | Start the dev server using the saved snapshots |
+| `pnpm test` | Run offline parser, snapshot, cache and formatting tests |
+| `pnpm scrape` | Refresh all league snapshots |
+| `pnpm scrape:<league>` | Refresh one league using its ID below |
+| `pnpm build` | Run tests, refresh snapshots and build the site into `dist/` |
+| `pnpm build:static` | Run tests and build from checked-in snapshots |
+| `pnpm preview` | Serve the built site locally |
+
+## Data sources
+
+| ID | Promotion | Official source |
+| --- | --- | --- |
+| `ufc` | UFC | [Event listing and cards](https://www.ufc.com/events) |
+| `pfl` | Professional Fighters League | [Event listing, cards and fight stats](https://pflmma.com/events) |
+| `one` | ONE Championship | [Event listing and cards](https://www.onefc.com/events/) |
+| `oktagon` | OKTAGON MMA | [Event listing and cards](https://oktagonmma.com/en/events/) |
+| `bkfc` | Bare Knuckle Fighting Championship | [Event listing and cards](https://www.bkfc.com/events), plus stats linked by the promotion |
+| `raf` | Real American Freestyle | [Event gallery and cards](https://www.realamericanfreestyle.com/events-gallery) |
+
+Build scripts and browser loaders share parsers. Each promotion has a `public/<league>-events.json` snapshot. Refreshes update matching events and keep older cards in the archive. Announcements appear once the promotion publishes a dated fight card. Fighter photos, rankings, odds and finish details depend on what each source publishes.
+
+The app displays saved cards immediately and checks for updates on a 30-minute interval and when you return to the tab. Use **Refresh** to request an update immediately. Development fetches through a same-origin route restricted to the listed sources. Static builds try a public CORS proxy and use saved data when live requests fail. Schedule regular snapshot builds for a static deployment that needs up-to-date cards.
+
+## License and credits
+
+The application code is licensed under the [MIT License](LICENSE). The bundled [Barlow Condensed](public/fonts/OFL-Barlow.txt), [Inter](public/fonts/OFL-Inter.txt) and [Oswald](public/fonts/OFL-Oswald.txt) fonts use the SIL Open Font License.
+
+Promotion names, images and source content belong to their respective owners. Octagon·Live is an independent project with no affiliation with the listed promotions.

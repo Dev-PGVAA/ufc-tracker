@@ -1,6 +1,6 @@
 import type { LoadOptions, LoadResult, MmaEvent } from "@/types";
 
-// Shared plumbing for the "no backend" scraping loaders (UFC + RAF): fetching
+// Shared plumbing for the "no backend" promotion loaders: fetching
 // cross-origin HTML through public CORS proxies and persisting normalized
 // events in localStorage.
 

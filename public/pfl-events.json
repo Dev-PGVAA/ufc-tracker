@@ -1,0 +1,4647 @@
+[
+  {
+    "id": "pflmena-9",
+    "name": "PFL MENA 9",
+    "shortName": "PFL MENA 9",
+    "date": "2026-05-23T20:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pflmena-9",
+    "venue": {
+      "name": "Dubai",
+      "city": "United Arab Emirates"
+    },
+    "fights": [
+      {
+        "id": "pflmena-9-1451",
+        "weightClass": "Featherweight Quarterfinal",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Mohammed Yahya",
+            "shortName": "Yahya",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AE.jpg",
+            "country": "United Arab Emirates",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9189b2eb4217948d3a72c59c7dc9f800-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Mehdi Saadi",
+            "shortName": "Saadi",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena-9-1452",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "TKO",
+        "fighters": [
+          {
+            "name": "Salah Eddine Hamli",
+            "shortName": "Hamli",
+            "winner": false
+          },
+          {
+            "name": "Ylies Djiroun",
+            "shortName": "Djiroun",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/44b2147f5707c9f8eb8407003b4f91f0.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1453",
+        "weightClass": "Featherweight Quarterfinal",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Hamza Kooheji",
+            "shortName": "Kooheji",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BH.jpg",
+            "country": "Bahrain",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/14a838b45bcf0e64f36bc3b999bfc77b-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Taha Bendaoud",
+            "shortName": "Bendaoud",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cb96f66b18a734b44b002c7ffa4d171d-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1467",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Zamzam Al-Hammadi",
+            "shortName": "Al-Hammadi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AE.jpg",
+            "country": "United Arab Emirates",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e5c53b49e671bcb22cf24bced357ba23-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Abeer Mansour",
+            "shortName": "Mansour",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d8299c487e68e22eefd6513f387f4d75-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1454",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Mohammad Fahmi",
+            "shortName": "Fahmi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IQ.jpg",
+            "country": "Iraq",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/88f0caac8cce1f039afd21bdc19d9b0a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Assem Ghanem",
+            "shortName": "Ghanem",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ffbee4c0fa96580a515315a1465815bd-1-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1455",
+        "weightClass": "Lightweight Quarterfinal",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Ahmed El Sisy",
+            "shortName": "Sisy",
+            "winner": true
+          },
+          {
+            "name": "Harda Karim",
+            "shortName": "Karim",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IQ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b4bdfcb59fc02ebe8b84cfd771d98cfb-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1456",
+        "weightClass": "Lightweight Quarterfinal",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Georges Eid",
+            "shortName": "Eid",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/LB.jpg",
+            "country": "Lebanon",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4226f8dad3f884a60953cb67d5599f51-2.png",
+            "winner": false
+          },
+          {
+            "name": "Hussein Fakher",
+            "shortName": "Fakher",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IQ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4ad3c03a7388afd06e888f6b580c62c0-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1457",
+        "weightClass": "Lightweight Quarterfinal",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Abdullah Saleem",
+            "shortName": "Saleem",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/KW.jpg",
+            "country": "Kuwait",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/08f45a69ab0c0412d4034b95f7ccfd11-1-2.png",
+            "winner": false
+          },
+          {
+            "name": "Basel Shalaan",
+            "shortName": "Shalaan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4e26b48ebf49b996478b213f42f5b454-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1458",
+        "weightClass": "Flyweight",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Hamad Marhoon",
+            "shortName": "Marhoon",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BH.jpg",
+            "country": "Bahrain",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8d200ff84ef0cad5251df56a99fb15c8-1-4.png",
+            "winner": false
+          },
+          {
+            "name": "Saher Qasmieh",
+            "shortName": "Qasmieh",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1459",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "TKO",
+        "fighters": [
+          {
+            "name": "Ahmed Albrahim",
+            "shortName": "Albrahim",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3693e7fcef5c284c9f7b191b5badbf02-1-3.png",
+            "winner": true
+          },
+          {
+            "name": "Ibrahim Mahmoud",
+            "shortName": "Mahmoud",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/0c8d2c64849734e2c32488b9d00f03bc-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-9-1471",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-05-23T20:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Butti Alameri",
+            "shortName": "Alameri",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AE.jpg",
+            "country": "United Arab Emirates",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2301a1b39b914b7cdf4b0381c8b1799d-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Hamada Osman",
+            "shortName": "Osman",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/286dad2770717df63a755bfab68cdcab-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-africa-nigeria",
+    "name": "PFL Africa Nigeria",
+    "shortName": "PFL Africa Nigeria",
+    "date": "2026-06-13T17:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-africa-nigeria",
+    "venue": {
+      "name": "Eko Convention Center",
+      "city": "Lagos",
+      "country": "Nigeria"
+    },
+    "fights": [
+      {
+        "id": "pfl-africa-nigeria-1444",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Submission · R1, 1:45",
+        "fighters": [
+          {
+            "name": "Wasi Adeshina",
+            "shortName": "Adeshina",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/16ed8fa3ecb25bd70252055dbe8a89f1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ignacio Campos",
+            "shortName": "Campos",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/ES.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/81231d97622cb6def90ddf4726e5ed7e-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-nigeria-1445",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "KO · R1, 3:17",
+        "fighters": [
+          {
+            "name": "Patrick Ocheme",
+            "shortName": "Ocheme",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c3eae48a091ad474f6f53942f25e807c-2.png",
+            "winner": true
+          },
+          {
+            "name": "Octave Ayinda",
+            "shortName": "Ayinda",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CM.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/116d92872f116d1804dce6b5b636794e-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-nigeria-1494",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Submission · R1, 2:23",
+        "fighters": [
+          {
+            "name": "Karim Henniene",
+            "shortName": "Henniene",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "country": "Algeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6162ea4f920d76b8ffc12b95b876c9e6-1.png",
+            "winner": true
+          },
+          {
+            "name": "Thimna Mhlauli",
+            "shortName": "Mhlauli",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/ZA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b55b9216e4708bca7640e0849ac42c1c.jpg",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-nigeria-1495",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Áureo Cruz",
+            "shortName": "Cruz",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AO.jpg",
+            "country": "Angola",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/515b89ed4ad5e74acd153ede696e9ccc.jpg",
+            "winner": false
+          },
+          {
+            "name": "Cornel Thompson",
+            "shortName": "Thompson",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fe9f70b131a9c6e9244519db8afe8471-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-nigeria-1496",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "KO · R2, 3:39",
+        "fighters": [
+          {
+            "name": "Yahaya Yahuza",
+            "shortName": "Yahuza",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3c9a13349dbeaa9cd07a9f256f42134d-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Jordan Fongno",
+            "shortName": "Fongno",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/036bdce89592a7a320c356e38bd89f85-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-nigeria-1497",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Edson Machavane",
+            "shortName": "Machavane",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/44edd61a4c5bea380040adf34a651d61.jpg",
+            "winner": false
+          },
+          {
+            "name": "Raphael Uchegbu",
+            "shortName": "Uchegbu",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b2aee63dc7991bfa4e02e94812d6e0bf.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1498",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Submission · R1, 1:39",
+        "fighters": [
+          {
+            "name": "Juliet Ukah",
+            "shortName": "Ukah",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9bf2441ceb24bbd5c25a24c7e321bd92-1.png",
+            "winner": false
+          },
+          {
+            "name": "Elisandra Ferreira",
+            "shortName": "Ferreira",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f17fea99fd120830387d74d6ae80de24.jpg",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1499",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Submission · R2, 1:23",
+        "fighters": [
+          {
+            "name": "Abderrahman Errachidy",
+            "shortName": "Errachidy",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/538ddbf8e9fe3d66c4cee87b0763589e-1.png",
+            "winner": false
+          },
+          {
+            "name": "Hussain Al Kurdi",
+            "shortName": "Kurdi",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1500",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Alain Majorique",
+            "shortName": "Majorique",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CM.jpg",
+            "country": "Cameroon",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6e03412900e50e225c1e5731ef727706-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Dwight Joseph",
+            "shortName": "Joseph",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/LR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bd48d2aebcd531ef52798d0317252af4-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1501",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Jean Do Santos",
+            "shortName": "Santos",
+            "winner": false
+          },
+          {
+            "name": "Demba Seck",
+            "shortName": "Seck",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SN.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d4a7faa43aeb394c047f19a41fe64275-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1502",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "KO · R3, 2:42",
+        "fighters": [
+          {
+            "name": "Boule Godogo",
+            "shortName": "Godogo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AO.jpg",
+            "country": "Angola",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2b6c96cbf86c6b0dd2f942eca4f82efa-1.png",
+            "winner": true
+          },
+          {
+            "name": "Dauda Rajabu",
+            "shortName": "Rajabu",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b136912e075993cb334704b9b82dafc5.jpg",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1503",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Styve Ngono",
+            "shortName": "Ngono",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CM.jpg",
+            "country": "Cameroon",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/854ba6108535a2433aa3a4969db2c87a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Richard Muzaan",
+            "shortName": "Muzaan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a37614e52bdb337e88bc03474d254f05.jpg",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-nigeria-1464",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-06-13T17:00:00.000Z",
+        "detail": "Submission · R2, 4:49",
+        "fighters": [
+          {
+            "name": "Miracle Chipito",
+            "shortName": "Chipito",
+            "winner": true
+          },
+          {
+            "name": "Haidy Ahmed",
+            "shortName": "Ahmed",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-female.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-san-diego-2026",
+    "name": "PFL San Diego",
+    "shortName": "PFL San Diego",
+    "date": "2026-06-28T02:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-san-diego-2026",
+    "venue": {
+      "name": "Pechanga Arena",
+      "city": "San Diego",
+      "country": "California"
+    },
+    "fights": [
+      {
+        "id": "pfl-san-diego-2026-1660",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-06-28T02:00:00.000Z",
+        "detail": "Decision · R5, 5:00",
+        "fighters": [
+          {
+            "name": "AJ McKee",
+            "shortName": "McKee",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cd5cd8e572cf2ddf9e0b650849cbccaa-1.png",
+            "winner": true
+          },
+          {
+            "name": "Salamat Isbulaev",
+            "shortName": "Isbulaev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/KZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6f0bda53e4fcc6eeea5e42896eb89ff8-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-san-diego-2026-1661",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-06-28T02:00:00.000Z",
+        "detail": "Submission · R2, 2:07",
+        "fighters": [
+          {
+            "name": "Liz Carmouche",
+            "shortName": "Carmouche",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/841484e87466fad33a046a44a14ac16e-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Viviane Araujo",
+            "shortName": "Araujo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a20e9d5e1f4040014eb9d06c8c3d20ca-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-san-diego-2026-1662",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-28T02:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Alexander Shabliy",
+            "shortName": "Shabliy",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d801bf76c778bb0b2e20f2d0fcd2fe23-1.png",
+            "winner": true
+          },
+          {
+            "name": "Alfie Davis",
+            "shortName": "Davis",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/705992ea521c35ea010a3005efd603a1-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-san-diego-2026-1663",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-06-28T02:00:00.000Z",
+        "detail": "KO · R2, 3:23",
+        "fighters": [
+          {
+            "name": "Abraham Bably",
+            "shortName": "Bably",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9a808917f1a047eb59ae81ed1cdbcd41-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Rob Wilkinson",
+            "shortName": "Wilkinson",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c109b7a3c14278f690c095bc079639f8-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-san-diego-2026-1664",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-06-28T00:00:00.000Z",
+        "detail": "Submission · R1, 2:10",
+        "fighters": [
+          {
+            "name": "Khasan Magomedsharipov",
+            "shortName": "Magomedsharipov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4adf4b37536b753e85b5e28a4f06a350-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Josh Weems",
+            "shortName": "Weems",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-san-diego-2026-1665",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-06-28T00:00:00.000Z",
+        "detail": "Submission · R1, 4:08",
+        "fighters": [
+          {
+            "name": "Ariane Lipski da Silva",
+            "shortName": "Silva",
+            "winner": false
+          },
+          {
+            "name": "Jena Bishop",
+            "shortName": "Bishop",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bc5256b2b58c76e0a1d3f071829c64a5-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-san-diego-2026-1666",
+        "weightClass": "Catchweight 138",
+        "state": "post",
+        "date": "2026-06-28T00:00:00.000Z",
+        "detail": "Submission · R2, 4:11",
+        "fighters": [
+          {
+            "name": "Justin Wetzell",
+            "shortName": "Wetzell",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ddc4fb40f12a12b75d9b7b9414a33812-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Sarvarjon Khamidov",
+            "shortName": "Khamidov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/TJ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c33245c05af291089704245b1ec59581-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-san-diego-2026-1667",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-06-28T00:00:00.000Z",
+        "detail": "KO · R3, 1:43",
+        "fighters": [
+          {
+            "name": "Shannon Clark",
+            "shortName": "Clark",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CA.jpg",
+            "country": "Canada",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/08f8091f03562f18fb23adab28b31fb6-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ilara Joanne",
+            "shortName": "Joanne",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/07fad9735b769dcbbaf17204aea204d5-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-san-diego-2026-1668",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-28T00:00:00.000Z",
+        "detail": "Submission · R1, 2:00",
+        "fighters": [
+          {
+            "name": "Cobey Fehr",
+            "shortName": "Fehr",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cfcae69b226aebd4b2f172d5b2bef56f-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Daniel Bzdigian",
+            "shortName": "Bzdigian",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pflmena10",
+    "name": "PFL MENA 10",
+    "shortName": "PFL MENA 10",
+    "date": "2026-07-10T14:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pflmena10",
+    "venue": {
+      "name": "Boulevard City",
+      "city": "Riyadh",
+      "country": "Saudi Arabia"
+    },
+    "fights": [
+      {
+        "id": "pflmena10-1481",
+        "weightClass": "Catchweight 110",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "KO · R2, 3:38",
+        "fighters": [
+          {
+            "name": "Hattan Alsaif",
+            "shortName": "Alsaif",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b9c481ff642e6ec03721e834521e3f51-1.png",
+            "winner": true
+          },
+          {
+            "name": "Dania Ouhachi",
+            "shortName": "Ouhachi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9e6199e2395649bcabea1db55bd24c6f-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena10-1488",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Hassan Shaaban",
+            "shortName": "Shaaban",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/LB.jpg",
+            "country": "Lebanon",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/dddc5e4569a926e3302cc300d991ac4d-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Hazem Kayyali",
+            "shortName": "Kayyali",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/JO.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/72e1240ec99faf5349c454660d3f83b9-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena10-1482",
+        "weightClass": "Flyweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Malik Basahel",
+            "shortName": "Basahel",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/abc0c4199bdde0541674f0c7d9099d2d-1.png",
+            "winner": true
+          },
+          {
+            "name": "Imad El Azami",
+            "shortName": "Azami",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena10-1485",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Badreddine Diani",
+            "shortName": "Diani",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b5f13bb1f2b7d03186e9c0b8b8e8fdc7-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Yousef Adel",
+            "shortName": "Adel",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6cc12448a1ccafacc67c96fa8b0b7988-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena10-1487",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Submission · R2, 3:08",
+        "fighters": [
+          {
+            "name": "Wissame Akhmouch",
+            "shortName": "Akhmouch",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/020af41837172bbd7a5ef8d4101f214c-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Abdelkrim Zouad",
+            "shortName": "Zouad",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cfd8518d523b83a17186cac96d44a4c5-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena10-1530",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Shadi Kabbani",
+            "shortName": "Kabbani",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SY.jpg",
+            "country": "Syrian Arab Republic",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/0f416069571091db0b376abf205b245b-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ahmed Tarek",
+            "shortName": "Tarek",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8574a294cd05bb0639cc527ce5db1471-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena10-1486",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "KO · R2, 3:49",
+        "fighters": [
+          {
+            "name": "Omar Hussein",
+            "shortName": "Hussein",
+            "winner": true
+          },
+          {
+            "name": "Ahmed Darwish",
+            "shortName": "Darwish",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/22855c7d1298bc543c16802de0bb4277-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena10-1484",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Submission · R1, 2:55",
+        "fighters": [
+          {
+            "name": "Elias Boudegzdame",
+            "shortName": "Boudegzdame",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "country": "Algeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8e9e0b5bf9364aae24a6b2a9c9a3400b-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Hussein Salem",
+            "shortName": "Salem",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena10-1538",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "KO",
+        "fighters": [
+          {
+            "name": "Rayan Atmani",
+            "shortName": "Atmani",
+            "winner": true
+          },
+          {
+            "name": "Eslam Mostafa",
+            "shortName": "Mostafa",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c58b75810f7aac8e16aa24a06993eb52-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena10-1539",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-10T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Saud Almolhem",
+            "shortName": "Almolhem",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f1cc82b3fdea677b2ef9efba7d20f120-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Abdelhalim Elhoufy",
+            "shortName": "Elhoufy",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/7dad3b976c392cef2da068834ee104b7-2-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-austin-2026",
+    "name": "PFL AUSTIN 2026",
+    "shortName": "PFL AUSTIN 2026",
+    "date": "2026-07-19T00:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-austin-2026",
+    "venue": {
+      "name": "Moody Center",
+      "city": "Austin",
+      "country": "Texas"
+    },
+    "fights": [
+      {
+        "id": "pfl-austin-2026-1463",
+        "weightClass": "Interim PFL Middleweight World Title",
+        "state": "post",
+        "date": "2026-07-19T00:00:00.000Z",
+        "detail": "KO · R3, 2:39",
+        "fighters": [
+          {
+            "name": "Johnny Eblen",
+            "shortName": "Eblen",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f7958e2f705c10be44497eaffdb1282f-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Impa Kasanganay",
+            "shortName": "Kasanganay",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3fe2e82548a1cda7f5017c4ab6f92773-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-austin-2026-1474",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-07-19T00:00:00.000Z",
+        "detail": "Submission · R2, 2:07",
+        "fighters": [
+          {
+            "name": "Lewis McGrillen",
+            "shortName": "McGrillen",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4aa045bd6e9357a7e6f10785a4619eff-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Rafael do Nascimento",
+            "shortName": "Nascimento",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-austin-2026-1506",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-19T00:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Caolan Loughran",
+            "shortName": "Loughran",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IE.jpg",
+            "country": "Ireland",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fe8be7c9d12511b2be84714f999b212b-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Julio Arce",
+            "shortName": "Arce",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8fec193460b48b196a7972ab6eca4186-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-austin-2026-1505",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-19T00:00:00.000Z",
+        "detail": "KO · R1, 4:50",
+        "fighters": [
+          {
+            "name": "Jesus Pinedo",
+            "shortName": "Pinedo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/PE.jpg",
+            "country": "Peru",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/729e3a47d69a27bafcaa241b74b99b73-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Joseph Ruquet",
+            "shortName": "Ruquet",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ec2ba4212580b342ad8305b70e2da20f-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-austin-2026-1510",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-07-18T21:30:00.000Z",
+        "detail": "Submission · R2, 2:32",
+        "fighters": [
+          {
+            "name": "Biaggio Ali Walsh",
+            "shortName": "Walsh",
+            "winner": false
+          },
+          {
+            "name": "Gamid Khizriev",
+            "shortName": "Khizriev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ee74f3892d5a93a8e28d6b42842476b5-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-austin-2026-1490",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-07-18T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Andrea Vazquez",
+            "shortName": "Vazquez",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MX.jpg",
+            "country": "Mexico",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c541fce41bccf2f364d84db1a77bfaa3-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Aleksandra Savicheva",
+            "shortName": "Savicheva",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bfaf992b4185aca1b5d8bfcdaa2487f2-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-austin-2026-1523",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-07-18T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Mia Grawe",
+            "shortName": "Grawe",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b454b062e03ac6b9bd9b8760518f7312-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ashley Thiner",
+            "shortName": "Thiner",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2f061cbe8b70f99f555403d6152f396f-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-austin-2026-1524",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-18T21:30:00.000Z",
+        "detail": "KO · R1, 0:47",
+        "fighters": [
+          {
+            "name": "Jackson Glass",
+            "shortName": "Glass",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a7b2f7828f33b8f2337a291084efda20-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Zak Flessas",
+            "shortName": "Flessas",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d43d18c119c037c358391cc6fee3df59-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-austin-2026-1525",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-07-18T21:30:00.000Z",
+        "detail": "KO · R3, 4:50",
+        "fighters": [
+          {
+            "name": "Victoria Alba",
+            "shortName": "Alba",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MX.jpg",
+            "country": "Mexico",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1823948bebd2ae19500695fd00aa3c59-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Borena Tsertsvadze",
+            "shortName": "Tsertsvadze",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GE.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f5f4029cf9f961f29238df9857254903-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-washington-dc-2026",
+    "name": "PFL Washington DC",
+    "shortName": "PFL Washington DC",
+    "date": "2026-07-26T02:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-washington-dc-2026",
+    "venue": {
+      "name": "Carefirst Arena",
+      "city": "Washington DC"
+    },
+    "fights": [
+      {
+        "id": "pfl-washington-dc-2026-1470",
+        "weightClass": "Welterweight World Title",
+        "state": "post",
+        "date": "2026-07-26T02:00:00.000Z",
+        "detail": "KO · R3, 2:44",
+        "fighters": [
+          {
+            "name": "Thad Jean",
+            "shortName": "Jean",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/HT.jpg",
+            "country": "Haiti",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c12136825a503a07ae9ecb48e027c489-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ernesto Rodriguez",
+            "shortName": "Rodriguez",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b912aab6008ea7fca2cf773470740960-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-washington-dc-2026-1507",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-07-26T02:00:00.000Z",
+        "detail": "KO · R1, 4:59",
+        "fighters": [
+          {
+            "name": "Tyson Pedro",
+            "shortName": "Pedro",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AU.jpg",
+            "country": "Australia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/66c8bfd6ef2e3d7ed8468cc861972340-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Rafael Xavier",
+            "shortName": "Xavier",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DE.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/7cc1aa071cc1109feef87bcec2c8e2cc-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-washington-dc-2026-1520",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-07-26T02:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Sullivan Cauley",
+            "shortName": "Cauley",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f43589037401ef0785780c11e8d5912a-1.png",
+            "winner": false
+          },
+          {
+            "name": "Rasul Magomedov",
+            "shortName": "Magomedov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BH.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d99d88cd07dab6e0e246e6d2fa581213-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-washington-dc-2026-1527",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-26T02:00:00.000Z",
+        "detail": "Submission · R2, 2:34",
+        "fighters": [
+          {
+            "name": "Eliezer Kubanza",
+            "shortName": "Kubanza",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CD.jpg",
+            "country": "Congo, The Democratic Republic of the",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/860601a5baea5d961fb75043c8ad653f-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Chris Mixan",
+            "shortName": "Mixan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/99170dd021a958f74a2a0e90f387c935-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-washington-dc-2026-1545",
+        "weightClass": "Catchweight 140",
+        "state": "post",
+        "date": "2026-07-26T00:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Bryce Meredith",
+            "shortName": "Meredith",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b2dba15c96b05f8dca77be097f97464a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Michael Cyr",
+            "shortName": "Cyr",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/370041dbc1b40cf1795da33067f5949e-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-washington-dc-2026-1522",
+        "weightClass": "Catchweight 140",
+        "state": "post",
+        "date": "2026-07-26T00:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Nkosi Ndebele",
+            "shortName": "Ndebele",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/ZA.jpg",
+            "country": "South Africa",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/490ea8bccf7af75dad016283ea2128eb-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Brandon Davis",
+            "shortName": "Davis",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2bfef2c0b3c1fb5fff24d6f13a2efdea-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-washington-dc-2026-1528",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-07-26T00:00:00.000Z",
+        "detail": "Submission · R2, 1:57",
+        "fighters": [
+          {
+            "name": "Chad Yard",
+            "shortName": "Yard",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d1f76706819e33a002752778276e6c32-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Coby Bradford",
+            "shortName": "Bradford",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b8a5e8cbd56908caeff9c0e89a8e75a0-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-washington-dc-2026-1529",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-07-26T00:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Noah Hermosillo",
+            "shortName": "Hermosillo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9d2f782914cd715af9fc6a1c5aa001b9-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jacob Pais",
+            "shortName": "Pais",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/27f0710281841af2abd886a554bf0a7c-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-ny-2026",
+    "name": "PFL NEW YORK",
+    "shortName": "PFL NEW YORK",
+    "date": "2026-07-31T23:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-ny-2026",
+    "venue": {
+      "name": "UBS Arena",
+      "city": "Long Island",
+      "country": "NY"
+    },
+    "fights": [
+      {
+        "id": "pfl-ny-2026-1475",
+        "weightClass": "Lightweight World Title",
+        "state": "post",
+        "date": "2026-07-31T23:00:00.000Z",
+        "detail": "KO · R1, 3:42",
+        "fighters": [
+          {
+            "name": "Usman Nurmagomedov",
+            "shortName": "Nurmagomedov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/317fb72b87bf839223f34d3dd547b7f3-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Archie Colgan",
+            "shortName": "Colgan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a5331e2abae3fc96d445ee76cf9e5320-2-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-ny-2026-1476",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-07-31T23:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Dakota Ditcheva",
+            "shortName": "Ditcheva",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/259be1a24ec04918e71a75e15a14f368-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Denise Kielholtz",
+            "shortName": "Kielholtz",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NL.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e341168d55174befc9bd7a7d89b35785-2-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-ny-2026-1504",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-07-31T23:00:00.000Z",
+        "detail": "KO · R2, 4:28",
+        "fighters": [
+          {
+            "name": "Amru Magomedov",
+            "shortName": "Magomedov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d1c70b199099b3403f13ce0b2a97fb32-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Angel Alvarez",
+            "shortName": "Alvarez",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d130897f50da9ae81da93a66df6a65a8-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-ny-2026-1532",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-07-31T23:00:00.000Z",
+        "detail": "KO · R1, 2:35",
+        "fighters": [
+          {
+            "name": "Moustapha Diakhaté",
+            "shortName": "Diakhaté",
+            "winner": true
+          },
+          {
+            "name": "Darryl Walker",
+            "shortName": "Walker",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/0c3edd3dea8545a331292465a37d18fa-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-ny-2026-1517",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-07-31T20:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Raufeon Stots",
+            "shortName": "Stots",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9b66962b4ba89e0075ee10be60d35b0f-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Lazaro Dayron",
+            "shortName": "Dayron",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9e681f790cec334a1b5bbbebf02c9247-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-ny-2026-1531",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-07-31T20:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Sean Gauci",
+            "shortName": "Gauci",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AU.jpg",
+            "country": "Australia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f45d2c046406470d409318991c75c324-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Allan Begosso",
+            "shortName": "Begosso",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/63f0e045336bbf68e04d103b9659aa43-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-ny-2026-1518",
+        "weightClass": "Catchweight 175",
+        "state": "post",
+        "date": "2026-07-31T20:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Jonathan Piersma",
+            "shortName": "Piersma",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/540ee88e56d723c5e52b365d97ca6104-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Omar El Dafrawy",
+            "shortName": "Dafrawy",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-ny-2026-1508",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-07-31T20:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Montana De La Rosa",
+            "shortName": "Rosa",
+            "winner": false
+          },
+          {
+            "name": "Tatiana Postarnakova",
+            "shortName": "Postarnakova",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3db0af491ee0560bcfb405094b69843c-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-ny-2026-1559",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-07-31T20:30:00.000Z",
+        "detail": "KO · R1, 1:44",
+        "fighters": [
+          {
+            "name": "Chamy Delva",
+            "shortName": "Delva",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/830a6607c43a37cdda0836745e9c2c6d-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Levan Khabalaev",
+            "shortName": "Khabalaev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ea1306407ea2e52e400c18136b20ff1a-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-charlotte",
+    "name": "PFL Charlotte",
+    "shortName": "PFL Charlotte",
+    "date": "2026-08-08T02:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-charlotte",
+    "venue": {
+      "name": "Bojangles Coliseum",
+      "city": "Charlotte",
+      "country": "NC"
+    },
+    "fights": [
+      {
+        "id": "pfl-charlotte-1511",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-08-08T02:00:00.000Z",
+        "detail": "Decision · R5, 5:00",
+        "fighters": [
+          {
+            "name": "Bryan Battle",
+            "shortName": "Battle",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8e6a02fea12ace8a14c721b6d5f1930b-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Dalton Rosta",
+            "shortName": "Rosta",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a6af39828779e61d15db2f1c0ff6d989-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-charlotte-1560",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-08-08T02:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Dovlet Yagshimuradov",
+            "shortName": "Yagshimuradov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/TM.jpg",
+            "country": "Turkmenistan",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/122bf15900e5d4586c940530565af378-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Simeon Powell",
+            "shortName": "Powell",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/29a734d8127ed11ebe4b636399c7d29a-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-charlotte-1534",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-08-08T02:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Josh Silveira",
+            "shortName": "Silveira",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1aa9122c29ac75e254e318654be8e038-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Aaron Jeffery",
+            "shortName": "Jeffery",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/aaab89239e6a95bacfd23dd82aa513e7-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-charlotte-1555",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-08-08T02:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Lewis McGrillen",
+            "shortName": "McGrillen",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4aa045bd6e9357a7e6f10785a4619eff-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Brandon Lewis",
+            "shortName": "Lewis",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1cb3c36d47d45680494a57aab5234592-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-charlotte-1535",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-08-08T02:00:00.000Z",
+        "detail": "KO · R2, 1:44",
+        "fighters": [
+          {
+            "name": "Josh Fremd",
+            "shortName": "Fremd",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/59f3e34c2010016f51033e06c563c2e7-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jhony Gregory",
+            "shortName": "Gregory",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4b141af11400d9809639ca2eb28b4b30-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-charlotte-1552",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "KO · R1, 0:52",
+        "fighters": [
+          {
+            "name": "Denis Goltsov",
+            "shortName": "Goltsov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/37f706489c7c9c56731aeeba65e7db35-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Hasan Mezhiev",
+            "shortName": "Mezhiev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/LV.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/68f1f134cb3af292fb4f481c4d6a18e0-1-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1540",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Cheyden Leialoha",
+            "shortName": "Leialoha",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/22b26d587d8f08367a656ba8cbca39a5-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Robert Ring",
+            "shortName": "Ring",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1985e15a8ff7c326fd72772a3b7e0835-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1547",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "Submission · R1, 3:26",
+        "fighters": [
+          {
+            "name": "Cheyanne Bowers",
+            "shortName": "Bowers",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fc9217028f72c4c1d1e90af963a6a5f7-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Elora Dana",
+            "shortName": "Dana",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2c7c13c1c78063d37533b7cfb893d30f-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1553",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Michael Boylan",
+            "shortName": "Boylan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a2e82c6198d6577ca925bb98743e7dc4-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Landry Ward",
+            "shortName": "Ward",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9590b5338a4a0dfccb7c112fdb192b56-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1556",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Valentin Moldavsky",
+            "shortName": "Moldavsky",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/aeb9f939715b983a36aed075c01e13fa-2-1.png",
+            "winner": false
+          },
+          {
+            "name": "Bruno Cappelozza",
+            "shortName": "Cappelozza",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8c93b394267230b69434e4fbb4592bdb-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1550",
+        "weightClass": "Catchweight 160",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Jonathan Martin",
+            "shortName": "Martin",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e7f665e2b1100e7cfdbb14cd65a81b55-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Wilson Lopshire",
+            "shortName": "Lopshire",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/868f41f23f5ec451dc2850842639ba2b-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1548",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "KO · R2, 2:01",
+        "fighters": [
+          {
+            "name": "Eduardo Neves",
+            "shortName": "Neves",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "country": "Brazil",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/36d8f93dd476034932a0241af29bdd4f-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Maxwell Djantou Nana",
+            "shortName": "Nana",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-charlotte-1536",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-08-07T22:30:00.000Z",
+        "detail": "KO · R1, 4:37",
+        "fighters": [
+          {
+            "name": "Trukon Carson",
+            "shortName": "Carson",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2be517ec8359d8899e0229174cc64bc9-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Trey Waters",
+            "shortName": "Waters",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e22c5b49c34fd65b8ad8e4f5b677c962-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-tampa",
+    "name": "PFL Tampa",
+    "shortName": "PFL Tampa",
+    "date": "2026-08-23T01:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-tampa",
+    "venue": {
+      "name": "Benchmark International Arena",
+      "city": "Tampa",
+      "country": "FL"
+    },
+    "fights": [
+      {
+        "id": "pfl-tampa-1514",
+        "weightClass": "PFL Women's Featherweight World Title",
+        "state": "post",
+        "date": "2026-08-23T01:00:00.000Z",
+        "detail": "Decision · R5, 5:00",
+        "fighters": [
+          {
+            "name": "Cris Cyborg",
+            "shortName": "Cyborg",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "country": "Brazil",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/357466a721037a712e33848453860f94-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ketlen Vieira",
+            "shortName": "Vieira",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e824fef96f1bd79134fe7279f0483a19-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-tampa-1537",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-23T01:00:00.000Z",
+        "detail": "KO · R1, 4:38",
+        "fighters": [
+          {
+            "name": "Gadzhi Rabadanov",
+            "shortName": "Rabadanov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/eef830383c34759dd9acebd4957d6ab6-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Tracy Reeder",
+            "shortName": "Reeder",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/204dc6b4f4b1f6752a5aa5110e5bb260-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-tampa-1544",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-08-23T01:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Taila Santos",
+            "shortName": "Santos",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "country": "Brazil",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f66d83e2a06fc6545b5ea9060a3f4ec0-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Sabrinna de Sousa",
+            "shortName": "Sousa",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-tampa-1542",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-08-23T01:00:00.000Z",
+        "detail": "KO · R2, 2:52",
+        "fighters": [
+          {
+            "name": "Luke Trainer",
+            "shortName": "Trainer",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1a42ff92a2a46a48b2f724703009794a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Roland Dunlap",
+            "shortName": "Dunlap",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ac165bce68d20d990f107cbeabc5d2ab-2-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-tampa-1541",
+        "weightClass": "Catchweight 140",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Marcirley Alves",
+            "shortName": "Alves",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "country": "Brazil",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/50ab27a27b9ad95fd8075cd3f7227c45-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Nkosi Ndebele",
+            "shortName": "Ndebele",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/ZA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/490ea8bccf7af75dad016283ea2128eb-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-tampa-1543",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "KO · R3, 0:11",
+        "fighters": [
+          {
+            "name": "Magomed Magomedov",
+            "shortName": "Magomedov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/41592c4c308beadba37d84fdd8c7c9fb-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Daniel Marcos",
+            "shortName": "Marcos",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cef615dcf99b28959043fdc44e5f1620-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-tampa-1549",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Movsar Ibragimov",
+            "shortName": "Ibragimov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BE.jpg",
+            "country": "Belgium",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1e193cddcc53ed7cd46fac6c4b6ae845-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Javid Basharat",
+            "shortName": "Basharat",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fed7859afa0cfe22c0a49885ab8aad1e-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-tampa-1557",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Dakota Bush",
+            "shortName": "Bush",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/633dd95ba3974b3cd3e6eb3117bf5d4e-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Morquez Forest",
+            "shortName": "Forest",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/825ff8d2e8cdd93498da4505b1906269-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-tampa-1551",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Natan Schulte",
+            "shortName": "Schulte",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "country": "Brazil",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/276fe2a6d1c0c73a5650bc5d03390a64-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Artur Zaynukov",
+            "shortName": "Zaynukov",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-tampa-1554",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Gino Van Steenis",
+            "shortName": "Steenis",
+            "winner": true
+          },
+          {
+            "name": "Robert Watley",
+            "shortName": "Watley",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/17b6838c8967322cdcd554802bf3635f-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-tampa-1558",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-08-22T21:30:00.000Z",
+        "detail": "KO · R1, 4:09",
+        "fighters": [
+          {
+            "name": "Eoin Sheridan",
+            "shortName": "Sheridan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IE.jpg",
+            "country": "Ireland",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6757533906b357a6708731b5bf44096a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "James Vake",
+            "shortName": "Vake",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b68df6059326065f25630d0f01a1463d-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pflmena11",
+    "name": "PFL MENA 11",
+    "shortName": "PFL MENA 11",
+    "date": "2026-10-02T14:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pflmena11",
+    "venue": {
+      "name": "Green Halls",
+      "city": "Riyadh",
+      "country": "Saudi Arabia"
+    },
+    "fights": [
+      {
+        "id": "pflmena11-1594",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Submission · R2, 2:33",
+        "fighters": [
+          {
+            "name": "Mostafa Rashed Neda",
+            "shortName": "Neda",
+            "winner": true
+          },
+          {
+            "name": "Osama El Saidy",
+            "shortName": "Saidy",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena11-1650",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Submission",
+        "fighters": [
+          {
+            "name": "Mostafa Neda",
+            "shortName": "Neda",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": true
+          },
+          {
+            "name": "Osama Elsaidy",
+            "shortName": "Elsaidy",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cf600bac48ed80541c7b9de09dd6cbba.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena11-1574",
+        "weightClass": "Welterweight Semifinal",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Submission · R2, 3:05",
+        "fighters": [
+          {
+            "name": "Badreddine Diani",
+            "shortName": "Diani",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b5f13bb1f2b7d03186e9c0b8b8e8fdc7-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Hazem Kayyali",
+            "shortName": "Kayyali",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/JO.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/72e1240ec99faf5349c454660d3f83b9-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena11-1596",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "KO",
+        "fighters": [
+          {
+            "name": "Ylies Djiroun",
+            "shortName": "Djiroun",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "country": "Algeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/44b2147f5707c9f8eb8407003b4f91f0.png",
+            "winner": true
+          },
+          {
+            "name": "Assem Ghanem",
+            "shortName": "Ghanem",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ffbee4c0fa96580a515315a1465815bd-1-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena11-1578",
+        "weightClass": "Featherweight Semifinal",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Split Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Mehdi Saadi",
+            "shortName": "Saadi",
+            "winner": true
+          },
+          {
+            "name": "Shadi Kabbani",
+            "shortName": "Kabbani",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SY.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/0f416069571091db0b376abf205b245b-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena11-1577",
+        "weightClass": "Welterweight Semifinal",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Omar Hussein",
+            "shortName": "Hussein",
+            "winner": false
+          },
+          {
+            "name": "Abdelkrim Zouad",
+            "shortName": "Zouad",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cfd8518d523b83a17186cac96d44a4c5-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena11-1579",
+        "weightClass": "Lightweight Semifinal",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Mohammad Fahmi",
+            "shortName": "Fahmi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IQ.jpg",
+            "country": "Iraq",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/88f0caac8cce1f039afd21bdc19d9b0a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ahmed El Sisy",
+            "shortName": "Sisy",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena11-1597",
+        "weightClass": "Catchweight 139",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "KO/TKO · R2, 01:05",
+        "fighters": [
+          {
+            "name": "Fatima Al Ammari",
+            "shortName": "Ammari",
+            "winner": true
+          },
+          {
+            "name": "Aya Lounes",
+            "shortName": "Lounes",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/092b9bcd6762b03fe6aa71e481c4dbeb-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena11-1595",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-10-02T14:00:00.000Z",
+        "detail": "Decision",
+        "fighters": [
+          {
+            "name": "Alridah Alnemer",
+            "shortName": "Alnemer",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": true
+          },
+          {
+            "name": "Ali Alshowakh",
+            "shortName": "Alshowakh",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BH.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/32349912c0b2381713b026ddf5a955c9-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-morocco",
+    "name": "PFL Africa Morocco",
+    "shortName": "PFL Africa Morocco",
+    "date": "2026-10-10T18:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-morocco",
+    "venue": {
+      "name": "Salle Mohammed V",
+      "city": "Casablanca",
+      "country": "Morocco"
+    },
+    "fights": [
+      {
+        "id": "pfl-morocco-1562",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "TKO · R1, 4:06",
+        "fighters": [
+          {
+            "name": "Abdoulaye Kane",
+            "shortName": "Kane",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SN.jpg",
+            "country": "Senegal",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fb733c4e9b33cf1f6060ecc0b4960970-1.png",
+            "winner": true
+          },
+          {
+            "name": "Badr Medkouri",
+            "shortName": "Medkouri",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/031e21c3e3bfd3949fd0884ff182d29f-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-morocco-1563",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Taha Bendaoud",
+            "shortName": "Bendaoud",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cb96f66b18a734b44b002c7ffa4d171d-2.png",
+            "winner": false
+          },
+          {
+            "name": "Yanis Ghemmouri",
+            "shortName": "Ghemmouri",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4bff46c757965f621f3732ff1826c983-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-morocco-1564",
+        "weightClass": "Welterweight Semifinal",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "TKO · R1, 1:03",
+        "fighters": [
+          {
+            "name": "Shido Boris Esperança",
+            "shortName": "Esperança",
+            "winner": true
+          },
+          {
+            "name": "Peace Nguphane",
+            "shortName": "Nguphane",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/ZA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ed2197a9a4dac09ac898a6b6d7fea1f9-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-morocco-1565",
+        "weightClass": "Lightweight Semifinal",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "TKO · R1, 1:03",
+        "fighters": [
+          {
+            "name": "Patrick Ocheme",
+            "shortName": "Ocheme",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c3eae48a091ad474f6f53942f25e807c-2.png",
+            "winner": true
+          },
+          {
+            "name": "Cornel Thompson",
+            "shortName": "Thompson",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fe9f70b131a9c6e9244519db8afe8471-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-morocco-1566",
+        "weightClass": "Welterweight Semifinal",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Rivaldo Pereira",
+            "shortName": "Pereira",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GW.jpg",
+            "country": "Guinea-Bissau",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c9b60f9fc47c914b5e25356b73be4186-2-1.png",
+            "winner": false
+          },
+          {
+            "name": "David Samuel",
+            "shortName": "Samuel",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/055ae06fc06eb2cbf36ffcb8080e3d67-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-morocco-1568",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Yabna N’tchala",
+            "shortName": "N’tchala",
+            "winner": false
+          },
+          {
+            "name": "Mouhamed Tafsir Ba",
+            "shortName": "Ba",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SN.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/33cc21f70385791cd6a667f7669f1663-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-morocco-1610",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Submission · R1, 2:11",
+        "fighters": [
+          {
+            "name": "Reda Abdellaoui",
+            "shortName": "Abdellaoui",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/910bc6b3b5c30f57205dbdc5e112495b-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Salim Mhamdi",
+            "shortName": "Mhamdi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/TN.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-morocco-1611",
+        "weightClass": "Bantamweight Semifinal",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Split Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Dwight Joseph",
+            "shortName": "Joseph",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/LR.jpg",
+            "country": "Liberia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bd48d2aebcd531ef52798d0317252af4-1.png",
+            "winner": true
+          },
+          {
+            "name": "Boule Godogo",
+            "shortName": "Godogo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AO.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2b6c96cbf86c6b0dd2f942eca4f82efa-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-morocco-1612",
+        "weightClass": "Lightweight Semifinal",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "No Contest",
+        "fighters": [
+          {
+            "name": "Demba Seck",
+            "shortName": "Seck",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SN.jpg",
+            "country": "Senegal",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d4a7faa43aeb394c047f19a41fe64275-2-1.png",
+            "winner": false
+          },
+          {
+            "name": "Hussain Al Kurdi",
+            "shortName": "Kurdi",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-morocco-1613",
+        "weightClass": "Catchweight 132",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Jane Osigwe",
+            "shortName": "Osigwe",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8c79424aab23634dab458cc7c5e8b43a.jpg",
+            "winner": true
+          },
+          {
+            "name": "Sanaa Mandar",
+            "shortName": "Mandar",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-female.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-morocco-1614",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-10T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Abderrahman Errachidy",
+            "shortName": "Errachidy",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/538ddbf8e9fe3d66c4cee87b0763589e-1.png",
+            "winner": true
+          },
+          {
+            "name": "Oussama El Idrissi",
+            "shortName": "Idrissi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "2026-chicago2",
+    "name": "PFL Chicago 2",
+    "shortName": "PFL Chicago 2",
+    "date": "2026-10-17T03:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/2026-chicago2",
+    "venue": {
+      "name": "Wintrust Arena",
+      "city": "Chicago"
+    },
+    "fights": [
+      {
+        "id": "2026-chicago2-1569",
+        "weightClass": "Women's Flyweight Championship",
+        "state": "post",
+        "date": "2026-10-17T03:00:00.000Z",
+        "detail": "Decision · R5, 5:00",
+        "fighters": [
+          {
+            "name": "Liz Carmouche",
+            "shortName": "Carmouche",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/841484e87466fad33a046a44a14ac16e-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Jena Bishop",
+            "shortName": "Bishop",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bc5256b2b58c76e0a1d3f071829c64a5-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "2026-chicago2-1573",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-10-17T03:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Timur Khizriev",
+            "shortName": "Khizriev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3ef32645c269e5ee27a73a76539e2740-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Gabriel Braga",
+            "shortName": "Braga",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a217ada5aa7567ec89c51e3080bee886-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "2026-chicago2-1571",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-17T03:00:00.000Z",
+        "detail": "KO · R1, 1:49",
+        "fighters": [
+          {
+            "name": "Sarvarjon Khamidov",
+            "shortName": "Khamidov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/TJ.jpg",
+            "country": "Tajikistan",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c33245c05af291089704245b1ec59581-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Rafael do Nascimento",
+            "shortName": "Nascimento",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "2026-chicago2-1593",
+        "weightClass": "Catchweight 173",
+        "state": "post",
+        "date": "2026-10-17T03:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Oualy Tandia",
+            "shortName": "Tandia",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a71567e205d5aecb1465c61be8bf1a09-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "JP Saint Louis",
+            "shortName": "Louis",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "2026-chicago2-1590",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "KO · R1, 1:36",
+        "fighters": [
+          {
+            "name": "Eliezer Kubanza",
+            "shortName": "Kubanza",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CD.jpg",
+            "country": "Congo, The Democratic Republic of the",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/860601a5baea5d961fb75043c8ad653f-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Trey Waters",
+            "shortName": "Waters",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e22c5b49c34fd65b8ad8e4f5b677c962-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1580",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "KO · R2, 3:13",
+        "fighters": [
+          {
+            "name": "Emiliano Sordi",
+            "shortName": "Sordi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AR.jpg",
+            "country": "Argentina",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e4de928738402162d637ac03147d3180-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Abraham Bably",
+            "shortName": "Bably",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9a808917f1a047eb59ae81ed1cdbcd41-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1584",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "Submission · R1, 3:28",
+        "fighters": [
+          {
+            "name": "Cássio Barão",
+            "shortName": "Barão",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BR.jpg",
+            "country": "Brazil",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1cfaf9fee4e9612fad1ba9b931846a5e-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kevin Pease",
+            "shortName": "Pease",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cf28a9bd483444f124b99c4abda9c76d-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1581",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "KO · R3, 1:59",
+        "fighters": [
+          {
+            "name": "Shannon Clark",
+            "shortName": "Clark",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CA.jpg",
+            "country": "Canada",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/08f8091f03562f18fb23adab28b31fb6-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Lucero Acosta",
+            "shortName": "Acosta",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MX.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fa1555fe1c63761c7fe64e5b5c323a28-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1592",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "KO · R1, 3:04",
+        "fighters": [
+          {
+            "name": "Gamid Khizriev",
+            "shortName": "Khizriev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ee74f3892d5a93a8e28d6b42842476b5-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Michael Boylan",
+            "shortName": "Boylan",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a2e82c6198d6577ca925bb98743e7dc4-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1599",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "Submission · R1, 0:58",
+        "fighters": [
+          {
+            "name": "Cobey Fehr",
+            "shortName": "Fehr",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cfcae69b226aebd4b2f172d5b2bef56f-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Rosario Romero",
+            "shortName": "Romero",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/01d9bc3e99c37ae8efadd84f9cf60e88-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1604",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "KO · R1, 1:01",
+        "fighters": [
+          {
+            "name": "Levan Khabalaev",
+            "shortName": "Khabalaev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ea1306407ea2e52e400c18136b20ff1a-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Brock Hamer",
+            "shortName": "Hamer",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ab885a387ce19c943953f33c7f3e3610-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1588",
+        "weightClass": "Women's Flyweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Paulina Wiśniewska",
+            "shortName": "Wiśniewska",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/PL.jpg",
+            "country": "Poland",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/dcba6bc72ae577fdf773c729c567d9d8-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Chelsea Hackett",
+            "shortName": "Hackett",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e467f69dc101c73e12b84baf56a99c6a-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "2026-chicago2-1602",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-10-16T22:30:00.000Z",
+        "detail": "KO · R3, 1:43",
+        "fighters": [
+          {
+            "name": "Noah Hermosillo",
+            "shortName": "Hermosillo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9d2f782914cd715af9fc6a1c5aa001b9-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Caden Cox",
+            "shortName": "Cox",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/16aead221f7fbc5dcaaf579cd2dbe8ff-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-returns-to-dubai",
+    "name": "PFL Dubai",
+    "shortName": "PFL Dubai",
+    "date": "2026-11-14T18:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-returns-to-dubai",
+    "venue": {
+      "name": "Coca-Cola Arena",
+      "city": "Dubai"
+    },
+    "fights": [
+      {
+        "id": "pfl-returns-to-dubai-1582",
+        "weightClass": "PFL Heavyweight World Title",
+        "state": "post",
+        "date": "2026-11-14T18:00:00.000Z",
+        "detail": "Decision · R5, 5:00",
+        "fighters": [
+          {
+            "name": "Vadim Nemkov",
+            "shortName": "Nemkov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e91272ea9815dfd5c930746c67c312da-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Sergei Bilostenniy",
+            "shortName": "Bilostenniy",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ac731847b537a9de4255b1fe028445c6-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-returns-to-dubai-1598",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-14T18:00:00.000Z",
+        "detail": "Submission · R1, 3:11",
+        "fighters": [
+          {
+            "name": "Patrick Habirora",
+            "shortName": "Habirora",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BE.jpg",
+            "country": "Belgium",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/68e2956f487604cd192800fc43f5749b-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Omar El Dafrawy",
+            "shortName": "Dafrawy",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-returns-to-dubai-1583",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-11-14T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Pouya Rahmani",
+            "shortName": "Rahmani",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/INT.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/376fe4444b7ec6b8023c07598fd5ec40-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Oleg Popov",
+            "shortName": "Popov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/883dea0cf93c6817737f37b943494875-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-returns-to-dubai-1586",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-14T18:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Sergio Pettis",
+            "shortName": "Pettis",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bf6d3283ba7724af841ce2887265ceca-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Joji Goto",
+            "shortName": "Goto",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/JP.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/04b45741996a0632a397296f97eba4ed-1-2.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-returns-to-dubai-1606",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-14T18:00:00.000Z",
+        "detail": "KO · R1, 5:00",
+        "fighters": [
+          {
+            "name": "Lewis McGrillen",
+            "shortName": "McGrillen",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4aa045bd6e9357a7e6f10785a4619eff-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Nawras Abzakh",
+            "shortName": "Abzakh",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/JO.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/0d882fba390b874289fdd14877cb05e4-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-returns-to-dubai-1608",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "KO · R2, 1:04",
+        "fighters": [
+          {
+            "name": "Shem Rock",
+            "shortName": "Rock",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IE.jpg",
+            "country": "Ireland",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a55e6db093a9ef5fa432d1fca50c80c7-1-2.png",
+            "winner": false
+          },
+          {
+            "name": "Connor Hughes",
+            "shortName": "Hughes",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/aa9831f74befae118a56f3cd7abe8017-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1681",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "Submission · R3, 4:27",
+        "fighters": [
+          {
+            "name": "Saygid Izagakhmaev",
+            "shortName": "Izagakhmaev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/5cdec281b433fccc9e3e25cb0db03160-1-2.png",
+            "winner": true
+          },
+          {
+            "name": "David Martinez",
+            "shortName": "Martinez",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/5459e7998729da0da63781e85245f009-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1615",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Alexei Pergande",
+            "shortName": "Pergande",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1e16cf936926a889f10ab743b674e2b3-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Akhmed Magomedov",
+            "shortName": "Magomedov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/06726617f1692a7b550816ddf539e0d8-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1587",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "Submission · R1, 4:17",
+        "fighters": [
+          {
+            "name": "Khasan Magomedsharipov",
+            "shortName": "Magomedsharipov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4adf4b37536b753e85b5e28a4f06a350-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Adam Borics",
+            "shortName": "Borics",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/HU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6f2d94a45adc58d50a5558944efeefa6-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1620",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "KO · R1, 3:41",
+        "fighters": [
+          {
+            "name": "Denis Goltsov",
+            "shortName": "Goltsov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/37f706489c7c9c56731aeeba65e7db35-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Maxwell Djantou Nana",
+            "shortName": "Nana",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1609",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "KO · R1, 2:28",
+        "fighters": [
+          {
+            "name": "Ernesto Rodriguez",
+            "shortName": "Rodriguez",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b912aab6008ea7fca2cf773470740960-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Rhys McKee",
+            "shortName": "McKee",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IE.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/04e37b3b86eeeb77a3800b35b84bd4aa-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1672",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "KO · R3, 0:46",
+        "fighters": [
+          {
+            "name": "Khabib Nabiev",
+            "shortName": "Nabiev",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/593285cd2d39073fe61bbb769e617e0e-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Styve Ngono",
+            "shortName": "Ngono",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/CM.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/854ba6108535a2433aa3a4969db2c87a-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-returns-to-dubai-1674",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-11-14T14:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Aleksandra Savicheva",
+            "shortName": "Savicheva",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/RU.jpg",
+            "country": "Russian Federation",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bfaf992b4185aca1b5d8bfcdaa2487f2-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jacinta Austin",
+            "shortName": "Austin",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AU.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/33be18348340134326935e22b6999a49-2-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pflmena-12",
+    "name": "PFL MENA 12",
+    "shortName": "PFL MENA 12",
+    "date": "2026-12-10T21:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pflmena-12",
+    "venue": {
+      "name": "Dhahran Expo",
+      "city": "Khobar",
+      "country": "Saudi Arabia"
+    },
+    "fights": [
+      {
+        "id": "pflmena-12-1618",
+        "weightClass": "Welterweight Finals",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "Decision · R3, 5:00",
+        "fighters": [
+          {
+            "name": "Badreddine Diani",
+            "shortName": "Diani",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/MA.jpg",
+            "country": "Morocco",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b5f13bb1f2b7d03186e9c0b8b8e8fdc7-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Abdelkrim Zouad",
+            "shortName": "Zouad",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cfd8518d523b83a17186cac96d44a4c5-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena-12-1617",
+        "weightClass": "Lightweight Finals",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "Submission · R2, 2:28",
+        "fighters": [
+          {
+            "name": "Ylies Djiroun",
+            "shortName": "Djiroun",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "country": "Algeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/44b2147f5707c9f8eb8407003b4f91f0.png",
+            "winner": true
+          },
+          {
+            "name": "Mohammad Fahmi",
+            "shortName": "Fahmi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IQ.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/88f0caac8cce1f039afd21bdc19d9b0a-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena-12-1684",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "TKO · R2, 1:52",
+        "fighters": [
+          {
+            "name": "Ahmed Albrahim",
+            "shortName": "Albrahim",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3693e7fcef5c284c9f7b191b5badbf02-1-3.png",
+            "winner": true
+          },
+          {
+            "name": "Hassan Ahmed Moustafa",
+            "shortName": "Moustafa",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-12-1616",
+        "weightClass": "Featherweight Finals",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "KO · R1, 0:22",
+        "fighters": [
+          {
+            "name": "Elias Boudegzdame",
+            "shortName": "Boudegzdame",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/DZ.jpg",
+            "country": "Algeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8e9e0b5bf9364aae24a6b2a9c9a3400b-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Mehdi Saadi",
+            "shortName": "Saadi",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pflmena-12-1685",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Malik Basahel",
+            "shortName": "Basahel",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SA.jpg",
+            "country": "Saudi Arabia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/abc0c4199bdde0541674f0c7d9099d2d-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ahmed Taha",
+            "shortName": "Taha",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f2b455ef706604849a5b5d9dfa80e57b-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-12-1694",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Talal Alqallaf",
+            "shortName": "Alqallaf",
+            "winner": false
+          },
+          {
+            "name": "Moaaz Altadmori",
+            "shortName": "Altadmori",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-12-1687",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Hamad Marhoon",
+            "shortName": "Marhoon",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BH.jpg",
+            "country": "Bahrain",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8d200ff84ef0cad5251df56a99fb15c8-1-4.png",
+            "winner": false
+          },
+          {
+            "name": "Ayoub Grimes",
+            "shortName": "Grimes",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pflmena-12-1688",
+        "weightClass": "MMA",
+        "state": "post",
+        "date": "2026-12-10T21:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "name": "Zamzam Al-Hammadi",
+            "shortName": "Al-Hammadi",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AE.jpg",
+            "country": "United Arab Emirates",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e5c53b49e671bcb22cf24bced357ba23-2-1.png",
+            "winner": false
+          },
+          {
+            "name": "Lilia Osmani",
+            "shortName": "Osmani",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-africa-kigali-2026",
+    "name": "PFL Africa Kigali",
+    "shortName": "PFL Africa Kigali",
+    "date": "2026-12-12T16:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-africa-kigali-2026",
+    "venue": {
+      "name": "BK Arena",
+      "city": "Kigali",
+      "country": "Rwanda"
+    },
+    "fights": [
+      {
+        "id": "pfl-africa-kigali-2026-1669",
+        "weightClass": "Welterweight Finals",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "TKO · Rd 1, 4:11",
+        "fighters": [
+          {
+            "name": "Shido Boris Esperança",
+            "shortName": "Esperança",
+            "winner": false
+          },
+          {
+            "name": "David Samuel",
+            "shortName": "Samuel",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/055ae06fc06eb2cbf36ffcb8080e3d67-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1897",
+        "weightClass": "Lightweight Finals",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "TKO · Rd 2, 2:30",
+        "fighters": [
+          {
+            "name": "Patrick Ocheme",
+            "shortName": "Ocheme",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c3eae48a091ad474f6f53942f25e807c-2.png",
+            "winner": true
+          },
+          {
+            "name": "Hussain Al Kurdi",
+            "shortName": "Kurdi",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1671",
+        "weightClass": "Bantamweight Finals",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Decision · R5, 5:00",
+        "fighters": [
+          {
+            "name": "Dwight Joseph",
+            "shortName": "Joseph",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/LR.jpg",
+            "country": "Liberia",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/bd48d2aebcd531ef52798d0317252af4-1.png",
+            "winner": false
+          },
+          {
+            "name": "Raphael Uchegbu",
+            "shortName": "Uchegbu",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b2aee63dc7991bfa4e02e94812d6e0bf.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1675",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Submission · Rd 1, 3:12",
+        "fighters": [
+          {
+            "name": "Juliet Ukah",
+            "shortName": "Ukah",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9bf2441ceb24bbd5c25a24c7e321bd92-1.png",
+            "winner": false
+          },
+          {
+            "name": "Benita Van Rooij",
+            "shortName": "Rooij",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1898",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "TKO · Rd 1, 5:00",
+        "fighters": [
+          {
+            "name": "Justin Clarke",
+            "shortName": "Clarke",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/ZA.jpg",
+            "country": "South Africa",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/7379c412f444aea4ed1d5f2b9728f6c1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Kevin Odongo Ochieno",
+            "shortName": "Ochieno",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1899",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "TKO · Rd 2, 2:18",
+        "fighters": [
+          {
+            "name": "Jordan Fongno",
+            "shortName": "Fongno",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/036bdce89592a7a320c356e38bd89f85-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Emmanuel Lamptey",
+            "shortName": "Lamptey",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6b9f13d308b353a6594a126bef3c157d-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1900",
+        "weightClass": "Catchweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "TKO · Rd 3, 1:19",
+        "fighters": [
+          {
+            "name": "Rivaldo Pereira",
+            "shortName": "Pereira",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GW.jpg",
+            "country": "Guinea-Bissau",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/c9b60f9fc47c914b5e25356b73be4186-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Mouhamed Tafsir Ba",
+            "shortName": "Ba",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/SN.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/33cc21f70385791cd6a667f7669f1663-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1676",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Decision · Rd 3, 5:00",
+        "fighters": [
+          {
+            "name": "Felista Mugo",
+            "shortName": "Mugo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/KE.jpg",
+            "country": "Kenya",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d5a081f614e4c723ec75ef37a15bd67f-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Sephora Kiala",
+            "shortName": "Kiala",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/1920e0d6571000d9e29b8294808b2aa7.jpg",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1901",
+        "weightClass": "Catchweight 176",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Submission · Rd 1, 2:39",
+        "fighters": [
+          {
+            "name": "Dona Salim Zigui",
+            "shortName": "Zigui",
+            "winner": true
+          },
+          {
+            "name": "Berci Noel Moufouha",
+            "shortName": "Moufouha",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1677",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Decision · Rd 3, 5:00",
+        "fighters": [
+          {
+            "name": "Boule Godogo",
+            "shortName": "Godogo",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/AO.jpg",
+            "country": "Angola",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2b6c96cbf86c6b0dd2f942eca4f82efa-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ridouan Errami",
+            "shortName": "Errami",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/119763686a701f75be15147d627a59e5-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1902",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Decision · Rd 3, 5:00",
+        "fighters": [
+          {
+            "name": "Yahaya Yahuza",
+            "shortName": "Yahuza",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3c9a13349dbeaa9cd07a9f256f42134d-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Eslam Abdelbaset",
+            "shortName": "Abdelbaset",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/EG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/850f3f673e2d93a2306de37b531dc404-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1903",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Submission · Rd 1, 1:02",
+        "fighters": [
+          {
+            "name": "Cornel Thompson",
+            "shortName": "Thompson",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/NG.jpg",
+            "country": "Nigeria",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/fe9f70b131a9c6e9244519db8afe8471-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Dieye Mor",
+            "shortName": "Mor",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/default-male.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-africa-kigali-2026-1904",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-12T16:00:00.000Z",
+        "detail": "Decision · Rd 3, 5:00",
+        "fighters": [
+          {
+            "name": "Bilal Lamkhanat",
+            "shortName": "Lamkhanat",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "country": "United States",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9358b11396591b3950953bb17e7019a9-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Isaac Omeda",
+            "shortName": "Omeda",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/UG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/f4e0bc88e0432d9d6207eb269b585c56-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "pfl-lyon-2026",
+    "name": "PFL Lyon",
+    "shortName": "PFL Lyon",
+    "date": "2026-12-19T20:00:00.000Z",
+    "state": "post",
+    "url": "https://pflmma.com/event/pfl-lyon-2026",
+    "venue": {
+      "name": "LDLC Arena",
+      "city": "Lyon",
+      "country": "France"
+    },
+    "fights": [
+      {
+        "id": "pfl-lyon-2026-1585",
+        "weightClass": "Bantamweight World Title",
+        "state": "post",
+        "date": "2026-12-19T20:00:00.000Z",
+        "detail": "KO · Rd 1, 0:16",
+        "fighters": [
+          {
+            "name": "Taylor Lapilus",
+            "shortName": "Lapilus",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/cb318036b58d4851072eed096a0c83dd-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Mitch McKee",
+            "shortName": "McKee",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b3d971df9c139413ee587c7f098c5baa-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-lyon-2026-1589",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-19T20:00:00.000Z",
+        "detail": "Submission · Rd 1, 3:19",
+        "fighters": [
+          {
+            "name": "Boris Atangana",
+            "shortName": "Atangana",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BE.jpg",
+            "country": "Belgium",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/9840a73b227a70a2a42e5af44b69f979-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Bryan Battle",
+            "shortName": "Battle",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/8e6a02fea12ace8a14c721b6d5f1930b-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-lyon-2026-1600",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-19T20:00:00.000Z",
+        "detail": "TKO · Rd 1, 4:41",
+        "fighters": [
+          {
+            "name": "Abdoul Abdouraguimov",
+            "shortName": "Abdouraguimov",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e70ac86238ac2cf02f1aa70ff96188f9-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Andreeas Binder",
+            "shortName": "Binder",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IE.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/d545a3adb751793d30bccfee7a63b35b-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-lyon-2026-1680",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-19T20:00:00.000Z",
+        "detail": "Decision · Rd 3, 5:00",
+        "fighters": [
+          {
+            "name": "Oualy Tandia",
+            "shortName": "Tandia",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a71567e205d5aecb1465c61be8bf1a09-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Alex Lohoré",
+            "shortName": "Lohoré",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/4f99e31cfee283c8e9da44633ac5aeaa-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-lyon-2026-1601",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-19T20:00:00.000Z",
+        "detail": "Submission · RD 1, 1:25",
+        "fighters": [
+          {
+            "name": "Fabian Edwards",
+            "shortName": "Edwards",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e86182e999e0b16236c9f3c1011fa182-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ilian Bouafia",
+            "shortName": "Bouafia",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/3f840c48d3c2e6b8c7fca391bb420b7a-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "pfl-lyon-2026-1689",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "TKO · RD 2, 2:06",
+        "fighters": [
+          {
+            "name": "Baris Adiguzel",
+            "shortName": "Adiguzel",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/be369098122a3d24bd0434fa19c38adf-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jack Cartwright",
+            "shortName": "Cartwright",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e4102883a2036a10a3030a5d268979d2-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1673",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "KO · RD 1, 0:08",
+        "fighters": [
+          {
+            "name": "Bafode Gassama",
+            "shortName": "Gassama",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/0bc882d275d93484325d7ea47ed19762-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Coby Bradford",
+            "shortName": "Bradford",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b8a5e8cbd56908caeff9c0e89a8e75a0-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1678",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "Decision · RD 3, 5:00",
+        "fighters": [
+          {
+            "name": "Dean Garnett",
+            "shortName": "Garnett",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-ENG.jpg",
+            "country": "England",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/facd21ab1dbf3972c11316c6e95f785a-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Bryce Meredith",
+            "shortName": "Meredith",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/US.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/b2dba15c96b05f8dca77be097f97464a-1-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1905",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "TKO · RD 3, 2:58",
+        "fighters": [
+          {
+            "name": "Mauricio Partida",
+            "shortName": "Partida",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/VE.jpg",
+            "country": "Venezuela",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a76ecc0ca1b49565064a5dd032563ec9-2-1.png",
+            "winner": true
+          },
+          {
+            "name": "Luciano Pereira",
+            "shortName": "Pereira",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/UY.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/ae4dc9ad7cc01c320e181ce77b913bc1-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1619",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "TKO · RD 1, 0:58",
+        "fighters": [
+          {
+            "name": "Brandon Brachet",
+            "shortName": "Brachet",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/dccc00a232f5208fe57d4346a36b4fc5-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Adam Meskini",
+            "shortName": "Meskini",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/5a6ca0f34f9fb9e53b7fcc730d85f7be-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1800",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "Submission · RD 3, 2:16",
+        "fighters": [
+          {
+            "name": "Ciarán Clarke",
+            "shortName": "Clarke",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/IE.jpg",
+            "country": "Ireland",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/673f42ebf4102cc368536ab6fd319a11-1-2.png",
+            "winner": false
+          },
+          {
+            "name": "Gocha Shainidze",
+            "shortName": "Shainidze",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GE.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/6f9ee22982961f7f0c65247c3001072c-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1682",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "Submission · RD 1, 2:38",
+        "fighters": [
+          {
+            "name": "Zakaria Hamou",
+            "shortName": "Hamou",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/a020137604ba1b51afec52b4c8cfc9fe-1-2.png",
+            "winner": true
+          },
+          {
+            "name": "Amin Bouazza",
+            "shortName": "Bouazza",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/29cd44f6c1d464fb64d9c83bdb0b662d-1-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1690",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "TKO · RD 2, 1:26",
+        "fighters": [
+          {
+            "name": "Lorenzo Parente",
+            "shortName": "Parente",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/GB-SCT.jpg",
+            "country": "Scotland",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/86fde2b677cb0ce0c411efba6ef166b8-1-1.png",
+            "winner": false
+          },
+          {
+            "name": "Stiven Shehu",
+            "shortName": "Shehu",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/BE.jpg",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/2fd37ec03cccc502d872312be3f896b4-2-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "pfl-lyon-2026-1622",
+        "weightClass": "Women's Strawweight",
+        "state": "post",
+        "date": "2026-12-19T16:00:00.000Z",
+        "detail": "Submission · RD 1, 2:23",
+        "fighters": [
+          {
+            "name": "Mathilde Aschenbrenner",
+            "shortName": "Aschenbrenner",
+            "flag": "https://pflmma-prod.s3.us-east-1.amazonaws.com/flags/icons/FR.jpg",
+            "country": "France",
+            "photo": "https://pflmma-prod.s3.us-east-1.amazonaws.com/fighters/headshots/e6b5bd4aaf913b8ed851ad500c89f508-1-1.png",
+            "winner": true
+          },
+          {
+            "name": "Miracle Chipito",
+            "shortName": "Chipito",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  }
+]

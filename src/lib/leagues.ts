@@ -1,12 +1,13 @@
 import type { LoadOptions, LoadResult } from "@/types";
 import { loadUfcEvents } from "@/lib/ufc";
+import { loadPflEvents } from "@/lib/pfl";
+import { loadOneEvents } from "@/lib/one";
+import { loadOktagonEvents } from "@/lib/oktagon";
+import { loadBkfcEvents } from "@/lib/bkfc";
 import { loadRafEvents } from "@/lib/raf";
 
-// A league bundles everything that differs between the two tabs: its data
-// source, the labels shown around the boards, and the external "watch/events"
-// link. Everything else (components, layout) is shared and theme-driven.
-
-export type LeagueId = "ufc" | "raf";
+export const LEAGUE_ORDER = ["ufc", "pfl", "one", "oktagon", "bkfc", "raf"] as const;
+export type LeagueId = (typeof LEAGUE_ORDER)[number];
 
 export interface League {
   id: LeagueId;
@@ -14,8 +15,6 @@ export interface League {
   label: string;
   /** Full promotion name, used in copy. */
   name: string;
-  /** data-theme value that swaps the CSS-variable palette. */
-  theme: string;
   /** External events page for the nav "Live" fallback link. */
   eventsUrl: string;
   /** Loads (and caches) this league's events. */
@@ -27,18 +26,42 @@ export const LEAGUES: Record<LeagueId, League> = {
     id: "ufc",
     label: "UFC",
     name: "UFC",
-    theme: "ufc",
     eventsUrl: "https://www.ufc.com/events",
     load: loadUfcEvents,
+  },
+  pfl: {
+    id: "pfl",
+    label: "PFL",
+    name: "Professional Fighters League",
+    eventsUrl: "https://pflmma.com/events",
+    load: loadPflEvents,
+  },
+  one: {
+    id: "one",
+    label: "ONE",
+    name: "ONE Championship",
+    eventsUrl: "https://www.onefc.com/events/",
+    load: loadOneEvents,
+  },
+  oktagon: {
+    id: "oktagon",
+    label: "OKTAGON",
+    name: "OKTAGON MMA",
+    eventsUrl: "https://oktagonmma.com/en/events/",
+    load: loadOktagonEvents,
+  },
+  bkfc: {
+    id: "bkfc",
+    label: "BKFC",
+    name: "Bare Knuckle Fighting Championship",
+    eventsUrl: "https://www.bkfc.com/events",
+    load: loadBkfcEvents,
   },
   raf: {
     id: "raf",
     label: "RAF",
     name: "Real American Freestyle",
-    theme: "raf",
     eventsUrl: "https://www.realamericanfreestyle.com/events-gallery",
     load: loadRafEvents,
   },
 };
-
-export const LEAGUE_ORDER: LeagueId[] = ["ufc", "raf"];

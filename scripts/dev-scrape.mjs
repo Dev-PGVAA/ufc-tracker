@@ -3,11 +3,26 @@ export function allowedSource(raw) {
   try {
     const url = new URL(raw);
     if (url.protocol !== "https:" || url.username || url.password || url.port) return false;
-    if (url.hostname === "www.ufc.com") {
-      return /^\/events\/?$|^\/event\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+    switch (url.hostname) {
+      case "www.ufc.com":
+        return /^\/events\/?$|^\/event\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+      case "pflmma.com":
+        return /^\/events\/?$|^\/event\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+      case "www.onefc.com":
+        return /^\/events\/?$|^\/events\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+      case "oktagonmma.com":
+        return /^\/en\/events\/?$|^\/en\/events\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+      case "www.bkfc.com":
+        return /^\/events\/?$|^\/event-past\/past\/?$|^\/events\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+      case "xapi.mmareg.com":
+        return url.pathname === "/api/v2/bkfc/" &&
+          url.searchParams.get("modifier") === "event-stats" &&
+          /^\d+$/.test(url.searchParams.get("id") ?? "");
+      case "www.realamericanfreestyle.com":
+        return /^\/sitemap\.xml$|^\/events\/[a-z0-9_-]+\/?$/i.test(url.pathname);
+      default:
+        return false;
     }
-    return url.hostname === "www.realamericanfreestyle.com" &&
-      (/^\/sitemap\.xml$|^\/events\/[a-z0-9_-]+\/?$/i.test(url.pathname));
   } catch {
     return false;
   }

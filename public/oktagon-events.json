@@ -1,0 +1,4975 @@
+[
+  {
+    "id": "oktagon-90-berlin",
+    "name": "OKTAGON 90: FLEURY VS. ARAS",
+    "shortName": "OKTAGON 90",
+    "date": "2026-06-20T16:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-90-berlin/",
+    "venue": {
+      "name": "Uber Arena",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-90-berlin-1429",
+        "weightClass": "Heavyweight Title",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "KO · 1:29",
+        "fighters": [
+          {
+            "id": "726",
+            "name": "Will Fleury",
+            "shortName": "Fleury",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/72b16d52-ff48-4073-bdcb-30f9db0781ed/cs.1777376202972.png",
+            "record": "17-4-0",
+            "rank": "C",
+            "winner": true
+          },
+          {
+            "id": "882",
+            "name": "Kasim Aras",
+            "shortName": "Aras",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/abb6b975-de04-4a18-bd13-059e8234c136/cs.1756996993782.png",
+            "record": "12-6-0",
+            "rank": "#2",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-90-berlin-1441",
+        "weightClass": "Lightweight Title",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "TKO · 3:23",
+        "fighters": [
+          {
+            "id": "119",
+            "name": "Mateusz Legierski",
+            "shortName": "Legierski",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2a00c24e-cb08-46a9-9f43-be875e213625/cs.1796846029336.png",
+            "record": "14-2-0",
+            "rank": "C",
+            "winner": true
+          },
+          {
+            "id": "694",
+            "name": "Gökhan Aksu",
+            "shortName": "Aksu",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a3876a88-79ac-444d-8df7-8bafbd694402/cs.1796808581412.png",
+            "record": "15-7-1",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-90-berlin-1397",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "TKO · 2:39",
+        "fighters": [
+          {
+            "id": "846",
+            "name": "Alina Dalaslan",
+            "shortName": "Dalaslan",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/524b9dbc-f414-4b66-9fdd-cb3c71f7343e/cs.1741444324186.png",
+            "record": "6-0-0",
+            "rank": "#1",
+            "winner": true
+          },
+          {
+            "id": "1005",
+            "name": "Djulia  Ariana",
+            "shortName": "Ariana",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6d84cced-963e-4ff9-b881-60f24f69087c/cs.1777999295288.png",
+            "record": "5-3-0",
+            "rank": "#7",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1410",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "KO · 0:53",
+        "fighters": [
+          {
+            "id": "651",
+            "name": "Denis Frimpong",
+            "shortName": "Frimpong",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7bfd0061-00a9-433c-b5a5-69486a49ec1b/cs.1707835726479.png",
+            "record": "8-5-0",
+            "winner": false
+          },
+          {
+            "id": "529",
+            "name": "Niko Samsonidse",
+            "shortName": "Samsonidse",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/64e2100b-c755-459d-ae0d-2121ba454806/cs.1769515101945.png",
+            "record": "13-4-0",
+            "rank": "#4",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1423",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "TKO · 0:22",
+        "fighters": [
+          {
+            "id": "95",
+            "name": "Niklas Stolze",
+            "shortName": "Stolze",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7ce87ed5-9c6b-4cba-aa86-eac147e6ce29/cs.1707835880339.png",
+            "record": "14-10-0",
+            "winner": false
+          },
+          {
+            "id": "978",
+            "name": "Tyrone Pfeifer",
+            "shortName": "Pfeifer",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e4be09c6-0ae8-4090-836e-4338197dc001/cs.1793368409056.png",
+            "record": "8-2-0",
+            "rank": "#7",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1466",
+        "weightClass": "Catchweight 75kg",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "690",
+            "name": "Attila Korkmaz",
+            "shortName": "Korkmaz",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/50ea4ba0-66e9-4f81-b817-9c1cf30f3587/cs.1707742407491.png",
+            "record": "16-12-0",
+            "winner": false
+          },
+          {
+            "id": "1031",
+            "name": "Said-Khusein Akhyadov",
+            "shortName": "Akhyadov",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ea79bd0e-f532-4b6d-b956-d4d3058d23fc/cs.1781876458656.png",
+            "record": "9-5-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1432",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "Submission · 1:22",
+        "fighters": [
+          {
+            "id": "655",
+            "name": "Arijan Topallaj",
+            "shortName": "Topallaj",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8ef83fae-427c-404e-8294-114be5b58549/cs.1747391114737.png",
+            "record": "10-2-1",
+            "rank": "#6",
+            "winner": true
+          },
+          {
+            "id": "741",
+            "name": "Jan Stanovský",
+            "shortName": "Stanovský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/be31984e-fa75-4604-bcc2-7c70b169813c/cs.1727768079221.png",
+            "record": "9-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1457",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "TKO · 2:30",
+        "fighters": [
+          {
+            "id": "228",
+            "name": "Matěj Peňáz",
+            "shortName": "Peňáz",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a63adba9-3b32-43d3-b292-396f5c56a453/cs.1688487882118.png",
+            "record": "12-1-0",
+            "rank": "#7",
+            "winner": true
+          },
+          {
+            "id": "1029",
+            "name": "Alan Silva",
+            "shortName": "Silva",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/925b5801-bc5f-4def-b189-8ed737080867/cs.1781784357656.png",
+            "record": "20-14-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1398",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "895",
+            "name": "Ahmad Halimson",
+            "shortName": "Halimson",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/41181331-3b06-4e8f-b2e3-a6ad294c462b/cs.1764587202602.png",
+            "record": "8-4-1",
+            "winner": true
+          },
+          {
+            "id": "1028",
+            "name": "Joseph  Donkor",
+            "shortName": "Donkor",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/98e4e1eb-5a80-4eaa-8063-d7962c9d32e3/cs.1781026487229.png",
+            "record": "6-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1431",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "KO · 2:19",
+        "fighters": [
+          {
+            "id": "965",
+            "name": "Zafar Mohsen",
+            "shortName": "Mohsen",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6c1285c9-85c9-477d-bc2e-c81a6e24a45f/cs.1768648678269.png",
+            "record": "15-5-0",
+            "rank": "#3",
+            "winner": true
+          },
+          {
+            "id": "891",
+            "name": "Richie Smullen",
+            "shortName": "Smullen",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/191587f4-0b5d-454c-9cc5-44fa5e7b88f8/cs.1759495193801.png",
+            "record": "15-5-1",
+            "rank": "#7",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-90-berlin-1442",
+        "weightClass": "Catchweight 71,5",
+        "state": "post",
+        "date": "2026-06-20T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1013",
+            "name": "Davlet Karataev",
+            "shortName": "Karataev",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/86bbfbf4-6e4f-4cf3-bb61-45adf2f29efd/cs.1779113759042.png",
+            "record": "9-2-0",
+            "winner": true
+          },
+          {
+            "id": "1012",
+            "name": "Daniel  Salas",
+            "shortName": "Salas",
+            "country": "Mexico",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/b6bc1599-3e75-4b91-907f-390712d16c82/cs.1779111200340.png",
+            "record": "20-9-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "tipsport-cage-game",
+    "name": "Tipsport Cage Game",
+    "shortName": "Tipsport Cage Game",
+    "date": "2026-06-24T17:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/tipsport-cage-game/",
+    "venue": {
+      "name": "OKTAGON GYM - Šamorín",
+      "city": "Šamorín",
+      "country": "Slovakia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "tipsport-cage-game-1455",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-06-24T17:00:00.000Z",
+        "detail": "Decision · R4 0:15",
+        "fighters": [
+          {
+            "id": "1026",
+            "name": "Lukáš Fernéza",
+            "shortName": "Fernéza",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/14bf30ed-b0f8-4ecc-b487-d5cdde12cac4/cs.1780487902128.png",
+            "record": "2-0-0",
+            "winner": true
+          },
+          {
+            "id": "1027",
+            "name": "Petr Dvořáček",
+            "shortName": "Dvořáček",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f6cac548-39ce-4cc7-a1d0-3ecfa3c4666a/cs.1780488418413.png",
+            "record": "4-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 4
+      },
+      {
+        "id": "tipsport-cage-game-1447",
+        "weightClass": "Catchweight 75kg",
+        "state": "post",
+        "date": "2026-06-24T17:00:00.000Z",
+        "detail": "TKO · 2:45",
+        "fighters": [
+          {
+            "id": "1024",
+            "name": "Ján Švagerko",
+            "shortName": "Švagerko",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/983ad3ed-9dbc-4bb2-9d44-a098c2f7f6e5/cs.1779891719362.png",
+            "record": "0-1-0",
+            "winner": false
+          },
+          {
+            "id": "1023",
+            "name": "Nick  Stamidis",
+            "shortName": "Stamidis",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/9a124c58-66e1-4b4a-acbf-722d38c4147e/cs.1779891458889.png",
+            "record": "3-0-1",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 1
+      },
+      {
+        "id": "tipsport-cage-game-1448",
+        "weightClass": "Catchweight 63kg",
+        "state": "post",
+        "date": "2026-06-24T17:00:00.000Z",
+        "detail": "KO · 1:02",
+        "fighters": [
+          {
+            "id": "1020",
+            "name": "Bernadett Ďuranová",
+            "shortName": "Ďuranová",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/05262da5-c168-40f8-b075-ae90796d19fa/cs.1779888052649.png",
+            "record": "2-6-0",
+            "winner": false
+          },
+          {
+            "id": "1019",
+            "name": "Jana Lamačová",
+            "shortName": "Lamačová",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f3ac86a0-f9b0-4083-8c66-26ad3616025d/cs.1796911346178.png",
+            "record": "16-2-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 1
+      },
+      {
+        "id": "tipsport-cage-game-1444",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-06-24T17:00:00.000Z",
+        "detail": "Decision · R4 0:15",
+        "fighters": [
+          {
+            "id": "1016",
+            "name": "Michal  Maruškin",
+            "shortName": "Maruškin",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e576b32b-4440-48cc-8e3d-1940d8fc723b/cs.1779276161700.png",
+            "record": "8-0-0",
+            "winner": false
+          },
+          {
+            "id": "1015",
+            "name": "Dominik  Šrajer",
+            "shortName": "Šrajer",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/12173f48-6d94-4741-a326-befea4141fb7/cs.1779275538893.png",
+            "record": "8-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "tipsport-cage-game-1449",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-06-24T17:00:00.000Z",
+        "detail": "Decision · R4 0:15",
+        "fighters": [
+          {
+            "id": "1022",
+            "name": "Michal Kuzma",
+            "shortName": "Kuzma",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/90a44cec-6593-4967-a019-f0ae2971c73a/cs.1779888524694.png",
+            "record": "34-8-0",
+            "winner": true
+          },
+          {
+            "id": "1021",
+            "name": "Marcel Máša",
+            "shortName": "Máša",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/3a540c39-b5f3-40ef-8190-ef20c059865a/cs.1779888327670.png",
+            "record": "16-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      }
+    ]
+  },
+  {
+    "id": "oktagon-91-cologne",
+    "name": "OKTAGON 91: ENGIZEK VS. JOTKO 2",
+    "shortName": "OKTAGON 91",
+    "date": "2026-07-11T15:45:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-91-cologne/",
+    "venue": {
+      "name": "Lanxess Arena",
+      "city": "Köln",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-91-cologne-1405",
+        "weightClass": "Middleweight Title",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Decision · R5 5:00",
+        "fighters": [
+          {
+            "id": "551",
+            "name": "Kerim Engizek",
+            "shortName": "Engizek",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c3395a4f-e24e-412d-ae79-ca89aea4a100/cs.1783943680110.png",
+            "record": "24-6-0",
+            "rank": "#1",
+            "winner": false
+          },
+          {
+            "id": "858",
+            "name": "Krzysztof Jotko",
+            "shortName": "Jotko",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/fe2732fd-8349-4da9-865c-b6af57f2c454/cs.1786618106712.png",
+            "record": "30-6-0",
+            "rank": "C",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-91-cologne-1458",
+        "weightClass": "Featherweight Title",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "KO · 2:34",
+        "fighters": [
+          {
+            "id": "670",
+            "name": "Mago Machaev",
+            "shortName": "Machaev",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/769f33b1-6340-452f-9926-3f97a86434e4/cs.1783944139265.png",
+            "record": "18-2-0",
+            "rank": "#1",
+            "winner": true
+          },
+          {
+            "id": "691",
+            "name": "Gjoni Palokaj",
+            "shortName": "Palokaj",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/79bec87d-332f-4783-9c3b-b407f1d738fc/cs.1786619264149.png",
+            "record": "14-5-0",
+            "rank": "#2",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-91-cologne-1452",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Submission · 2:08",
+        "fighters": [
+          {
+            "id": "385",
+            "name": "Patrik Kincl",
+            "shortName": "Kincl",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/68ad85a7-98a4-4415-99de-d98b0099ef35/cs.1742297929499.png",
+            "record": "30-12-0",
+            "rank": "#2",
+            "winner": true
+          },
+          {
+            "id": "458",
+            "name": "Hojat Khajevand",
+            "shortName": "Khajevand",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/dcb23f7f-7d9b-40ab-ad02-dd901aa05e28/cs.1735497679540.png",
+            "record": "10-6-0",
+            "rank": "#5",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1438",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "KO · 2:06",
+        "fighters": [
+          {
+            "id": "657",
+            "name": "Cihad Akipa",
+            "shortName": "Akipa",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/dc410b24-6ae0-48a4-bd64-e0f64afad208/cs.1753260663149.png",
+            "record": "12-2-0",
+            "rank": "#6",
+            "winner": true
+          },
+          {
+            "id": "80",
+            "name": "Máté Kertész",
+            "shortName": "Kertész",
+            "country": "Hungary",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e4725b15-f3dc-483b-8c3c-e343af56892a/cs.1690576003884.png",
+            "record": "15-11-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1475",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Submission · 3:22",
+        "fighters": [
+          {
+            "id": "542",
+            "name": "Marc Doussis",
+            "shortName": "Doussis",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/357fa7f5-96bd-4e29-b789-d52e494c674d/cs.1783767316827.png",
+            "record": "10-5-0",
+            "rank": "#8",
+            "winner": true
+          },
+          {
+            "id": "1036",
+            "name": "Sascha Weinpolter",
+            "shortName": "Weinpolter",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/20da4eb6-7241-4d5e-a45a-c4dd0303e092/cs.1783767189512.png",
+            "record": "14-7-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1465",
+        "weightClass": "Catchweight 88kg",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "859",
+            "name": "Kamil Oniszczuk",
+            "shortName": "Oniszczuk",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/197a1bf8-29d1-429e-a61e-fdc36c22c2ce/cs.1746178316828.png",
+            "record": "13-5-0",
+            "rank": "#8",
+            "winner": true
+          },
+          {
+            "id": "721",
+            "name": "Mick Stanton",
+            "shortName": "Stanton",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/418fb43c-cd7f-4b92-9604-ac4736915d65/cs.1739797353877.png",
+            "record": "14-10-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1454",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "849",
+            "name": "Altin Zenuni",
+            "shortName": "Zenuni",
+            "country": "Albania",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/20572878-1002-45d6-a0f3-04517bd4e6cb/cs.1796487166662.png",
+            "record": "5-1-0",
+            "rank": "#10",
+            "winner": true
+          },
+          {
+            "id": "947",
+            "name": "Patrik Šebek",
+            "shortName": "Šebek",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e9e38fa3-2eee-4418-8bc9-6c5b5ee1a46a/cs.1768649237936.png",
+            "record": "5-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1443",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Submission · 4:07",
+        "fighters": [
+          {
+            "id": "1014",
+            "name": "Iwan Tagner",
+            "shortName": "Tagner",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c9ce1879-94d5-49a7-9ded-b78abb868d1c/cs.1783767474791.png",
+            "record": "4-0-0",
+            "winner": true
+          },
+          {
+            "id": "977",
+            "name": "Maiwand  Hamras",
+            "shortName": "Hamras",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/997032f8-1596-451c-a457-6e74507b0c91/cs.1779191896160.png",
+            "record": "2-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1453",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "TKO · 4:30",
+        "fighters": [
+          {
+            "id": "990",
+            "name": "Nicolaj Wagner",
+            "shortName": "Wagner",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/40fb031b-b880-4302-907f-f3d33a11d681/cs.1772902092577.png",
+            "record": "6-4-0",
+            "rank": "#7",
+            "winner": true
+          },
+          {
+            "id": "1025",
+            "name": "Jackson  Ross",
+            "shortName": "Ross",
+            "country": "United States",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/3290b2fd-7e9e-4e67-97d3-f750aed36ff3/cs.1781778798867.png",
+            "record": "3-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1468",
+        "weightClass": "Flyweight",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "594",
+            "name": "Aaron Aby",
+            "shortName": "Aby",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cd6c9cc0-8276-42f5-95e3-6c5a41ba4bf6/cs.1782387358251.png",
+            "record": "20-11-1",
+            "rank": "#2",
+            "winner": true
+          },
+          {
+            "id": "1032",
+            "name": "Zoran Milic",
+            "shortName": "Milic",
+            "country": "Serbia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a2f5f608-0773-41c5-8c80-1548a90b52e1/cs.1782386978098.png",
+            "record": "6-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-91-cologne-1469",
+        "weightClass": "LIGHTWEIGHT AMATEUR",
+        "state": "post",
+        "date": "2026-07-11T15:45:00.000Z",
+        "detail": "Submission · 1:25",
+        "fighters": [
+          {
+            "id": "1033",
+            "name": "Furkan Ugur",
+            "shortName": "Ugur",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4d6e5748-8b2c-45ad-b367-a89c611cfe4b/cs.1782387101380.png",
+            "record": "5-4-1",
+            "winner": true
+          },
+          {
+            "id": "1034",
+            "name": "Jakub Zacpal",
+            "shortName": "Zacpal",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/08c9989d-74f4-42b1-b121-595800c82daf/cs.1782387174077.png",
+            "record": "5-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-92-prague",
+    "name": "OKTAGON 92: SZABOVÁ VS. PUDILOVÁ",
+    "shortName": "OKTAGON 92",
+    "date": "2026-08-01T16:30:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-92-prague/",
+    "venue": {
+      "name": "ostrov Štvanice",
+      "city": "Hlavní město Praha",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-92-prague-1445",
+        "weightClass": "Bantamweight Title",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R5 5:00",
+        "fighters": [
+          {
+            "id": "185",
+            "name": "Lucia Szabová",
+            "shortName": "Szabová",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ec15b490-2a05-4458-85e1-43ade5d7acc7/cs.1777375845916.png",
+            "record": "12-0-0",
+            "winner": true
+          },
+          {
+            "id": "202",
+            "name": "Lucie Pudilová",
+            "shortName": "Pudilová",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/1f4c8c6f-9bd0-47d4-99b5-59caddeb39f5/cs.1786625449414.png",
+            "record": "17-12-0",
+            "rank": "#2",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-92-prague-1467",
+        "weightClass": "Light heavyweight Title",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "TKO · 0:19",
+        "fighters": [
+          {
+            "id": "726",
+            "name": "Will Fleury",
+            "shortName": "Fleury",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/72b16d52-ff48-4073-bdcb-30f9db0781ed/cs.1777376202972.png",
+            "record": "17-4-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "133",
+            "name": "Makhmud Muradov",
+            "shortName": "Muradov",
+            "country": "Uzbekistan",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a1264d53-c2b4-441e-8ff4-22c87df6e117/cs.1751359823823.png",
+            "record": "30-8-0",
+            "rank": "C",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-92-prague-1470",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1",
+            "name": "David Kozma",
+            "shortName": "Kozma",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a66177f8-700e-444b-b49a-378bdc1ff9eb/cs.1709563108666.png",
+            "record": "35-15-0",
+            "rank": "#4",
+            "winner": true
+          },
+          {
+            "id": "430",
+            "name": "David Zawada",
+            "shortName": "Zawada",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/0415a8bb-ff0d-45fa-9b89-3f974aee83d2/cs.1713869077916.png",
+            "record": "20-13-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1463",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "507",
+            "name": "Hafeni Nafuka",
+            "shortName": "Nafuka",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8b780556-ba78-4ebc-b8da-e65d55bca659/cs.1747125169255.png",
+            "record": "12-5-0",
+            "winner": false
+          },
+          {
+            "id": "845",
+            "name": "Tomáš Mudroch",
+            "shortName": "Mudroch",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/26269d77-7f83-42cc-90cd-e283d56c2cb2/cs.1747124616296.png",
+            "record": "10-2-0",
+            "rank": "#7",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1472",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "696",
+            "name": "Jakub Batfalský",
+            "shortName": "Batfalský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8c45736a-f210-4d0f-8413-35d8cb70531c/cs.1741264940110.png",
+            "record": "11-2-0",
+            "rank": "#6",
+            "winner": true
+          },
+          {
+            "id": "572",
+            "name": "Vojtěch Khol",
+            "shortName": "Khol",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/870f3f8a-9e49-4c80-a376-936949f52871/cs.1755165530354.png",
+            "record": "3-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1471",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "93",
+            "name": "David Hošek",
+            "shortName": "Hošek",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/66fc3318-5532-4771-9789-0bc3dae34e4b/cs.1742564008922.png",
+            "record": "14-10-1",
+            "winner": false
+          },
+          {
+            "id": "851",
+            "name": "Daniel Schwindt",
+            "shortName": "Schwindt",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4af43377-ed00-479c-a632-a94890f7a5a2/cs.1738442729388.png",
+            "record": "9-5-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1451",
+        "weightClass": "Catchweight 80kg",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "TKO · 1:56",
+        "fighters": [
+          {
+            "id": "91",
+            "name": "Miroslav Brož",
+            "shortName": "Brož",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/eec24c19-123c-46a2-8ad0-72382287dc23/cs.1779887203453.png",
+            "record": "17-5-1",
+            "winner": false
+          },
+          {
+            "id": "1018",
+            "name": "Rafael  Aronov",
+            "shortName": "Aronov",
+            "country": "Israel",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/9076a556-3fa6-4193-aa40-7dd62c21d338/cs.1780487537728.png",
+            "record": "9-4-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1474",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "186",
+            "name": "Jakub Tichota",
+            "shortName": "Tichota",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8516fa4b-79a3-4cff-99cf-724dd4a7ae9f/cs.1725886498061.png",
+            "record": "6-5-0",
+            "winner": false
+          },
+          {
+            "id": "995",
+            "name": "Firas Daud",
+            "shortName": "Daud",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/daa4039a-2094-4880-bc3d-92371ce3b35a/cs.1777121359467.png",
+            "record": "6-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1456",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "238",
+            "name": "Roman Paulus",
+            "shortName": "Paulus",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5ddbdd71-804c-43d1-b77c-466072a40877/cs.1741445475353.png",
+            "record": "13-7-0",
+            "rank": "#9",
+            "winner": true
+          },
+          {
+            "id": "928",
+            "name": "Harun Kurt",
+            "shortName": "Kurt",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5f2d739c-7359-4bd0-a307-f258dc220411/cs.1769775142120.png",
+            "record": "6-1-0",
+            "rank": "#10",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-92-prague-1480",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-08-01T16:30:00.000Z",
+        "detail": "KO · 02:41",
+        "fighters": [
+          {
+            "id": "558",
+            "name": "Ivan Klevets",
+            "shortName": "Klevets",
+            "country": "Ukraine",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ec7bd6c1-ac9b-4e3c-9f0f-09b2f9ef440f/cs.1766143347401.png",
+            "record": "6-3-0",
+            "winner": true
+          },
+          {
+            "id": "821",
+            "name": "Kevin Enz",
+            "shortName": "Enz",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/07c0d61a-e923-4ca7-a5a8-ab0ae7426853/cs.1741265647197.png",
+            "record": "6-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-93-brno",
+    "name": "OKTAGON 93: ROUŠAL vs. MÅGÅRD",
+    "shortName": "OKTAGON 93",
+    "date": "2026-09-12T16:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-93-brno/",
+    "venue": {
+      "name": "Winning Group Arena",
+      "city": "Brno-město",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-93-brno-1460",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "Submission · 0:35",
+        "fighters": [
+          {
+            "id": "401",
+            "name": "Radek Roušal",
+            "shortName": "Roušal",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/36c793ba-48c1-4630-87eb-074533b34809/cs.1786620027210.png",
+            "record": "7-3-0",
+            "rank": "#8",
+            "winner": false
+          },
+          {
+            "id": "368",
+            "name": "Jonas Mågård",
+            "shortName": "Mågård",
+            "country": "Denmark",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bbf81900-21f1-4121-834c-e35fd92fd06b/cs.1786619764305.png",
+            "record": "20-7-0",
+            "rank": "#1",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-93-brno-1434",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "126",
+            "name": "Andrej Kalašnik",
+            "shortName": "Kalašnik",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/35b52b87-ce01-48c3-a38a-77ca2584d300/cs.1757323393503.png",
+            "record": "13-7-0",
+            "rank": "#8",
+            "winner": false
+          },
+          {
+            "id": "870",
+            "name": "Kennedy Rayomba",
+            "shortName": "Rayomba",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/25ed9fd6-c18d-4ba5-bc1b-65283dc177c1/cs.1760785403228.png",
+            "record": "8-6-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1461",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "KO · 3:02",
+        "fighters": [
+          {
+            "id": "309",
+            "name": "Vladimír Lengál",
+            "shortName": "Lengál",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c4a207f2-b68e-4778-991b-125fdc233644/cs.1786619899309.png",
+            "record": "10-6-0",
+            "rank": "#9",
+            "winner": true
+          },
+          {
+            "id": "951",
+            "name": "Maurice  Adorf",
+            "shortName": "Adorf",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cdf84455-6b97-45cd-a021-a97b24dc8da8/cs.1768648781072.png",
+            "record": "6-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1459",
+        "weightClass": "Catchweight 80kg Stand and Bang Rules",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "TKO · 3:00",
+        "fighters": [
+          {
+            "id": "1002",
+            "name": "Josef Hála",
+            "shortName": "Hála",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/58086283-b659-4239-bd83-2d715f849c1a/cs.1776184651613.png",
+            "record": "8-0-0",
+            "winner": true
+          },
+          {
+            "id": "56",
+            "name": "Radovan Úškrt",
+            "shortName": "Úškrt",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a77e5cec-da7a-4af7-b1f4-5e86baa09cc8/cs.1780320839252.png",
+            "record": "9-6-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1488",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "KO · 3:06",
+        "fighters": [
+          {
+            "id": "850",
+            "name": "Daniel Ligocki",
+            "shortName": "Ligocki",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cba21c08-e8ae-48bf-a803-0fe84f0e0ad7/cs.1741264464239.png",
+            "record": "6-3-0",
+            "winner": true
+          },
+          {
+            "id": "979",
+            "name": "Brajan  Przysiwek",
+            "shortName": "Przysiwek",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a9e5eff5-d265-4f67-a0a2-8a3493503697/cs.1771076380230.png",
+            "record": "5-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1484",
+        "weightClass": "Light heavyweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "KO · 00:51",
+        "fighters": [
+          {
+            "id": "991",
+            "name": "Vojtěch Garba",
+            "shortName": "Garba",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/99791797-c1de-4439-9f19-9177ba88be7f/cs.1777121257750.png",
+            "record": "9-8-0",
+            "rank": "#9",
+            "winner": false
+          },
+          {
+            "id": "1038",
+            "name": "Robert Lau",
+            "shortName": "Lau",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/1b73ec58-6f47-4d00-b97b-8aec84115996/cs.1784806412330.png",
+            "record": "12-3-0",
+            "rank": "#6",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1464",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "KO · 0:11",
+        "fighters": [
+          {
+            "id": "108",
+            "name": "Jakub Dohnal",
+            "shortName": "Dohnal",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2c69536d-212b-4714-a4c0-a43a11123c71/cs.1781536516684.png",
+            "record": "14-7-0",
+            "winner": true
+          },
+          {
+            "id": "29",
+            "name": "Vojto Barborík",
+            "shortName": "Barborík",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bf77c75d-0fea-40c8-a88b-f85f175420c2/cs.1772903794422.png",
+            "record": "16-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1513",
+        "weightClass": "Catchweight 74kg",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "402",
+            "name": "Tomáš Cigánik",
+            "shortName": "Cigánik",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bca7fc5e-7750-4fdd-9149-512124b30fe7/cs.1768649802007.png",
+            "record": "9-4-0",
+            "rank": "#8",
+            "winner": true
+          },
+          {
+            "id": "1044",
+            "name": "Berkan  Badur",
+            "shortName": "Badur",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cbc572bf-5534-43e6-950b-9dcf88a87a4a/cs.1788953872732.png",
+            "record": "4-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1507",
+        "weightClass": "Light heavyweight 93kg Stand and Bang Rules",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "KO · 1:56",
+        "fighters": [
+          {
+            "id": "193",
+            "name": "Robin Fošum",
+            "shortName": "Fošum",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/b8ef2cda-8026-4b7c-84fb-ae26b88aa895/cs.1681674664223.png",
+            "record": "2-1-1",
+            "winner": true
+          },
+          {
+            "id": "1041",
+            "name": "Dustin Rabiega",
+            "shortName": "Rabiega",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d2ddc8ed-2d7c-4e74-aa76-f356052bb63d/cs.1788178862772.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1510",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "927",
+            "name": "Šimon  Bruknar",
+            "shortName": "Bruknar",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/46635301-ebac-4303-90a3-ba1faeed4a6e/cs.1759322397330.png",
+            "record": "6-2-0",
+            "winner": true
+          },
+          {
+            "id": "676",
+            "name": "Nathan Haywood",
+            "shortName": "Haywood",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ffea8df8-950c-43b1-bea0-9622a5446711/cs.1761485135071.png",
+            "record": "4-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1479",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "KO · 0:48",
+        "fighters": [
+          {
+            "id": "900",
+            "name": "Niamh Kinehan",
+            "shortName": "Kinehan",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/06ef5210-a371-49b1-9322-fb4c0ae2c9bd/cs.1772903482965.png",
+            "record": "3-0-0",
+            "rank": "#3",
+            "winner": true
+          },
+          {
+            "id": "1037",
+            "name": "Alana Cook",
+            "shortName": "Cook",
+            "country": "Canada",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/df8aa948-d2b1-44d5-81ab-5e459edd9239/cs.1784749508943.png",
+            "record": "6-3-0",
+            "rank": "#8",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-93-brno-1500",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-09-12T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "970",
+            "name": "Ali Gündüz",
+            "shortName": "Gündüz",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/917ed54a-12aa-412a-b935-ecdf5f927dc6/cs.1787738624677.png",
+            "record": "7-2-0",
+            "winner": true
+          },
+          {
+            "id": "1040",
+            "name": "Dávid Dániel Komár",
+            "shortName": "Komár",
+            "country": "Hungary",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c2b07c60-cbd6-46b2-8f65-a12be29d6a5c/cs.1787674870037.png",
+            "record": "5-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-94-frankfurt",
+    "name": "OKTAGON 94: ECKERLIN VS. KOZMA",
+    "shortName": "OKTAGON 94",
+    "date": "2026-09-26T16:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-94-frankfurt/",
+    "venue": {
+      "name": "Deutsche Bank Park",
+      "city": "Frankfurt am Main",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-94-frankfurt-1406",
+        "weightClass": "Catchweight 80kg",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "Submission · 4:58",
+        "fighters": [
+          {
+            "id": "386",
+            "name": "Christian Eckerlin",
+            "shortName": "Eckerlin",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/9d69f2d0-dd34-4458-98bd-668bfa01337d/cs.1781176522043.png",
+            "record": "18-9-0",
+            "winner": false
+          },
+          {
+            "id": "1",
+            "name": "David Kozma",
+            "shortName": "Kozma",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a66177f8-700e-444b-b49a-378bdc1ff9eb/cs.1709563108666.png",
+            "record": "35-15-0",
+            "rank": "#4",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1439",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "765",
+            "name": "Max  Coga",
+            "shortName": "Coga",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/edeab0ee-91cb-413f-864b-21e4b754a67d/cs.1786620712351.png",
+            "record": "28-8-1",
+            "winner": true
+          },
+          {
+            "id": "279",
+            "name": "Christian Jungwirth",
+            "shortName": "Jungwirth",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ac45e560-728f-4e4b-9b6b-f395a1d96dd9/cs.1752760236879.png",
+            "record": "16-10-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1478",
+        "weightClass": "Catchweight 89 kg",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "TKO · 4:50",
+        "fighters": [
+          {
+            "id": "886",
+            "name": "Frederic Vosgröne",
+            "shortName": "Vosgröne",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/61170c90-db49-44dd-bfcb-e3763878a5fa/cs.1743862567267.png",
+            "record": "5-1-0",
+            "rank": "#8",
+            "winner": false
+          },
+          {
+            "id": "121",
+            "name": "Karlos Vémola",
+            "shortName": "Vémola",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ff7b6235-8956-4278-83ad-0251dcf52154/cs.1735761748620.png",
+            "record": "39-9-0",
+            "rank": "#2",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1462",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "837",
+            "name": "Fedor Duric",
+            "shortName": "Duric",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/498b794b-38b3-450a-b15f-19c408d4dc16/cs.1739359922305.png",
+            "record": "11-1-0",
+            "rank": "#2",
+            "winner": true
+          },
+          {
+            "id": "1030",
+            "name": "Marc  Diakiese",
+            "shortName": "Diakiese",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5a8970d8-7cb2-4c20-9296-d5c1f2409ef5/cs.1781536176920.png",
+            "record": "18-9-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1487",
+        "weightClass": "Catchweight 80kg Stand and Bang Rules",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "TKO · 2:56",
+        "fighters": [
+          {
+            "id": "1039",
+            "name": "Edmon  Avagyan",
+            "shortName": "Avagyan",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/077de334-e0e6-4cd1-befa-b75d07e08a59/cs.1786010637788.png",
+            "record": "1-0-0",
+            "winner": true
+          },
+          {
+            "id": "503",
+            "name": "Dominic Schober",
+            "shortName": "Schober",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2e676013-ed20-4f87-81ff-311870536387/cs.1790357352835.png",
+            "record": "16-15-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1481",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "KO · 2:23",
+        "fighters": [
+          {
+            "id": "908",
+            "name": "Hugo Vach",
+            "shortName": "Vach",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d77923d0-4089-4624-80aa-f4dabc67ea3e/cs.1766924021764.png",
+            "record": "8-2-0",
+            "winner": false
+          },
+          {
+            "id": "556",
+            "name": "Deniz Ilbay",
+            "shortName": "Ilbay",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/79e0bac6-b4f4-49e2-958b-6aac1684316f/cs.1743710593170.png",
+            "record": "10-3-0",
+            "rank": "#9",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1486",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "TKO · 3:55",
+        "fighters": [
+          {
+            "id": "440",
+            "name": "Jaime Cordero",
+            "shortName": "Cordero",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8ddeb8b4-61b9-47e5-84c7-4ba99184fd61/cs.1707835707170.png",
+            "record": "11-2-0",
+            "rank": "#4",
+            "winner": true
+          },
+          {
+            "id": "109",
+            "name": "Robert Pukač",
+            "shortName": "Pukač",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/be0fd4ff-f05e-48a7-a904-771b474f3a55/cs.1696704523618.png",
+            "record": "21-15-1",
+            "rank": "#9",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1506",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "Submission · 1:24",
+        "fighters": [
+          {
+            "id": "814",
+            "name": "Tamerlan Dulatov",
+            "shortName": "Dulatov",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d19f9f16-ee92-495f-9b87-b3054bcf53a4/cs.1747124742150.png",
+            "record": "6-0-0",
+            "winner": true
+          },
+          {
+            "id": "1035",
+            "name": "Nikola  Janković",
+            "shortName": "Janković",
+            "country": "Croatia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/28e90ac4-bc0e-41ea-ae8b-c8a3fbf0bd70/cs.1782825468830.png",
+            "record": "9-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1485",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "903",
+            "name": "Raul Lemberanskij",
+            "shortName": "Lemberanskij",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cd25a2cb-c3a8-4991-ab53-0d81815cd4f2/cs.1768225764382.png",
+            "record": "10-0-0",
+            "rank": "#4",
+            "winner": true
+          },
+          {
+            "id": "238",
+            "name": "Roman Paulus",
+            "shortName": "Paulus",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5ddbdd71-804c-43d1-b77c-466072a40877/cs.1741445475353.png",
+            "record": "13-7-0",
+            "rank": "#9",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-94-frankfurt-1482",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-09-26T16:00:00.000Z",
+        "detail": "TKO · 1:04",
+        "fighters": [
+          {
+            "id": "937",
+            "name": "Michael Obodozie",
+            "shortName": "Obodozie",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d771d0b3-3ca4-463d-9d39-f292b0e5e17f/cs.1769522352236.png",
+            "record": "2-0-0",
+            "winner": true
+          },
+          {
+            "id": "974",
+            "name": "Oskar  Staszczak",
+            "shortName": "Staszczak",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/96e34ee0-5f6a-44ea-8416-c79e5e5d4b58/cs.1771075910891.png",
+            "record": "5-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-95-karlovy-vary",
+    "name": "OKTAGON 95: ŠKVOR VS. NARKUN",
+    "shortName": "OKTAGON 95",
+    "date": "2026-10-17T16:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-95-karlovy-vary/",
+    "venue": {
+      "name": "Mattoni Arena",
+      "city": "Karlovy Vary",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-95-karlovy-vary-1491",
+        "weightClass": "Light heavyweight",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Submission · 2:29",
+        "fighters": [
+          {
+            "id": "243",
+            "name": "Daniel Škvor",
+            "shortName": "Škvor",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/257b4bed-c9a5-4c25-b1a5-fcc20e484a70/cs.1786618957661.png",
+            "record": "11-5-0",
+            "rank": "#4",
+            "winner": false
+          },
+          {
+            "id": "984",
+            "name": "Tomasz Narkun",
+            "shortName": "Narkun",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/aa0bd0ad-ab1c-4620-b9cc-8d3ae1483df1/cs.1786619059228.png",
+            "record": "22-7-0",
+            "rank": "#3",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1503",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "TKO · 3:17",
+        "fighters": [
+          {
+            "id": "293",
+            "name": "Matúš Juráček",
+            "shortName": "Juráček",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ab2c2627-347a-47c8-b915-77437d2b7c74/cs.1787837005419.png",
+            "record": "14-6-0",
+            "winner": true
+          },
+          {
+            "id": "85",
+            "name": "Jozef Wittner",
+            "shortName": "Wittner",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/aadf0220-0759-4a79-8f67-ec64fc81003a/cs.1766924898962.png",
+            "record": "16-8-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1520",
+        "weightClass": "Flyweight",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "142",
+            "name": "David Dvořák",
+            "shortName": "Dvořák",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7df93a21-215e-4d1e-b1b3-ed2033fccc82/cs.1754817183968.png",
+            "record": "22-8-0",
+            "rank": "#4",
+            "winner": false
+          },
+          {
+            "id": "594",
+            "name": "Aaron Aby",
+            "shortName": "Aby",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cd6c9cc0-8276-42f5-95e3-6c5a41ba4bf6/cs.1782387358251.png",
+            "record": "20-11-1",
+            "rank": "#2",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1511",
+        "weightClass": "Light heavyweight",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "TKO · 0:13",
+        "fighters": [
+          {
+            "id": "229",
+            "name": "Zdeněk Polívka",
+            "shortName": "Polívka",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/3c68f084-03a2-402f-b54c-00617bcfac23/cs.1708945742998.png",
+            "record": "10-9-0",
+            "winner": false
+          },
+          {
+            "id": "159",
+            "name": "Timo Feucht",
+            "shortName": "Feucht",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5274ff55-1efc-4d97-a4c5-24857a2527c4/cs.1770897181272.png",
+            "record": "9-2-0",
+            "rank": "#10",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1549",
+        "weightClass": "Catchweight 69kg",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "915",
+            "name": "Václav Štěpán",
+            "shortName": "Štěpán",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/67dce53b-7021-4497-8873-e13a61b59a64/cs.1762018266568.png",
+            "record": "6-0-0",
+            "winner": true
+          },
+          {
+            "id": "1069",
+            "name": "Aria Azarnoosh",
+            "shortName": "Azarnoosh",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/04070e2c-d4d9-4d6b-bb53-8c7ddab72982/cs.1791897893371.png",
+            "record": "3-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1532",
+        "weightClass": "Light heavyweight 93kg Stand and Bang Rules",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Decision · R3 3:00",
+        "fighters": [
+          {
+            "id": "193",
+            "name": "Robin Fošum",
+            "shortName": "Fošum",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/b8ef2cda-8026-4b7c-84fb-ae26b88aa895/cs.1681674664223.png",
+            "record": "2-1-1",
+            "winner": true
+          },
+          {
+            "id": "1064",
+            "name": "Tomáš Klabík",
+            "shortName": "Klabík",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5353d5d1-5d43-48b2-81bd-a619853659cb/cs.1790956539065.png",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1515",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "KO · 0:57",
+        "fighters": [
+          {
+            "id": "210",
+            "name": "Marco Novák",
+            "shortName": "Novák",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7830a93a-a3e4-46b9-9548-4cdbbd65fa3d/cs.1742398717121.png",
+            "record": "8-3-0",
+            "winner": true
+          },
+          {
+            "id": "1046",
+            "name": "Anatolij Baal",
+            "shortName": "Baal",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a1013e98-0a5c-493e-9c9d-3c26b05dec42/cs.1791200453610.png",
+            "record": "10-5-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1514",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1045",
+            "name": "Viktor Červinský",
+            "shortName": "Červinský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f40cdd91-8269-45d9-870d-99e31cf7f0f6/cs.1788895276232.png",
+            "record": "6-3-0",
+            "winner": true
+          },
+          {
+            "id": "156",
+            "name": "Daniel Hromek",
+            "shortName": "Hromek",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/42c19384-48b5-4921-8788-54d9a7b19780/cs.1791456061927.png",
+            "record": "6-6-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1534",
+        "weightClass": "Catchweight 72kg",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1063",
+            "name": "Husein Kadimagomaev",
+            "shortName": "Kadimagomaev",
+            "country": "Switzerland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/3b9d19c2-2ba5-4cd1-82bd-f18735aed717/cs.1790946368283.png",
+            "record": "15-2-0",
+            "winner": true
+          },
+          {
+            "id": "948",
+            "name": "Marco Elpidio",
+            "shortName": "Elpidio",
+            "country": "Mexico",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4c61b36d-1a2a-451f-8002-97fe52e9656a/cs.1763815572794.png",
+            "record": "25-14-2",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-95-karlovy-vary-1544",
+        "weightClass": "LIGHTWEIGHT AMATEUR",
+        "state": "post",
+        "date": "2026-10-17T16:00:00.000Z",
+        "detail": "Decision · R3 3:00",
+        "fighters": [
+          {
+            "id": "1066",
+            "name": "Patrik Pikeš",
+            "shortName": "Pikeš",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/fb52a9d3-f7eb-46d9-9b5c-d6b890f2a927/cs.1791464867772.png",
+            "record": "10-6-0",
+            "winner": false
+          },
+          {
+            "id": "1067",
+            "name": "Rakhim Iliskhanov",
+            "shortName": "Iliskhanov",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a6387aff-c113-4389-aef8-6688f798ef5b/cs.1791465573410.png",
+            "record": "5-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-96-munich",
+    "name": "OKTAGON 96: GOGOLADZE VS. AYARI",
+    "shortName": "OKTAGON 96",
+    "date": "2026-10-31T17:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-96-munich/",
+    "venue": {
+      "name": "SAP Garden",
+      "city": "München",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-96-munich-1563",
+        "weightClass": "Welterweight Title",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R5 5:00",
+        "fighters": [
+          {
+            "id": "515",
+            "name": "Amiran Gogoladze",
+            "shortName": "Gogoladze",
+            "country": "Georgia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e63b61f8-06d2-47c4-b9ee-024eda09b34e/cs.1796845918854.png",
+            "record": "19-3-0",
+            "rank": "C",
+            "winner": true
+          },
+          {
+            "id": "863",
+            "name": "Jessin Ayari",
+            "shortName": "Ayari",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6a934b3b-3789-4459-b873-9ed4c26c54cc/cs.1741444109699.png",
+            "record": "19-7-0",
+            "rank": "#5",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-96-munich-1505",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "43",
+            "name": "Ronald Paradeiser",
+            "shortName": "Paradeiser",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/094e37d5-bd2e-4fa5-ac9c-97e0bafc6388/cs.1770893574283.png",
+            "record": "24-11-0",
+            "rank": "#2",
+            "winner": true
+          },
+          {
+            "id": "978",
+            "name": "Tyrone Pfeifer",
+            "shortName": "Pfeifer",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e4be09c6-0ae8-4090-836e-4338197dc001/cs.1793368409056.png",
+            "record": "8-2-0",
+            "rank": "#7",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1501",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "525",
+            "name": "Lazar Todev",
+            "shortName": "Todev",
+            "country": "Bulgaria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5a63f1bd-6296-4853-b25a-ba83f955e5eb/cs.1741265844782.png",
+            "record": "15-7-0",
+            "rank": "#1",
+            "winner": true
+          },
+          {
+            "id": "917",
+            "name": "Simon Biyong",
+            "shortName": "Biyong",
+            "country": "Italy",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/14d9ccbf-1b17-46b4-a009-6395ce1c57ac/cs.1760784891262.png",
+            "record": "12-7-0",
+            "rank": "#6",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1564",
+        "weightClass": "Catchweight 73kg",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "TKO · 1:58",
+        "fighters": [
+          {
+            "id": "694",
+            "name": "Gökhan Aksu",
+            "shortName": "Aksu",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a3876a88-79ac-444d-8df7-8bafbd694402/cs.1796808581412.png",
+            "record": "15-7-1",
+            "rank": "#3",
+            "winner": true
+          },
+          {
+            "id": "1075",
+            "name": "Rene Runge",
+            "shortName": "Runge",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e3171ff8-d990-4f42-9cb6-90c6e40a7fc5/cs.1793128095422.png",
+            "record": "14-9-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1523",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "413",
+            "name": "Michael Deiga-Scheck",
+            "shortName": "Deiga-Scheck",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/17c9cf1d-6702-4955-a40a-696a008e25e8/cs.1763815845920.png",
+            "record": "12-8-0",
+            "winner": true
+          },
+          {
+            "id": "204",
+            "name": "Lukáš Chotěnovský",
+            "shortName": "Chotěnovský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8242189e-1057-4c77-8270-0abee676a511/cs.1762018517947.png",
+            "record": "8-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1498",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "TKO · 3:03",
+        "fighters": [
+          {
+            "id": "111",
+            "name": "Marek Bartl",
+            "shortName": "Bartl",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c36f51dc-57cb-442c-8f3e-823c367352c2/cs.1741121064254.png",
+            "record": "18-16-0",
+            "winner": true
+          },
+          {
+            "id": "939",
+            "name": "Brian Manning",
+            "shortName": "Manning",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/267ec4af-d1c3-4560-a00a-8bc337ab973f/cs.1769858240108.png",
+            "record": "6-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1530",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "TKO · 4:38",
+        "fighters": [
+          {
+            "id": "441",
+            "name": "Endrit Brajshori",
+            "shortName": "Brajshori",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/22b5d4d9-8613-431e-bede-7edb50d04c30/cs.1747730843730.png",
+            "record": "7-2-0",
+            "rank": "#9",
+            "winner": true
+          },
+          {
+            "id": "1049",
+            "name": "Christian Mach",
+            "shortName": "Mach",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/029a6996-ec90-41c1-9019-f830d15060a1/cs.1790774169507.png",
+            "record": "10-6-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1502",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "679",
+            "name": "Henrique Madureira",
+            "shortName": "Madureira",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/129c8a2a-acc8-47b2-8fa8-d038d97e161f/cs.1772903291222.png",
+            "record": "11-7-0",
+            "winner": true
+          },
+          {
+            "id": "981",
+            "name": "Daniel Schordje",
+            "shortName": "Schordje",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bce4bce3-fe8c-4016-bada-dd89d9d0e5f4/cs.1771076190600.png",
+            "record": "10-2-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1567",
+        "weightClass": "Catchweight 72kg",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "558",
+            "name": "Ivan Klevets",
+            "shortName": "Klevets",
+            "country": "Ukraine",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ec7bd6c1-ac9b-4e3c-9f0f-09b2f9ef440f/cs.1766143347401.png",
+            "record": "6-3-0",
+            "winner": true
+          },
+          {
+            "id": "1076",
+            "name": "Ronaldo Ferreira",
+            "shortName": "Ferreira",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ba9587df-21fd-4568-8a87-d29cd04ae071/cs.1793447591609.png",
+            "record": "15-6-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1529",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "TKO · 1:54",
+        "fighters": [
+          {
+            "id": "504",
+            "name": "Kevin Hangs",
+            "shortName": "Hangs",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/65098d19-9618-47af-8845-3b6c9ec8048c/cs.1727869280161.png",
+            "record": "15-10-0",
+            "winner": false
+          },
+          {
+            "id": "1048",
+            "name": "Burak Kizilirmak",
+            "shortName": "Kizilirmak",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/367109e1-41f0-4dea-bfb9-cf24b7c87fad/cs.1790933597477.png",
+            "record": "13-3-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-96-munich-1508",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-31T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1043",
+            "name": "Marat Nessar",
+            "shortName": "Nessar",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/52d44969-027d-4cc6-b20f-89b0035fcca2/cs.1793874394634.png",
+            "record": "1-1-0",
+            "winner": false
+          },
+          {
+            "id": "1042",
+            "name": "Abdulmalik Aliev",
+            "shortName": "Aliev",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2e7b884f-0979-4f52-86cd-6b7e78e329bd/cs.1788272391021.png",
+            "record": "2-0-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-97-hannover",
+    "name": "OKTAGON 97: SEVERINO VS. HOLZER",
+    "shortName": "OKTAGON 97",
+    "date": "2026-11-07T17:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-97-hannover/",
+    "venue": {
+      "name": "ZAG Arena",
+      "city": "Hannover",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-97-hannover-1476",
+        "weightClass": "Bantamweight Title",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "KO · 0:54",
+        "fighters": [
+          {
+            "id": "844",
+            "name": "Igor Severino",
+            "shortName": "Severino",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ea4224c0-bcab-4f75-8901-04dc1f7cc321/cs.1773325107050.png",
+            "record": "11-1-0",
+            "rank": "C",
+            "winner": true
+          },
+          {
+            "id": "678",
+            "name": "Max Holzer",
+            "shortName": "Holzer",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bc16ef6a-d8cb-4809-9d31-12ffafbc1abb/cs.1786619482621.png",
+            "record": "12-1-0",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1493",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "Submission · 3:12",
+        "fighters": [
+          {
+            "id": "691",
+            "name": "Gjoni Palokaj",
+            "shortName": "Palokaj",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/79bec87d-332f-4783-9c3b-b407f1d738fc/cs.1786619264149.png",
+            "record": "14-5-0",
+            "rank": "#2",
+            "winner": true
+          },
+          {
+            "id": "965",
+            "name": "Zafar Mohsen",
+            "shortName": "Mohsen",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6c1285c9-85c9-477d-bc2e-c81a6e24a45f/cs.1768648678269.png",
+            "record": "15-5-0",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1543",
+        "weightClass": "Catchweight 72kg",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "KO · 4:16",
+        "fighters": [
+          {
+            "id": "500",
+            "name": "Ozan Aslaner",
+            "shortName": "Aslaner",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6c2818c1-4849-4c3f-b1af-6f3b8c8ea3d4/cs.1732094680206.png",
+            "record": "12-6-1",
+            "rank": "#5",
+            "winner": true
+          },
+          {
+            "id": "651",
+            "name": "Denis Frimpong",
+            "shortName": "Frimpong",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7bfd0061-00a9-433c-b5a5-69486a49ec1b/cs.1707835726479.png",
+            "record": "8-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1495",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1006",
+            "name": "Justin Detzel",
+            "shortName": "Detzel",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/42add6e5-9ce5-46d6-ba8a-2eea359947d9/cs.1778073328804.png",
+            "record": "4-0-0",
+            "winner": true
+          },
+          {
+            "id": "976",
+            "name": "Kacper Frątczak",
+            "shortName": "Frątczak",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c3579909-fa2c-4711-9ddd-b2aa395c4347/cs.1770896270780.png",
+            "record": "3-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1528",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "DQ · 2:49",
+        "fighters": [
+          {
+            "id": "107",
+            "name": "Karol Ryšavý",
+            "shortName": "Ryšavý",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/aedf266f-79ec-48a7-a288-dfd4422ece46/cs.1707835839022.png",
+            "record": "16-10-1",
+            "winner": true
+          },
+          {
+            "id": "511",
+            "name": "Samuel Bark",
+            "shortName": "Bark",
+            "country": "Sweden",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/247ee377-3a79-4f20-b760-5798b7c58b98/cs.1796658187404.png",
+            "record": "13-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1490",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "Submission · 2:29",
+        "fighters": [
+          {
+            "id": "899",
+            "name": "Daniel Makin",
+            "shortName": "Makin",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/09056c75-47bf-48d1-8106-ee4d0da35332/cs.1778928272347.png",
+            "record": "10-18-0",
+            "winner": false
+          },
+          {
+            "id": "250",
+            "name": "Petr Bartoněk",
+            "shortName": "Bartoněk",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bd491630-e5cc-449d-8dee-52666374e726/cs.1794051072257.png",
+            "record": "9-7-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1492",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "TKO · 1:25",
+        "fighters": [
+          {
+            "id": "986",
+            "name": "Haci Akseker",
+            "shortName": "Akseker",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/b5f9f1c0-497f-4c81-8b6a-9c7a33c8f3b3/cs.1778928580035.png",
+            "record": "4-1-0",
+            "winner": true
+          },
+          {
+            "id": "959",
+            "name": "Jonatan Kujawa",
+            "shortName": "Kujawa",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/547b5acf-23f2-482a-81fb-ec8b2413685a/cs.1786619182505.png",
+            "record": "5-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1551",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "Submission · 1:52",
+        "fighters": [
+          {
+            "id": "983",
+            "name": "Jan Holzer",
+            "shortName": "Holzer",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/17585ee4-4cc0-485e-80a9-c7a3888795f6/cs.1773920141337.png",
+            "record": "1-0-0",
+            "winner": true
+          },
+          {
+            "id": "1024",
+            "name": "Ján Švagerko",
+            "shortName": "Švagerko",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/983ad3ed-9dbc-4bb2-9d44-a098c2f7f6e5/cs.1779891719362.png",
+            "record": "0-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1571",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "Submission · 0:49",
+        "fighters": [
+          {
+            "id": "1079",
+            "name": "Islam Djabrailov",
+            "shortName": "Djabrailov",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d368ee84-b248-4c35-9cf1-678f120319ca/cs.1793560428665.png",
+            "record": "12-6-0",
+            "winner": true
+          },
+          {
+            "id": "1080",
+            "name": "Kenji Bortoluzzi",
+            "shortName": "Bortoluzzi",
+            "country": "Switzerland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/27d45d22-2043-465e-83a2-e9bea7a2005d/cs.1793560582523.png",
+            "record": "12-8-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1573",
+        "weightClass": "Strawweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "998",
+            "name": "Josefine Knutsson",
+            "shortName": "Knutsson",
+            "country": "Sweden",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7146ddcf-7fba-40ba-83ac-2c60921c5f0e/cs.1776948810627.png",
+            "record": "9-2-0",
+            "winner": true
+          },
+          {
+            "id": "1083",
+            "name": "Yasmin Guimarães",
+            "shortName": "Guimarães",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/1eb3e9d2-6463-4011-9fe9-13ea6398c0fc/cs.1793562027060.png",
+            "record": "10-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1581",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "KO · 1:48",
+        "fighters": [
+          {
+            "id": "972",
+            "name": "Matheus Severino",
+            "shortName": "Severino",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/510e441f-aad0-4c2a-9cc0-54a965c25232/cs.1794050977255.png",
+            "record": "16-5-0",
+            "rank": "#1",
+            "winner": true
+          },
+          {
+            "id": "866",
+            "name": "Mohammed Walid",
+            "shortName": "Walid",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/65d0de08-eec8-413e-b202-174081c91b7f/cs.1743863131529.png",
+            "record": "8-7-0",
+            "rank": "#6",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-97-hannover-1580",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-07T17:00:00.000Z",
+        "detail": "TKO · 2:29",
+        "fighters": [
+          {
+            "id": "1081",
+            "name": "Kathrin Haberle",
+            "shortName": "Haberle",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/1ef5b9bd-2dfb-44c0-97fd-6b412038ded5/cs.1794051238692.png",
+            "record": "2-0-0",
+            "rank": "#5",
+            "winner": true
+          },
+          {
+            "id": "1088",
+            "name": "Poliana Albuquerque",
+            "shortName": "Albuquerque",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/71a07582-06fe-4a71-a0db-be210984bd1c/cs.1794051472885.png",
+            "record": "2-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "tipsport-cage-game-2",
+    "name": "TIPSPORT CAGE GAME 2: PRUYEM vs. JOVINEČKO",
+    "shortName": "TIPSPORT CAGE GAME 2",
+    "date": "2026-11-11T18:30:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/tipsport-cage-game-2/",
+    "venue": {
+      "name": "BOBYHALL",
+      "city": "Brno",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "tipsport-cage-game-2-1541",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-11T18:30:00.000Z",
+        "detail": "KO · 3:00",
+        "fighters": [
+          {
+            "id": "1052",
+            "name": "Jindřich Janečka",
+            "shortName": "Janečka",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/fa7fc76e-e769-487a-ad1c-e91a50b77960/cs.1790856526553.png",
+            "record": "7-0-0",
+            "winner": false
+          },
+          {
+            "id": "1065",
+            "name": "Tomáš Skalický",
+            "shortName": "Skalický",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/46ed77ce-a4ff-4289-b826-9c50534c98af/cs.1790967898136.png",
+            "record": "0-2-0",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "tipsport-cage-game-2-1568",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-11T18:30:00.000Z",
+        "detail": "Submission · 2:33",
+        "fighters": [
+          {
+            "id": "1085",
+            "name": "Erin Carter",
+            "shortName": "Carter",
+            "country": "Australia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/34f9005f-41ae-4411-a098-2884915efb06/cs.1793703426592.png",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "1056",
+            "name": "Eva Erdélyiová",
+            "shortName": "Erdélyiová",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c44208c0-0633-43ff-875b-a71f5b041b59/cs.1796911495070.png",
+            "record": "12-7-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 1
+      },
+      {
+        "id": "tipsport-cage-game-2-1537",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-11T18:30:00.000Z",
+        "detail": "Decision · R3 3:00",
+        "fighters": [
+          {
+            "id": "1059",
+            "name": "Erik Dang",
+            "shortName": "Dang",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/04526cac-45da-452f-b1f1-845f4059fd41/cs.1790928708586.png",
+            "record": "8-11-0",
+            "winner": false
+          },
+          {
+            "id": "497",
+            "name": "Marek Košťak",
+            "shortName": "Košťak",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/b9347bb0-055c-4cea-9cef-cc4a9d47c4db/cs.1790929903892.png",
+            "record": "5-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "tipsport-cage-game-2-1539",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-11T18:30:00.000Z",
+        "detail": "TKO · 1:41",
+        "fighters": [
+          {
+            "id": "1050",
+            "name": "Patrik Kutil",
+            "shortName": "Kutil",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4951e140-e5f7-4377-83b6-b8f776261ef6/cs.1790855500716.png",
+            "record": "2-0-0",
+            "winner": false
+          },
+          {
+            "id": "1051",
+            "name": "Lukáš Zumrik",
+            "shortName": "Zumrik",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/052ae668-4880-4818-a1ed-d51daf52524a/cs.1790855954702.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "tipsport-cage-game-2-1566",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-11T18:30:00.000Z",
+        "detail": "KO · 2:59",
+        "fighters": [
+          {
+            "id": "1057",
+            "name": "Daniel Veselý",
+            "shortName": "Veselý",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/25af0766-937a-429b-9735-e6e926a8a1e8/cs.1790928159570.png",
+            "record": "1-0-0",
+            "winner": true
+          },
+          {
+            "id": "1077",
+            "name": "Josef Musil",
+            "shortName": "Musil",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6a77a079-de22-4d51-80e3-b8b12d9f66ad/cs.1793461779160.png",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 1
+      },
+      {
+        "id": "tipsport-cage-game-2-1579",
+        "weightClass": "Catchweight 80kg",
+        "state": "post",
+        "date": "2026-11-11T18:30:00.000Z",
+        "detail": "Submission · 2:36",
+        "fighters": [
+          {
+            "id": "1062",
+            "name": "Robin Chaloupka",
+            "shortName": "Chaloupka",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2a7a9956-ddfb-44cb-ab75-abfd33a14997/cs.1790931191210.png",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "1027",
+            "name": "Petr Dvořáček",
+            "shortName": "Dvořáček",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f6cac548-39ce-4cc7-a1d0-3ecfa3c4666a/cs.1780488418413.png",
+            "record": "4-0-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 1
+      }
+    ]
+  },
+  {
+    "id": "oktagon-98-trinec",
+    "name": "OKTAGON 98: LEGIERSKI VS. BUCHINGER",
+    "shortName": "OKTAGON 98",
+    "date": "2026-11-21T17:00:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-98-trinec/",
+    "venue": {
+      "name": "WERK ARENA",
+      "city": "Třinec",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-98-trinec-1518",
+        "weightClass": "Lightweight Title",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "119",
+            "name": "Mateusz Legierski",
+            "shortName": "Legierski",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2a00c24e-cb08-46a9-9f43-be875e213625/cs.1796846029336.png",
+            "record": "14-2-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "280",
+            "name": "Ivan Buchinger",
+            "shortName": "Buchinger",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7a354971-2dfe-4a81-87b3-e3cd4581041c/cs.1794997798886.png",
+            "record": "46-10-0",
+            "rank": "#1",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1497",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "696",
+            "name": "Jakub Batfalský",
+            "shortName": "Batfalský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8c45736a-f210-4d0f-8413-35d8cb70531c/cs.1741264940110.png",
+            "record": "11-2-0",
+            "rank": "#6",
+            "winner": true
+          },
+          {
+            "id": "897",
+            "name": "Ayton De Paepe",
+            "shortName": "Paepe",
+            "country": "Belgium",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d33a4ff9-f467-4f88-96bd-754d8ca704c9/cs.1758266116659.png",
+            "record": "15-7-0",
+            "rank": "#10",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1516",
+        "weightClass": "Flyweight",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "587",
+            "name": "Veronika Smolková",
+            "shortName": "Smolková",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c64cc4c2-8db4-4e60-846f-123ffeb992d5/cs.1759495469778.png",
+            "record": "11-3-0",
+            "rank": "#1",
+            "winner": true
+          },
+          {
+            "id": "996",
+            "name": "Ivana Petrović",
+            "shortName": "Petrović",
+            "country": "Croatia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/d03aa6e2-9a8a-434e-beb4-0f8e9b161d68/cs.1778928961586.png",
+            "record": "8-5-0",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1496",
+        "weightClass": "Catchweight 74kg",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Submission · 0:28",
+        "fighters": [
+          {
+            "id": "845",
+            "name": "Tomáš Mudroch",
+            "shortName": "Mudroch",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/26269d77-7f83-42cc-90cd-e283d56c2cb2/cs.1747124616296.png",
+            "record": "10-2-0",
+            "rank": "#7",
+            "winner": true
+          },
+          {
+            "id": "697",
+            "name": "Jason Ponet",
+            "shortName": "Ponet",
+            "country": "France",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cb1c9d64-8865-4543-97db-470e40eecb8c/cs.1792424358686.png",
+            "record": "26-21-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1553",
+        "weightClass": "UNDERGROUND RULES WEIGHT 69 KG",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Decision · R3 3:00",
+        "fighters": [
+          {
+            "id": "1070",
+            "name": "Dominik Tabor",
+            "shortName": "Tabor",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/71cd2060-5676-483a-8aa3-7def0b7c38e5/cs.1792256796774.png",
+            "record": "18-4-0",
+            "winner": true
+          },
+          {
+            "id": "556",
+            "name": "Deniz Ilbay",
+            "shortName": "Ilbay",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/79e0bac6-b4f4-49e2-958b-6aac1684316f/cs.1743710593170.png",
+            "record": "10-3-0",
+            "rank": "#9",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1585",
+        "weightClass": "Catchweight 86kg",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Submission · 4:18",
+        "fighters": [
+          {
+            "id": "93",
+            "name": "David Hošek",
+            "shortName": "Hošek",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/66fc3318-5532-4771-9789-0bc3dae34e4b/cs.1742564008922.png",
+            "record": "14-10-1",
+            "winner": false
+          },
+          {
+            "id": "967",
+            "name": "Mateusz Janur",
+            "shortName": "Janur",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2d76c062-b274-45fb-8a47-4135ae652080/cs.1773920329810.png",
+            "record": "13-6-0",
+            "rank": "#10",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1533",
+        "weightClass": "Middleweight 83,9 kg – Stand and Bang Rules",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Decision · R3 3:00",
+        "fighters": [
+          {
+            "id": "1054",
+            "name": "Martin Prázdný",
+            "shortName": "Prázdný",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/468e7c14-8dd7-4717-b54a-5599db7bea75/cs.1790933402347.png",
+            "record": "4-0-0",
+            "winner": true
+          },
+          {
+            "id": "1053",
+            "name": "Jindřich Byrtus",
+            "shortName": "Byrtus",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/71ffe95c-e7c2-4a62-9609-fe59549f7b93/cs.1790933247494.png",
+            "record": "8-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1591",
+        "weightClass": "Catchweight 86kg",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "53",
+            "name": "Ondřej Raška",
+            "shortName": "Raška",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6af7ffa7-b48e-441a-a8ab-7f13aa6831c7/cs.1780321203301.png",
+            "record": "12-10-0",
+            "winner": true
+          },
+          {
+            "id": "1093",
+            "name": "Ahmet Rasim Pala",
+            "shortName": "Pala",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/1a6adf7a-8a3b-41ec-9595-2934993d5bd3/cs.1795163554268.png",
+            "record": "8-9-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1531",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Submission · 2:47",
+        "fighters": [
+          {
+            "id": "947",
+            "name": "Patrik Šebek",
+            "shortName": "Šebek",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e9e38fa3-2eee-4418-8bc9-6c5b5ee1a46a/cs.1768649237936.png",
+            "record": "5-1-0",
+            "winner": true
+          },
+          {
+            "id": "894",
+            "name": "Adrian Hamerski",
+            "shortName": "Hamerski",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/628315ad-9714-4a6d-8598-5743212aff0a/cs.1772798800518.png",
+            "record": "4-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1577",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "KO · 0:31",
+        "fighters": [
+          {
+            "id": "730",
+            "name": "James Hendin",
+            "shortName": "Hendin",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/91258e0c-e070-4626-926d-8a204b853aab/cs.1757505971869.png",
+            "record": "11-4-0",
+            "rank": "#5",
+            "winner": true
+          },
+          {
+            "id": "1086",
+            "name": "Sayed Murtaza Sadat",
+            "shortName": "Sadat",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/91ccebc1-c574-4158-8d5f-8f1571d4bb80/cs.1793704320292.png",
+            "record": "7-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-98-trinec-1557",
+        "weightClass": "Catchweight 58kg",
+        "state": "post",
+        "date": "2026-11-21T17:00:00.000Z",
+        "detail": "Submission · 2:56",
+        "fighters": [
+          {
+            "id": "901",
+            "name": "Michaela Hlaváčiková",
+            "shortName": "Hlaváčiková",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bb920d2c-0db2-4bd3-8655-520d0e084497/cs.1755165400655.png",
+            "record": "1-2-0",
+            "winner": false
+          },
+          {
+            "id": "962",
+            "name": "Marta Sós",
+            "shortName": "Sós",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/21c4b511-3cd1-46a5-aa62-2e9e4091e299/cs.1766923778047.png",
+            "record": "3-1-0",
+            "rank": "#7",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-99-dortmund",
+    "name": "OKTAGON 99: ARAS VS. FLORES",
+    "shortName": "OKTAGON 99",
+    "date": "2026-12-05T16:45:00.000Z",
+    "state": "post",
+    "url": "https://oktagonmma.com/en/events/oktagon-99-dortmund/",
+    "venue": {
+      "name": "Westfalenhalle",
+      "city": "Dortmund",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-99-dortmund-1578",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R5 5:00",
+        "fighters": [
+          {
+            "id": "882",
+            "name": "Kasim Aras",
+            "shortName": "Aras",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/abb6b975-de04-4a18-bd13-059e8234c136/cs.1756996993782.png",
+            "record": "12-6-0",
+            "rank": "#2",
+            "winner": true
+          },
+          {
+            "id": "1087",
+            "name": "Ty Flores",
+            "shortName": "Flores",
+            "country": "United States",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/133d7085-eb8f-49fd-ba88-077ea97d601c/cs.1793803752111.png",
+            "record": "15-6-0",
+            "rank": "#10",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-99-dortmund-1588",
+        "weightClass": "Catchweight 69kg",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "TKO · 3:08",
+        "fighters": [
+          {
+            "id": "872",
+            "name": "Khalid Taha",
+            "shortName": "Taha",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/77d4fbef-d65b-4c7a-a3ed-b37897befe44/cs.1743862180775.png",
+            "record": "17-6-0",
+            "rank": "#4",
+            "winner": true
+          },
+          {
+            "id": "1089",
+            "name": "João Saldanha",
+            "shortName": "Saldanha",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5592b357-8221-428d-99b1-0241d53530a3/cs.1794600704027.png",
+            "record": "18-9-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1542",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "KO · 0:21",
+        "fighters": [
+          {
+            "id": "838",
+            "name": "Patrick Vespaziani",
+            "shortName": "Vespaziani",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/36667144-ed52-436e-bb89-907ff6571b9e/cs.1791455449463.png",
+            "record": "6-5-0",
+            "rank": "#9",
+            "winner": false
+          },
+          {
+            "id": "990",
+            "name": "Nicolaj Wagner",
+            "shortName": "Wagner",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/40fb031b-b880-4302-907f-f3d33a11d681/cs.1772902092577.png",
+            "record": "6-4-0",
+            "rank": "#7",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1555",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "849",
+            "name": "Altin Zenuni",
+            "shortName": "Zenuni",
+            "country": "Albania",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/20572878-1002-45d6-a0f3-04517bd4e6cb/cs.1796487166662.png",
+            "record": "5-1-0",
+            "rank": "#10",
+            "winner": false
+          },
+          {
+            "id": "402",
+            "name": "Tomáš Cigánik",
+            "shortName": "Cigánik",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bca7fc5e-7750-4fdd-9149-512124b30fe7/cs.1768649802007.png",
+            "record": "9-4-0",
+            "rank": "#8",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1560",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "970",
+            "name": "Ali Gündüz",
+            "shortName": "Gündüz",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/917ed54a-12aa-412a-b935-ecdf5f927dc6/cs.1787738624677.png",
+            "record": "7-2-0",
+            "winner": false
+          },
+          {
+            "id": "918",
+            "name": "Abdullah Sultani",
+            "shortName": "Sultani",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2fe2a268-184b-4dcd-a40b-34158f6b04c1/cs.1796333337526.png",
+            "record": "6-2-0",
+            "rank": "#8",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1589",
+        "weightClass": "Catchweight 86kg",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "TKO · 3:52",
+        "fighters": [
+          {
+            "id": "228",
+            "name": "Matěj Peňáz",
+            "shortName": "Peňáz",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a63adba9-3b32-43d3-b292-396f5c56a453/cs.1688487882118.png",
+            "record": "12-1-0",
+            "rank": "#7",
+            "winner": true
+          },
+          {
+            "id": "1090",
+            "name": "Jonathan Figueroa",
+            "shortName": "Figueroa",
+            "country": "Argentina",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/995c646a-72b7-40a4-8c93-742052cb86ce/cs.1794753906409.png",
+            "record": "16-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1610",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "TKO · 1:28",
+        "fighters": [
+          {
+            "id": "1014",
+            "name": "Iwan Tagner",
+            "shortName": "Tagner",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c9ce1879-94d5-49a7-9ded-b78abb868d1c/cs.1783767474791.png",
+            "record": "4-0-0",
+            "winner": true
+          },
+          {
+            "id": "1096",
+            "name": "Jahn Blazejewski",
+            "shortName": "Blazejewski",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/1874571c-1930-47aa-8668-48267518516d/cs.1796333222015.png",
+            "record": "1-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1575",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "953",
+            "name": "Murat Tüysüz",
+            "shortName": "Tüysüz",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f51cc688-501d-4b8d-b5af-399595f91a81/cs.1768649390211.png",
+            "record": "5-1-0",
+            "winner": true
+          },
+          {
+            "id": "741",
+            "name": "Jan Stanovský",
+            "shortName": "Stanovský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/be31984e-fa75-4604-bcc2-7c70b169813c/cs.1727768079221.png",
+            "record": "9-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1546",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "683",
+            "name": "Emir-Can Al",
+            "shortName": "Al",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ab49b3c3-caf7-4a3c-89b1-b237048d5718/cs.1768649517159.png",
+            "record": "3-4-0",
+            "winner": false
+          },
+          {
+            "id": "973",
+            "name": "Adam Havran",
+            "shortName": "Havran",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f76502f0-861f-4bd8-b55d-725877aeabcf/cs.1771075766236.png",
+            "record": "3-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1590",
+        "weightClass": "Catchweight 68,5kg",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R3 5:00",
+        "fighters": [
+          {
+            "id": "1092",
+            "name": "Ahmad Mousa",
+            "shortName": "Mousa",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/0bb76130-3133-4737-9e31-7d324aa72764/cs.1794769381231.png",
+            "record": "1-1-0",
+            "winner": false
+          },
+          {
+            "id": "1091",
+            "name": "Zineddine Elmehdi",
+            "shortName": "Elmehdi",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/33b7e07d-73b2-4486-b39a-7a17a56fb9e8/cs.1796486689738.png",
+            "record": "2-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1583",
+        "weightClass": "Light heavyweight",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "TKO · 0:59",
+        "fighters": [
+          {
+            "id": "885",
+            "name": "Harun Uzun",
+            "shortName": "Uzun",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6599b6b1-b6cf-4e14-b282-bd975a855ea2/cs.1747730640038.png",
+            "record": "6-2-0",
+            "winner": true
+          },
+          {
+            "id": "888",
+            "name": "Aleksandar Stefanovic",
+            "shortName": "Stefanovic",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/111367f5-e80a-483e-b33c-3f8afc943d76/cs.1743863262945.png",
+            "record": "9-10-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1554",
+        "weightClass": "Catchweight 68kg",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "TKO · 5:00",
+        "fighters": [
+          {
+            "id": "1071",
+            "name": "Mohamed Eter",
+            "shortName": "Eter",
+            "country": "Lebanon",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cbdb8923-13ef-4546-b423-30f9a5ace43d/cs.1792490322518.png",
+            "record": "2-2-0",
+            "winner": false
+          },
+          {
+            "id": "1072",
+            "name": "Tomáš Holeček",
+            "shortName": "Holeček",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/da6a7a46-1138-47f5-898e-d414db7eaf29/cs.1792490837231.png",
+            "record": "2-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-99-dortmund-1574",
+        "weightClass": "LIGHTWEIGHT AMATEUR",
+        "state": "post",
+        "date": "2026-12-05T16:45:00.000Z",
+        "detail": "Decision · R3 3:00",
+        "fighters": [
+          {
+            "id": "1033",
+            "name": "Furkan Ugur",
+            "shortName": "Ugur",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4d6e5748-8b2c-45ad-b367-a89c611cfe4b/cs.1782387101380.png",
+            "record": "5-4-1",
+            "winner": false
+          },
+          {
+            "id": "1084",
+            "name": "Said Osmanov",
+            "shortName": "Osmanov",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e1d54cfb-61ec-4552-bf40-7395f6f37cbf/cs.1796487093774.png",
+            "record": "8-2-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-100-prague",
+    "name": "OKTAGON 100: JOTKO VS. MURADOV",
+    "shortName": "OKTAGON 100",
+    "date": "2026-12-29T17:00:00.000Z",
+    "state": "pre",
+    "url": "https://oktagonmma.com/en/events/oktagon-100-prague/",
+    "venue": {
+      "name": "O2 arena",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-100-prague-1524",
+        "weightClass": "Middleweight Title",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "858",
+            "name": "Krzysztof Jotko",
+            "shortName": "Jotko",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/fe2732fd-8349-4da9-865c-b6af57f2c454/cs.1786618106712.png",
+            "record": "30-6-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "133",
+            "name": "Makhmud Muradov",
+            "shortName": "Muradov",
+            "country": "Uzbekistan",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a1264d53-c2b4-441e-8ff4-22c87df6e117/cs.1751359823823.png",
+            "record": "30-8-0",
+            "rank": "C",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-100-prague-1576",
+        "weightClass": "Light heavyweight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "121",
+            "name": "Karlos Vémola",
+            "shortName": "Vémola",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ff7b6235-8956-4278-83ad-0251dcf52154/cs.1735761748620.png",
+            "record": "39-9-0",
+            "rank": "#2",
+            "winner": false
+          },
+          {
+            "id": "984",
+            "name": "Tomasz Narkun",
+            "shortName": "Narkun",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/aa0bd0ad-ab1c-4620-b9cc-8d3ae1483df1/cs.1786619059228.png",
+            "record": "22-7-0",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1552",
+        "weightClass": "Welterweight Title",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1002",
+            "name": "Josef Hála",
+            "shortName": "Hála",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/58086283-b659-4239-bd83-2d715f849c1a/cs.1776184651613.png",
+            "record": "8-0-0",
+            "winner": false
+          },
+          {
+            "id": "309",
+            "name": "Vladimír Lengál",
+            "shortName": "Lengál",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c4a207f2-b68e-4778-991b-125fdc233644/cs.1786619899309.png",
+            "record": "10-6-0",
+            "rank": "#9",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-100-prague-1597",
+        "weightClass": "Light heavyweight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "726",
+            "name": "Will Fleury",
+            "shortName": "Fleury",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/72b16d52-ff48-4073-bdcb-30f9db0781ed/cs.1777376202972.png",
+            "record": "17-4-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "243",
+            "name": "Daniel Škvor",
+            "shortName": "Škvor",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/257b4bed-c9a5-4c25-b1a5-fcc20e484a70/cs.1786618957661.png",
+            "record": "11-5-0",
+            "rank": "#4",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1547",
+        "weightClass": "98kg Stand and Bang Rules",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "3",
+            "name": "Attila Végh",
+            "shortName": "Végh",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/23bb8c29-a482-469d-96af-69d4694fd07b/cs.1739359726269.png",
+            "record": "33-11-2",
+            "winner": false
+          },
+          {
+            "id": "1068",
+            "name": "Luke Barnatt",
+            "shortName": "Barnatt",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f3682eeb-900a-422b-bd03-7fe6b9596677/cs.1796812374803.png",
+            "record": "15-10-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1592",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "210",
+            "name": "Marco Novák",
+            "shortName": "Novák",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7830a93a-a3e4-46b9-9548-4cdbbd65fa3d/cs.1742398717121.png",
+            "record": "8-3-0",
+            "winner": false
+          },
+          {
+            "id": "995",
+            "name": "Firas Daud",
+            "shortName": "Daud",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/daa4039a-2094-4880-bc3d-92371ce3b35a/cs.1777121359467.png",
+            "record": "6-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1612",
+        "weightClass": "Lightweight Title",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "280",
+            "name": "Ivan Buchinger",
+            "shortName": "Buchinger",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7a354971-2dfe-4a81-87b3-e3cd4581041c/cs.1794997798886.png",
+            "record": "46-10-0",
+            "rank": "#1",
+            "winner": false
+          },
+          {
+            "id": "694",
+            "name": "Gökhan Aksu",
+            "shortName": "Aksu",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a3876a88-79ac-444d-8df7-8bafbd694402/cs.1796808581412.png",
+            "record": "15-7-1",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-100-prague-1607",
+        "weightClass": "Heavyweight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "542",
+            "name": "Marc Doussis",
+            "shortName": "Doussis",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/357fa7f5-96bd-4e29-b789-d52e494c674d/cs.1783767316827.png",
+            "record": "10-5-0",
+            "rank": "#8",
+            "winner": false
+          },
+          {
+            "id": "902",
+            "name": "Paweł Biernat",
+            "shortName": "Biernat",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/36e767de-1151-4efc-987d-7a43b73a0734/cs.1796911229995.png",
+            "record": "5-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1606",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1062",
+            "name": "Robin Chaloupka",
+            "shortName": "Chaloupka",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2a7a9956-ddfb-44cb-ab75-abfd33a14997/cs.1790931191210.png",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "983",
+            "name": "Jan Holzer",
+            "shortName": "Holzer",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/17585ee4-4cc0-485e-80a9-c7a3888795f6/cs.1773920141337.png",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1618",
+        "weightClass": "Featherweight - Amateur fight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1019",
+            "name": "Jana Lamačová",
+            "shortName": "Lamačová",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f3ac86a0-f9b0-4083-8c66-26ad3616025d/cs.1796911346178.png",
+            "record": "16-2-0",
+            "winner": false
+          },
+          {
+            "id": "1056",
+            "name": "Eva Erdélyiová",
+            "shortName": "Erdélyiová",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c44208c0-0633-43ff-875b-a71f5b041b59/cs.1796911495070.png",
+            "record": "12-7-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-100-prague-1626",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2026-12-29T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1098",
+            "name": "Václav Žemla",
+            "shortName": "Žemla",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_HALF_BODY_IMAGE/3cf9c1e1-0969-4c96-8179-9fb19bfab1ae/cs.1797257394168.webp",
+            "record": "5-0-1",
+            "winner": false
+          },
+          {
+            "id": "1102",
+            "name": "Simon Seiler",
+            "shortName": "Seiler",
+            "country": "Denmark",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_HALF_BODY_IMAGE/b9ba0294-e4a0-4467-9ab4-fca8d1a5aa1b/cs.1797872006113.webp",
+            "record": "8-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-101-stuttgart",
+    "name": "OKTAGON 101: DALASLAN VS. KINEHAN",
+    "shortName": "OKTAGON 101",
+    "date": "2027-01-16T17:00:00.000Z",
+    "state": "pre",
+    "url": "https://oktagonmma.com/en/events/oktagon-101-stuttgart/",
+    "venue": {
+      "name": "Hanns-Martin-Schleyer-Halle",
+      "city": "Stuttgart",
+      "country": "Germany"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-101-stuttgart-1558",
+        "weightClass": "Bantamweight Title",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "846",
+            "name": "Alina Dalaslan",
+            "shortName": "Dalaslan",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/524b9dbc-f414-4b66-9fdd-cb3c71f7343e/cs.1741444324186.png",
+            "record": "6-0-0",
+            "rank": "#1",
+            "winner": false
+          },
+          {
+            "id": "900",
+            "name": "Niamh Kinehan",
+            "shortName": "Kinehan",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/06ef5210-a371-49b1-9322-fb4c0ae2c9bd/cs.1772903482965.png",
+            "record": "3-0-0",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-101-stuttgart-1617",
+        "weightClass": "Flyweight Title",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "972",
+            "name": "Matheus Severino",
+            "shortName": "Severino",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/510e441f-aad0-4c2a-9cc0-54a965c25232/cs.1794050977255.png",
+            "record": "16-5-0",
+            "rank": "#1",
+            "winner": false
+          },
+          {
+            "id": "594",
+            "name": "Aaron Aby",
+            "shortName": "Aby",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cd6c9cc0-8276-42f5-95e3-6c5a41ba4bf6/cs.1782387358251.png",
+            "record": "20-11-1",
+            "rank": "#2",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-101-stuttgart-1604",
+        "weightClass": "Light heavyweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "852",
+            "name": "Emilio Quissua",
+            "shortName": "Quissua",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7aec934c-510f-4336-bfce-33f5a374cde1/cs.1764587379672.png",
+            "record": "8-0-0",
+            "rank": "#5",
+            "winner": false
+          },
+          {
+            "id": "166",
+            "name": "Marek  Mazúch",
+            "shortName": "Mazúch",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4776f263-51f3-4a56-a430-32c23b5b91ed/cs.1713869032019.png",
+            "record": "9-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1623",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "655",
+            "name": "Arijan Topallaj",
+            "shortName": "Topallaj",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8ef83fae-427c-404e-8294-114be5b58549/cs.1747391114737.png",
+            "record": "10-2-1",
+            "rank": "#6",
+            "winner": false
+          },
+          {
+            "id": "1074",
+            "name": "Arbi Mezhidov",
+            "shortName": "Mezhidov",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/9c827bbc-a611-4604-9786-0e98d706311d/cs.1793730670773.png",
+            "record": "19-7-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1619",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "851",
+            "name": "Daniel Schwindt",
+            "shortName": "Schwindt",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/4af43377-ed00-479c-a632-a94890f7a5a2/cs.1738442729388.png",
+            "record": "9-5-0",
+            "winner": false
+          },
+          {
+            "id": "111",
+            "name": "Marek Bartl",
+            "shortName": "Bartl",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c36f51dc-57cb-442c-8f3e-823c367352c2/cs.1741121064254.png",
+            "record": "18-16-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1614",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "992",
+            "name": "Umut  Birdal",
+            "shortName": "Birdal",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5000cd38-047f-45df-bfd2-8a88511a6e13/cs.1777121451604.png",
+            "record": "3-1-0",
+            "winner": false
+          },
+          {
+            "id": "186",
+            "name": "Jakub Tichota",
+            "shortName": "Tichota",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8516fa4b-79a3-4cff-99cf-724dd4a7ae9f/cs.1725886498061.png",
+            "record": "6-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1586",
+        "weightClass": "Flyweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "971",
+            "name": "Shawn Marcos da Silva",
+            "shortName": "Silva",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/936853aa-9c93-4186-b4fb-8b9d8ed8e1f4/cs.1770984800491.png",
+            "record": "7-2-0",
+            "rank": "#5",
+            "winner": false
+          },
+          {
+            "id": "1047",
+            "name": "Fayaz  Haqparast",
+            "shortName": "Haqparast",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cc146d60-839a-4160-9987-4e052d9a7428/cs.1789033551334.png",
+            "record": "3-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1594",
+        "weightClass": "Strawweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1094",
+            "name": "Dilara Kocak",
+            "shortName": "Kocak",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f98e7a92-e85f-49b3-a299-cee68723601c/cs.1795606172956.png",
+            "record": "2-1-0",
+            "winner": false
+          },
+          {
+            "id": "1095",
+            "name": "Songül Karatorak",
+            "shortName": "Karatorak",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/7a407057-af48-41bc-9adb-9969c8acbac6/cs.1795606332104.png",
+            "record": "2-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1625",
+        "weightClass": "Catchweight 58,5 kg",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1101",
+            "name": "Sarah Kobeissi",
+            "shortName": "Kobeissi",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_HALF_BODY_IMAGE/98b74cfb-a2c4-4e18-8568-93d5a1c7e08f/cs.1797860443730.webp",
+            "record": "2-0-0",
+            "winner": false
+          },
+          {
+            "id": "901",
+            "name": "Michaela Hlaváčiková",
+            "shortName": "Hlaváčiková",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bb920d2c-0db2-4bd3-8655-520d0e084497/cs.1755165400655.png",
+            "record": "1-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-101-stuttgart-1622",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-01-16T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1099",
+            "name": "Furkan Yalcin",
+            "shortName": "Yalcin",
+            "country": "Türkiye",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_HALF_BODY_IMAGE/e88a3928-aa53-40cb-8cba-166cb5f68593/cs.1797429034818.webp",
+            "record": "5-0-0",
+            "winner": false
+          },
+          {
+            "id": "1100",
+            "name": "Paweł Radziewicz",
+            "shortName": "Radziewicz",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_HALF_BODY_IMAGE/98ca742d-07b3-4afa-987f-c2d1a6cab060/cs.1797429084375.webp",
+            "record": "7-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-102-liberec",
+    "name": "OKTAGON 102: SMOLKOVÁ VS. MENEZES",
+    "shortName": "OKTAGON 102",
+    "date": "2027-01-30T17:00:00.000Z",
+    "state": "pre",
+    "url": "https://oktagonmma.com/en/events/oktagon-102-liberec/",
+    "venue": {
+      "name": "Home Credit Arena",
+      "city": "Liberec",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-102-liberec-1616",
+        "weightClass": "Flyweight Title",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "587",
+            "name": "Veronika Smolková",
+            "shortName": "Smolková",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/c64cc4c2-8db4-4e60-846f-123ffeb992d5/cs.1759495469778.png",
+            "record": "11-3-0",
+            "rank": "#1",
+            "winner": false
+          },
+          {
+            "id": "1097",
+            "name": "Jady Menezes",
+            "shortName": "Menezes",
+            "country": "Brazil",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6d7f0b74-b36a-4e4e-939e-6c94e6710c33/cs.1796817304604.png",
+            "record": "6-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-102-liberec-1556",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "385",
+            "name": "Patrik Kincl",
+            "shortName": "Kincl",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/68ad85a7-98a4-4415-99de-d98b0099ef35/cs.1742297929499.png",
+            "record": "30-12-0",
+            "rank": "#2",
+            "winner": false
+          },
+          {
+            "id": "881",
+            "name": "Dominik Humburger",
+            "shortName": "Humburger",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cefa4130-6cf0-42dd-8c0f-dbae97c06e47/cs.1745668704499.png",
+            "record": "12-3-0",
+            "rank": "#3",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1609",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "126",
+            "name": "Andrej Kalašnik",
+            "shortName": "Kalašnik",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/35b52b87-ce01-48c3-a38a-77ca2584d300/cs.1757323393503.png",
+            "record": "13-7-0",
+            "rank": "#8",
+            "winner": false
+          },
+          {
+            "id": "657",
+            "name": "Cihad Akipa",
+            "shortName": "Akipa",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/dc410b24-6ae0-48a4-bd64-e0f64afad208/cs.1753260663149.png",
+            "record": "12-2-0",
+            "rank": "#6",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1627",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1030",
+            "name": "Marc  Diakiese",
+            "shortName": "Diakiese",
+            "country": "United Kingdom",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5a8970d8-7cb2-4c20-9296-d5c1f2409ef5/cs.1781536176920.png",
+            "record": "18-9-0",
+            "winner": false
+          },
+          {
+            "id": "999",
+            "name": "Dawid  Śmiełowski",
+            "shortName": "Śmiełowski",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/6847a326-524c-4c9f-baf7-47b878c4a5be/cs.1780411244910.png",
+            "record": "12-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1596",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "293",
+            "name": "Matúš Juráček",
+            "shortName": "Juráček",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/ab2c2627-347a-47c8-b915-77437d2b7c74/cs.1787837005419.png",
+            "record": "14-6-0",
+            "winner": false
+          },
+          {
+            "id": "978",
+            "name": "Tyrone Pfeifer",
+            "shortName": "Pfeifer",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e4be09c6-0ae8-4090-836e-4338197dc001/cs.1793368409056.png",
+            "record": "8-2-0",
+            "rank": "#7",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1628",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "1045",
+            "name": "Viktor Červinský",
+            "shortName": "Červinský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/f40cdd91-8269-45d9-870d-99e31cf7f0f6/cs.1788895276232.png",
+            "record": "6-3-0",
+            "winner": false
+          },
+          {
+            "id": "431",
+            "name": "Erhan Kartal",
+            "shortName": "Kartal",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/e651266f-e460-4840-b85c-3e6f0fd28659/cs.1745666808194.png",
+            "record": "12-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1608",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "93",
+            "name": "David Hošek",
+            "shortName": "Hošek",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/66fc3318-5532-4771-9789-0bc3dae34e4b/cs.1742564008922.png",
+            "record": "14-10-1",
+            "winner": false
+          },
+          {
+            "id": "939",
+            "name": "Brian Manning",
+            "shortName": "Manning",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/267ec4af-d1c3-4560-a00a-8bc337ab973f/cs.1769858240108.png",
+            "record": "6-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1603",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "108",
+            "name": "Jakub Dohnal",
+            "shortName": "Dohnal",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2c69536d-212b-4714-a4c0-a43a11123c71/cs.1781536516684.png",
+            "record": "14-7-0",
+            "winner": false
+          },
+          {
+            "id": "724",
+            "name": "Łukasz Rajewski",
+            "shortName": "Rajewski",
+            "country": "Poland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/0a5a7e71-9e2f-4536-8e49-7f41ff9ae48d/cs.1772903668015.png",
+            "record": "13-11-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-102-liberec-1595",
+        "weightClass": "Bantamweight",
+        "state": "pre",
+        "date": "2027-01-30T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "204",
+            "name": "Lukáš Chotěnovský",
+            "shortName": "Chotěnovský",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/8242189e-1057-4c77-8270-0abee676a511/cs.1762018517947.png",
+            "record": "8-4-0",
+            "winner": false
+          },
+          {
+            "id": "238",
+            "name": "Roman Paulus",
+            "shortName": "Paulus",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5ddbdd71-804c-43d1-b77c-466072a40877/cs.1741445475353.png",
+            "record": "13-7-0",
+            "rank": "#9",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-vienna-2027",
+    "name": "OKTAGON 103: VIENNA",
+    "shortName": "OKTAGON 103",
+    "date": "2027-02-20T17:00:00.000Z",
+    "state": "pre",
+    "url": "https://oktagonmma.com/en/events/oktagon-vienna-2027/",
+    "venue": {
+      "name": "Wiener Stadthalle",
+      "city": "Wien",
+      "country": "Austria"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-vienna-2027-1598",
+        "weightClass": "Featherweight Title",
+        "state": "pre",
+        "date": "2027-02-20T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "670",
+            "name": "Mago Machaev",
+            "shortName": "Machaev",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/769f33b1-6340-452f-9926-3f97a86434e4/cs.1783944139265.png",
+            "record": "18-2-0",
+            "rank": "#1",
+            "winner": false
+          },
+          {
+            "id": "368",
+            "name": "Jonas Mågård",
+            "shortName": "Mågård",
+            "country": "Denmark",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bbf81900-21f1-4121-834c-e35fd92fd06b/cs.1786619764305.png",
+            "record": "20-7-0",
+            "rank": "#1",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "oktagon-vienna-2027-1605",
+        "weightClass": "Catchweight 80kg",
+        "state": "pre",
+        "date": "2027-02-20T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "503",
+            "name": "Dominic Schober",
+            "shortName": "Schober",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2e676013-ed20-4f87-81ff-311870536387/cs.1790357352835.png",
+            "record": "16-15-0",
+            "winner": false
+          },
+          {
+            "id": "504",
+            "name": "Kevin Hangs",
+            "shortName": "Hangs",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/65098d19-9618-47af-8845-3b6c9ec8048c/cs.1727869280161.png",
+            "record": "15-10-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-vienna-2027-1602",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-02-20T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "981",
+            "name": "Daniel Schordje",
+            "shortName": "Schordje",
+            "country": "Austria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/bce4bce3-fe8c-4016-bada-dd89d9d0e5f4/cs.1771076190600.png",
+            "record": "10-2-1",
+            "winner": false
+          },
+          {
+            "id": "950",
+            "name": "Eriglent Prizreni",
+            "shortName": "Prizreni",
+            "country": "Albania",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/2505c43f-9b8b-4983-af9c-5569387f34a4/cs.1763815453122.png",
+            "record": "4-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "oktagon-104-ostrava",
+    "name": "OKTAGON 104: Ostrava",
+    "shortName": "OKTAGON 104",
+    "date": "2027-03-06T17:00:00.000Z",
+    "state": "pre",
+    "url": "https://oktagonmma.com/en/events/oktagon-104-ostrava/",
+    "venue": {
+      "name": "MUSTANG ARÉNA",
+      "city": "Ostrava",
+      "country": "Czechia"
+    },
+    "broadcast": "OKTAGON.TV",
+    "fights": [
+      {
+        "id": "oktagon-104-ostrava-1611",
+        "weightClass": "Heavyweight",
+        "state": "pre",
+        "date": "2027-03-06T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "726",
+            "name": "Will Fleury",
+            "shortName": "Fleury",
+            "country": "Ireland",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/72b16d52-ff48-4073-bdcb-30f9db0781ed/cs.1777376202972.png",
+            "record": "17-4-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "525",
+            "name": "Lazar Todev",
+            "shortName": "Todev",
+            "country": "Bulgaria",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/5a63f1bd-6296-4853-b25a-ba83f955e5eb/cs.1741265844782.png",
+            "record": "15-7-0",
+            "rank": "#1",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-104-ostrava-1593",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2027-03-06T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "43",
+            "name": "Ronald Paradeiser",
+            "shortName": "Paradeiser",
+            "country": "Slovakia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/094e37d5-bd2e-4fa5-ac9c-97e0bafc6388/cs.1770893574283.png",
+            "record": "24-11-0",
+            "rank": "#2",
+            "winner": false
+          },
+          {
+            "id": "1",
+            "name": "David Kozma",
+            "shortName": "Kozma",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/a66177f8-700e-444b-b49a-378bdc1ff9eb/cs.1709563108666.png",
+            "record": "35-15-0",
+            "rank": "#4",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "oktagon-104-ostrava-1615",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-03-06T17:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "850",
+            "name": "Daniel Ligocki",
+            "shortName": "Ligocki",
+            "country": "Czechia",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/cba21c08-e8ae-48bf-a803-0fe84f0e0ad7/cs.1741264464239.png",
+            "record": "6-3-0",
+            "winner": false
+          },
+          {
+            "id": "870",
+            "name": "Kennedy Rayomba",
+            "shortName": "Rayomba",
+            "country": "Germany",
+            "photo": "https://assets.oktagonmma.com/FIGHTER_PROFILE_IMAGE/25ed9fd6-c18d-4ba5-bc1b-65283dc177c1/cs.1760785403228.png",
+            "record": "8-6-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  }
+]

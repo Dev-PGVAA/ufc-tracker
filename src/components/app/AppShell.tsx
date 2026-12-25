@@ -2,12 +2,6 @@ import { useEffect, useState } from "react";
 import { LEAGUES, LEAGUE_ORDER, type LeagueId } from "@/lib/leagues";
 import UfcApp from "./UfcApp";
 
-/**
- * Top-level island. Owns the active-league tab, swaps the CSS-variable palette
- * by stamping `data-theme` on <html>, and renders the shared board for the
- * selected league. Both leagues reuse the exact same UI — only the data source
- * and the accent palette change.
- */
 const LEAGUE_STORAGE_KEY = "octagon:league";
 
 function initialLeague(): LeagueId {
@@ -15,7 +9,7 @@ function initialLeague(): LeagueId {
   // localStorage doesn't exist.
   try {
     const saved = localStorage.getItem(LEAGUE_STORAGE_KEY);
-    if (saved && saved in LEAGUES) return saved as LeagueId;
+    if (saved && Object.hasOwn(LEAGUES, saved)) return saved as LeagueId;
   } catch {
     // Private browsing may deny storage access entirely.
   }
@@ -29,7 +23,7 @@ export default function AppShell() {
   // Drive the global palette + the static nav/footer brand from the active
   // league, and remember the choice for the next visit.
   useEffect(() => {
-    document.documentElement.dataset.theme = league.theme;
+    document.documentElement.dataset.theme = league.id;
     document.title = `Octagon·Live — ${league.label} Fight Tracker`;
     for (const el of document.querySelectorAll("[data-brand-label]")) {
       el.textContent = league.label;
@@ -43,11 +37,11 @@ export default function AppShell() {
 
   return (
     <>
-      <div className="fixed left-1/2 top-[4.75rem] z-40 -translate-x-1/2">
+      <div className="fixed inset-x-0 top-[4.75rem] z-40 flex justify-center px-3">
         <div
-          role="tablist"
+          role="group"
           aria-label="Promotion"
-          className="flex items-center gap-1 rounded-full border border-white/10 bg-ink-900/70 p-1 backdrop-blur-xl shadow-card"
+          className="flex max-w-full items-center gap-0.5 overflow-x-auto rounded-full border border-white/10 bg-ink-900/90 sm:gap-1 p-1 backdrop-blur-xl shadow-card"
         >
           {LEAGUE_ORDER.map((id) => {
             const l = LEAGUES[id];
@@ -55,11 +49,12 @@ export default function AppShell() {
             return (
               <button
                 key={id}
-                role="tab"
-                aria-selected={on}
+                type="button"
+                aria-label={l.name}
+                aria-pressed={on}
                 onClick={() => setActive(id)}
                 className={
-                  "rounded-full px-5 py-1.5 text-sm font-semibold uppercase tracking-wide transition-colors " +
+                  "shrink-0 rounded-full px-2 py-2 text-xs font-bold uppercase tracking-wide transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-white sm:px-5 sm:text-sm " +
                   (on
                     ? "bg-blood text-white shadow-glow"
                     : "text-white/50 hover:text-white hover:bg-white/5")

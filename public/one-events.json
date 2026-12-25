@@ -1,0 +1,3967 @@
+[
+  {
+    "id": "one-friday-fights-177",
+    "name": "ONE Friday Fights 177 & The Inner Circle 37",
+    "shortName": "ONE Friday Fights 177",
+    "date": "2026-11-06T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-177/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-177-0",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Isannuea Sor Sasiwat",
+            "shortName": "Sasiwat",
+            "country": "Isannuea Sor Sasiwat VS Jack Siatanyokkrok PK Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/09/Isannuea-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Jack Siatanyokkrok PK",
+            "shortName": "PK",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/06/Jack_Apichat_Muaythai-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-1",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Saksri Superlek Muaythai",
+            "shortName": "Muaythai",
+            "country": "Saksri Superlek Muaythai VS Superball Sitcho Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/05/Saksri-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Superball Sitcho",
+            "shortName": "Sitcho",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Superball-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-2",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Chatpet NP Suablackmuaythai",
+            "shortName": "Suablackmuaythai",
+            "country": "Chatpet NP Suablackmuaythai VS Saipetlek Rongsamak Orborjor Udon Thani Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/04/Chatpet-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Saipetlek Rongsamak Orborjor Udon Thani",
+            "shortName": "Thani",
+            "country": "Laos",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Saipetlek-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-3",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Petdam BS Muaythai",
+            "shortName": "Muaythai",
+            "country": "Petdam BS Muaythai VS Chaisongkram Looksuan Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Petdam-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Chaisongkram Looksuan",
+            "shortName": "Looksuan",
+            "country": "Laos",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Chaisongkram-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-4",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Klinphaka Por Thaisong",
+            "shortName": "Thaisong",
+            "country": "Klinphaka Por Thaisong VS Ran Longshu Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/04/Klinphaka-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ran Longshu",
+            "shortName": "Longshu",
+            "country": "China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/01/Ran_Longshu-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-5",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Phun Suea Muang",
+            "shortName": "Muang",
+            "country": "Phun Suea Muang VS Kazuteru Yamazaki Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Phun-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kazuteru Yamazaki",
+            "shortName": "Yamazaki",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Kazuteru_Yamazaki-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-6",
+        "weightClass": "Bantamweight MMA",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "TKO (R3)",
+        "fighters": [
+          {
+            "name": "Bos Chayut",
+            "shortName": "Chayut",
+            "country": "Bos Chayut VS Kentaro Okumura Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/06/Bos_Chayut-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Kentaro Okumura",
+            "shortName": "Okumura",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Kentaro_Okumura-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-7",
+        "weightClass": "Atomweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Okazaki Silkmuaythai",
+            "shortName": "Silkmuaythai",
+            "country": "Okazaki Silkmuaythai VS Yuto Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Okazaki-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Yuto",
+            "shortName": "Yuto",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Yuto-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-8",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Marat Jankovskij",
+            "shortName": "Jankovskij",
+            "country": "Marat Jankovskij VS Retsu Sashida Latvia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Marats_Jankovskis-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Retsu Sashida",
+            "shortName": "Sashida",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/01/Retsu_Sashida-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-9",
+        "weightClass": "Lightweight MMA World Championship",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Submission (R1)",
+        "fighters": [
+          {
+            "name": "Christian Lee",
+            "shortName": "Lee",
+            "country": "Christian Lee VS Tye Ruotolo Singapore / United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2017/02/Christian_Lee-Avatar-500x345CHAMP.png",
+            "winner": false
+          },
+          {
+            "name": "Tye Ruotolo",
+            "shortName": "Ruotolo",
+            "country": "United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2022/04/Tye_Ruotolo-avatar-500x345-2.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "one-friday-fights-177-10",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Komawut FA Group",
+            "shortName": "Group",
+            "country": "Komawut FA Group VS Yodphupa Petkiatpet Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/06/Komawut-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Yodphupa Petkiatpet",
+            "shortName": "Petkiatpet",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/05/Yodphupa-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-11",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Kongchai Chanaidonmueang",
+            "shortName": "Chanaidonmueang",
+            "country": "Kongchai Chanaidonmueang VS Tantawy Ahmed Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/04/Kongchai_Chanaidonmueang-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Tantawy Ahmed",
+            "shortName": "Ahmed",
+            "country": "Egypt",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Tantawy_Ahmed-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-12",
+        "weightClass": "Lightweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Knockout (R3)",
+        "fighters": [
+          {
+            "name": "Titus Proctor",
+            "shortName": "Proctor",
+            "country": "Titus Proctor VS Maciej Karpinski New Zealand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Titus_Proctor-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Maciej Karpinski",
+            "shortName": "Karpinski",
+            "country": "Poland",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Maciej_Karpinski-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-177-13",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-06T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Cal Cook",
+            "shortName": "Cook",
+            "country": "Cal Cook VS Dabdam Por Tor Tor Thongtawee England",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Cal_Cook-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Dabdam Por Tor Tor Thongtawee",
+            "shortName": "Thongtawee",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/06/Dabdam_Por_Tor_Tor_Thongtawee-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "onefightnight49",
+    "name": "ONE Fight Night 49: Gabriel Vs. Magomedov",
+    "shortName": "ONE Fight Night 49",
+    "date": "2026-11-07T02:00:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/onefightnight49/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "onefightnight49-0",
+        "weightClass": "Lightweight MMA",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Lucas Gabriel",
+            "shortName": "Gabriel",
+            "country": "Lucas Gabriel VS Magomed Magomedov Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/05/Lucas_Gabriel-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Magomed Magomedov",
+            "shortName": "Magomedov",
+            "country": "Bahrain",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Magomed_Magomedov-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-1",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Kongthoranee Sor Sommai",
+            "shortName": "Sommai",
+            "country": "Kongthoranee Sor Sommai VS Taiki Naito Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/04/Kongthoranee_Sor_Sommai-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Taiki Naito",
+            "shortName": "Naito",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2019/09/Taiki_Naito-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-2",
+        "weightClass": "Strawweight MMA",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Submission (R2)",
+        "fighters": [
+          {
+            "name": "Lee Seung Cheol",
+            "shortName": "Cheol",
+            "country": "Lee Seung Cheol VS Nazareth Lalthazuala South Korea",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/08/Lee_Sueng_Chul-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Nazareth Lalthazuala",
+            "shortName": "Lalthazuala",
+            "country": "India",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/11/Nazareth_Lalthazuala-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-3",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Nontachai Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Nontachai Jitmuangnon VS Felipe Lobo Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Nontachai-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Felipe Lobo",
+            "shortName": "Lobo",
+            "country": "Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2020/09/Felipe_Lobo-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-4",
+        "weightClass": "Featherweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Zhou Jiaqiang",
+            "shortName": "Jiaqiang",
+            "country": "Zhou Jiaqiang VS Mamuka Usubyan China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Zhou_Jiaqiang-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Mamuka Usubyan",
+            "shortName": "Usubyan",
+            "country": "Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/02/Mamuka-Usubyan-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-5",
+        "weightClass": "Atomweight MMA",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Vick Souza",
+            "shortName": "Souza",
+            "country": "Vick Souza VS Magdalena Czaban Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2021/02/Victoria_Souza-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Magdalena Czaban",
+            "shortName": "Czaban",
+            "country": "Poland",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Magdalena_Czaban-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-6",
+        "weightClass": "Lightweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Bogdan Shumarov",
+            "shortName": "Shumarov",
+            "country": "Bogdan Shumarov VS Gasham Mammadov Bulgaria",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/02/Bogdan_Shumarov-Avatar-500x345-3.png",
+            "winner": true
+          },
+          {
+            "name": "Gasham Mammadov",
+            "shortName": "Mammadov",
+            "country": "Azerbaijan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Gasham_Mammadov-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-7",
+        "weightClass": "Openweight Submission Grappling",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Submission (R1)",
+        "fighters": [
+          {
+            "name": "Victor Hugo",
+            "shortName": "Hugo",
+            "country": "Victor Hugo VS Devhonte Johnson Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Victor_Hugo-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Devhonte Johnson",
+            "shortName": "Johnson",
+            "country": "United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Devhonte_Johnson-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight49-8",
+        "weightClass": "Bantamweight MMA",
+        "state": "post",
+        "date": "2026-11-07T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Kalandar Tabarov",
+            "shortName": "Tabarov",
+            "country": "Kalandar Tabarov VS Ilmadi Israilov Tajikistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Kalanda_Tabarov-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ilmadi Israilov",
+            "shortName": "Israilov",
+            "country": "France",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Ilmadi_Israilov-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-178",
+    "name": "ONE Friday Fights 178 & The Inner Circle 38",
+    "shortName": "ONE Friday Fights 178",
+    "date": "2026-11-13T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-178/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-178-0",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Pek Por Tor Tor Thongtawee",
+            "shortName": "Thongtawee",
+            "country": "Pek Por Tor Tor Thongtawee VS Cihan Dogu Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Pek-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Cihan Dogu",
+            "shortName": "Dogu",
+            "country": "Turkey",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/05/Cihan_Dogu-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-1",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Superlek Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Superlek Jitmuangnon VS Anar Mammadov Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Supalek-avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Anar Mammadov",
+            "shortName": "Mammadov",
+            "country": "Azerbaijan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Anar_Mammadov-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-2",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Kyaw Swar Win",
+            "shortName": "Win",
+            "country": "Kyaw Swar Win VS Sherzodi Sadullo Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/01/Kyaw_Swar_Win-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Sherzodi Sadullo",
+            "shortName": "Sadullo",
+            "country": "Tajikistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Sherzodi_Sadullo-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-3",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Kumanngern Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Kumanngern Jitmuangnon VS Ali Al-Kinani Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Kumanngern-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ali Al-Kinani",
+            "shortName": "Al-Kinani",
+            "country": "Iraq",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Ali_Al_Kanani-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-4",
+        "weightClass": "Strawweight MMA",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Natakorn Kesorn",
+            "shortName": "Kesorn",
+            "country": "Natakorn Kesorn VS Mathew Gesto Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Natakorn_Kesorn-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Mathew Gesto",
+            "shortName": "Gesto",
+            "country": "Philippines",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Mathew_Gesto-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-5",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Superchamp Wutdychonburipraleasing",
+            "shortName": "Wutdychonburipraleasing",
+            "country": "Superchamp Wutdychonburipraleasing VS Superjeng Sor Rungsak Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Superchamp-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Superjeng Sor Rungsak",
+            "shortName": "Rungsak",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Superjung-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-6",
+        "weightClass": "Bantamweight MMA",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Suhyeon Kim",
+            "shortName": "Kim",
+            "country": "Suhyeon Kim VS Takumi Fukamachi South Korea",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Suhyeon_Kim-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Takumi Fukamachi",
+            "shortName": "Fukamachi",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Takumi_Fukamachi-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-7",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Nongnuk Sor Dechapan",
+            "shortName": "Dechapan",
+            "country": "Nongnuk Sor Dechapan VS Giorgia Pieropan Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/06/Nongnuk-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Giorgia Pieropan",
+            "shortName": "Pieropan",
+            "country": "Italy",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/04/Giorgia_Pieropan-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-8",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Shimon Yoshinari",
+            "shortName": "Yoshinari",
+            "country": "Shimon Yoshinari VS Ramadan Ondash Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/12/Shimon-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ramadan Ondash",
+            "shortName": "Ondash",
+            "country": "Lebanon",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/01/Ramadan_Ondash-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-9",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Rodtang Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Rodtang Jitmuangnon VS Nong-O Hama Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/10/Rodtang_Jitmuangnon-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Nong-O Hama",
+            "shortName": "Hama",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2018/03/Nong-O_Gaiyanghadao-avatar-500x345-2.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-10",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "PTT Apichart Farm",
+            "shortName": "Farm",
+            "country": "PTT Apichart Farm VS Hamza Rachid Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/PTT-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Hamza Rachid",
+            "shortName": "Rachid",
+            "country": "Morocco",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Hamza_Rachid-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-11",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Lenny Blasi",
+            "shortName": "Blasi",
+            "country": "Lenny Blasi VS Adam Benwarwar Italy",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/08/Lenny_Blasi-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Adam Benwarwar",
+            "shortName": "Benwarwar",
+            "country": "Morocco",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/02/Adam_Benwarwar-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-12",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Petubon Sor Teanchai",
+            "shortName": "Teanchai",
+            "country": "Petubon Sor Teanchai VS Songpandin Chor Kaewwiset Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Petubon-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Songpandin Chor Kaewwiset",
+            "shortName": "Kaewwiset",
+            "country": "Laos",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/01/Songpandin_Chor_Kaewwiset-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-178-13",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-13T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Banluelok Sitwatcharachai",
+            "shortName": "Sitwatcharachai",
+            "country": "Banluelok Sitwatcharachai VS Mya Lone Chaw Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Banluerit-Or-Atchariya-Avatar-500x345-2.png",
+            "winner": true
+          },
+          {
+            "name": "Mya Lone Chaw",
+            "shortName": "Chaw",
+            "country": "Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Mya_Lone_Chaw-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-samurai-5",
+    "name": "ONE SAMURAI 5",
+    "shortName": "ONE SAMURAI 5",
+    "date": "2026-11-18T08:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-samurai-5/",
+    "venue": {
+      "name": "EBARA WAVE Arena Ota",
+      "city": "Tokyo",
+      "country": "Japan"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-samurai-5-0",
+        "weightClass": "Strawweight MMA World Championship",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Submission (R4)",
+        "fighters": [
+          {
+            "name": "Joshua Pacio",
+            "shortName": "Pacio",
+            "country": "Joshua Pacio VS Keito Yamakita Philippines",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/03/Joshua-Pacio-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Keito Yamakita",
+            "shortName": "Yamakita",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Keito_Yamakita-avatar-500x345-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "one-samurai-5-1",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Ryujin Nasukawa",
+            "shortName": "Nasukawa",
+            "country": "Ryujin Nasukawa VS Raichi Nagai Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Ryujin-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Raichi Nagai",
+            "shortName": "Nagai",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Raichi_Nagai-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-2",
+        "weightClass": "Strawweight MMA",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Tatsumitsu Wada",
+            "shortName": "Wada",
+            "country": "Tatsumitsu Wada VS Jarred Brooks Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2018/06/Tatsumitsu_Wada-Avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Jarred Brooks",
+            "shortName": "Brooks",
+            "country": "United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2021/10/Jarred-Brooks_avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-3",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "TKO (R1)",
+        "fighters": [
+          {
+            "name": "Masashi Kumura",
+            "shortName": "Kumura",
+            "country": "Masashi Kumura VS Ellis Badr Barboza Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Masashi_Kumura-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ellis Badr Barboza",
+            "shortName": "Barboza",
+            "country": "United Kingdom",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/12/Ellis_Barboza-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-4",
+        "weightClass": "Featherweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Yutaro Asahi",
+            "shortName": "Asahi",
+            "country": "Yutaro Asahi VS Petchtanong Petchfergus Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Yutaro_Asahi-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Petchtanong Petchfergus",
+            "shortName": "Petchfergus",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2020/08/Petchtanong-avatar-500-345.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-5",
+        "weightClass": "Heavyweight MMA",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "TKO (R1)",
+        "fighters": [
+          {
+            "name": "Ryugo Takeuchi",
+            "shortName": "Takeuchi",
+            "country": "Ryugo Takeuchi VS Brandon Hashimoto Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Ryugo_Takeuchi-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Brandon Hashimoto",
+            "shortName": "Hashimoto",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Brandon_Hashimoto-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-6",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Reiji",
+            "shortName": "Reiji",
+            "country": "Reiji VS Rui Botelho Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/04/Reiji-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Rui Botelho",
+            "shortName": "Botelho",
+            "country": "Portugal",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2018/06/Rui_Botelhoavatar-500x345.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-7",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Yugo Kato",
+            "shortName": "Kato",
+            "country": "Yugo Kato VS Jurai Ishii Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/12/Yugo_Kato-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Jurai Ishii",
+            "shortName": "Ishii",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Jurai_Ishii-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-8",
+        "weightClass": "Bantamweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Gump",
+            "shortName": "Gump",
+            "country": "Gump VS Shuto Inui Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Gump-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Shuto Inui",
+            "shortName": "Inui",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Shuto_Inui-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-5-9",
+        "weightClass": "Featherweight MMA",
+        "state": "post",
+        "date": "2026-11-18T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Shosuke Kinoshita",
+            "shortName": "Kinoshita",
+            "country": "Shosuke Kinoshita VS Takuya Shibamura Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Shosuke_Kinoshita-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Takuya Shibamura",
+            "shortName": "Shibamura",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Takuya_Shibamura-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-179",
+    "name": "ONE Friday Fights 179 & The Inner Circle 39",
+    "shortName": "ONE Friday Fights 179",
+    "date": "2026-11-20T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-179/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-179-0",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Chartpayak Saksatoon",
+            "shortName": "Saksatoon",
+            "country": "Chartpayak Saksatoon VS Klarob NuiCafeboran Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/12/Chartpayak_Saksatoon-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Klarob NuiCafeboran",
+            "shortName": "NuiCafeboran",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Klarob-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-1",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Wuttikrai Wor Chakrawut",
+            "shortName": "Chakrawut",
+            "country": "Wuttikrai Wor Chakrawut VS Superjeng Torfunfarm Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/03/Wuttikrai-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Superjeng Torfunfarm",
+            "shortName": "Torfunfarm",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/05/Superjeng-avatar-500x345-2.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-2",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Sunvo Torfunfarm",
+            "shortName": "Torfunfarm",
+            "country": "Sunvo Torfunfarm VS Rahim Tcherchaiko Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/04/Sunvo_TDed99-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Rahim Tcherchaiko",
+            "shortName": "Tcherchaiko",
+            "country": "Belgium",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/06/Rahim_Tcherchaiko-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-3",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Natty Dodds",
+            "shortName": "Dodds",
+            "country": "Natty Dodds VS Chalamkaw TeamMehdiZatout Thailand / United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Natty_Dodds-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Chalamkaw TeamMehdiZatout",
+            "shortName": "TeamMehdiZatout",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/01/Chalamkaw-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-4",
+        "weightClass": "Featherweight MMA",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Submission (R3)",
+        "fighters": [
+          {
+            "name": "Mirmehti Miriyev",
+            "shortName": "Miriyev",
+            "country": "Mirmehti Miriyev VS Lutfullo Sohibnazarov Azerbaijan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Mirmehti_Miriyev-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Lutfullo Sohibnazarov",
+            "shortName": "Sohibnazarov",
+            "country": "Tajikistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Lutfullo_Sohibnazarov-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-5",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Chalamdam Yotharakmuaythai",
+            "shortName": "Yotharakmuaythai",
+            "country": "Chalamdam Yotharakmuaythai VS Chaiheng Patcharagym Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Chalamdam-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Chaiheng Patcharagym",
+            "shortName": "Patcharagym",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Chaiheng-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-6",
+        "weightClass": "Lightweight MMA",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Min Sung Kang",
+            "shortName": "Kang",
+            "country": "Min Sung Kang VS Hero Marco Manguray",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Min_Sung_Kang-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Hero Marco Manguray",
+            "shortName": "Manguray",
+            "country": "Philippines",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/02/Hero_Marco_Manguray-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-7",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "TKO (R1)",
+        "fighters": [
+          {
+            "name": "Kwankhao Pitaknongrua",
+            "shortName": "Pitaknongrua",
+            "country": "Kwankhao Pitaknongrua VS Kana Oshikawa Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Kwankhao-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kana Oshikawa",
+            "shortName": "Oshikawa",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Kana_Oshikawa-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-8",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Sheng Yi Yang",
+            "shortName": "Yang",
+            "country": "Sheng Yi Yang VS Fuga Tokoro China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/05/Sheng_Yi_Yang-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Fuga Tokoro",
+            "shortName": "Tokoro",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/03/Fuga_Tokoro-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-9",
+        "weightClass": "Flyweight Muay Thai World Championship",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Asadula Imangazaliev",
+            "shortName": "Imangazaliev",
+            "country": "Asadula Imangazaliev VS Aslamjon Ortikov Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Asadula_Imangazaliev-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Aslamjon Ortikov",
+            "shortName": "Ortikov",
+            "country": "Uzbekistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/07/Aslamjon_Ortikov-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "one-friday-fights-179-10",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Black Panther",
+            "shortName": "Panther",
+            "country": "Black Panther VS Ubaid Hussain Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Black-Panther-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ubaid Hussain",
+            "shortName": "Hussain",
+            "country": "Pakistan / United Kingdom",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/12/Ubaid_Hussain-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-11",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Attachai Kelasport",
+            "shortName": "Kelasport",
+            "country": "Attachai Kelasport VS Petnamkhong Sor Maneekhot Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/06/Attachai-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Petnamkhong Sor Maneekhot",
+            "shortName": "Maneekhot",
+            "country": "Laos",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/11/Petnamkhong_Mongkolpet-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-12",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Alessio Malatesta",
+            "shortName": "Malatesta",
+            "country": "Alessio Malatesta VS Uzair Ismoiljonov Italy",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Alessio_Malatesta-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Uzair Ismoiljonov",
+            "shortName": "Ismoiljonov",
+            "country": "Uzbekistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/10/Uzair_Ismoiljonov-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-179-13",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-20T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Rak Erawan",
+            "shortName": "Erawan",
+            "country": "Rak Erawan VS Salai Htan Khee Shein Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Rak-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Salai Htan Khee Shein",
+            "shortName": "Shein",
+            "country": "Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Salai_Htan_Khee_Shein-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-180",
+    "name": "ONE Friday Fights 180 & The Inner Circle 40",
+    "shortName": "ONE Friday Fights 180",
+    "date": "2026-11-27T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-180/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-180-0",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Denkriangkrai Mavinn Muaythai",
+            "shortName": "Muaythai",
+            "country": "Denkriangkrai Mavinn Muaythai VS Thway Lin Htet Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/02/Dengkriangkrai_Singha_Mawynn-avatar-500x345-2.png",
+            "winner": true
+          },
+          {
+            "name": "Thway Lin Htet",
+            "shortName": "Htet",
+            "country": "Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/08/Thway_Lin_Htet-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-1",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Saencherngnoi Tor Muangsema",
+            "shortName": "Muangsema",
+            "country": "Saencherngnoi Tor Muangsema VS Petthanawat Sor Jaruwan Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Saencherngnoi-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Petthanawat Sor Jaruwan",
+            "shortName": "Jaruwan",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Petthanawat-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-2",
+        "weightClass": "Lightweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "TKO (R3)",
+        "fighters": [
+          {
+            "name": "Jaxson Hayman",
+            "shortName": "Hayman",
+            "country": "Jaxson Hayman VS Sixten Larsson Australia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Jaxson_Hayman-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Sixten Larsson",
+            "shortName": "Larsson",
+            "country": "Sweden",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Sixten_Larsson-Avatar-500x345-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-3",
+        "weightClass": "Flyweight MMA",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Alistair Fitzharris",
+            "shortName": "Fitzharris",
+            "country": "Alistair Fitzharris VS Bhupen Mutum",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Alistair_Fitzharris-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Bhupen Mutum",
+            "shortName": "Mutum",
+            "country": "India",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Bhupen_Mutum-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-4",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Disqualification (R1)",
+        "fighters": [
+          {
+            "name": "Panpet Sor Dechapan",
+            "shortName": "Dechapan",
+            "country": "Panpet Sor Dechapan VS Youssef Erraji Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Panpet-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Youssef Erraji",
+            "shortName": "Erraji",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Youssef_Erraji-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-5",
+        "weightClass": "Atomweight MMA",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Submission (R3)",
+        "fighters": [
+          {
+            "name": "Arti Khatri",
+            "shortName": "Khatri",
+            "country": "Arti Khatri VS Norika Ryu India",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Arti_Khatri-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Norika Ryu",
+            "shortName": "Ryu",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/10/Norika_Ryu-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-6",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Efe Caliskan",
+            "shortName": "Caliskan",
+            "country": "Efe Caliskan VS Fuga Onodera Canada / Turkey",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Efe_Caliskan-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Fuga Onodera",
+            "shortName": "Onodera",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Fuga_Onodera-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-7",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Chen Jiayi",
+            "shortName": "Jiayi",
+            "country": "Chen Jiayi VS Taku Takaiwa China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Chen_Jiayi-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Taku Takaiwa",
+            "shortName": "Takaiwa",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Taku_Takaiwa-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-8",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Yodkhunpon",
+            "shortName": "Yodkhunpon",
+            "country": "Yodkhunpon VS Detchawalit Silkmuaythai Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/06/Yodkhunpon-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Detchawalit Silkmuaythai",
+            "shortName": "Silkmuaythai",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/05/Detchawalit-avatar-500x345-2.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-9",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Worapon Lukjaoporongtom",
+            "shortName": "Lukjaoporongtom",
+            "country": "Worapon Lukjaoporongtom VS Kongklai Sor Sommai Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/04/Worlaphon_Kiatchatchanun-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kongklai Sor Sommai",
+            "shortName": "Sommai",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/06/Kongklai-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-10",
+        "weightClass": "Lightweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Knockout (R3)",
+        "fighters": [
+          {
+            "name": "Rungrawee Tingnotepadriew PK",
+            "shortName": "PK",
+            "country": "Rungrawee Tingnotepadriew PK VS Harry Purvis Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/02/Rungrawee_Sitsongpeenong-avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Harry Purvis",
+            "shortName": "Purvis",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Harry_Purvis-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-11",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Tom Keogh",
+            "shortName": "Keogh",
+            "country": "Tom Keogh VS Abdelali Zahidi Ireland",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/11/Tom_Keogh-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Abdelali Zahidi",
+            "shortName": "Zahidi",
+            "country": "Morocco",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/11/Abdelali_Zahidi-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-180-12",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-11-27T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Petprapaporn Sor Dechapan",
+            "shortName": "Dechapan",
+            "country": "Petprapaporn Sor Dechapan VS Enzo Clarisse Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Petprapaporn-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Enzo Clarisse",
+            "shortName": "Clarisse",
+            "country": "France",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/02/Enzo_Clarisse-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-samurai-6",
+    "name": "ONE SAMURAI 6",
+    "shortName": "ONE SAMURAI 6",
+    "date": "2026-12-02T08:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-samurai-6/",
+    "venue": {
+      "name": "Yokohama Buntai",
+      "city": "Yokohama",
+      "country": "Japan"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-samurai-6-0",
+        "weightClass": "Featherweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Hiromi Wajima",
+            "shortName": "Wajima",
+            "country": "Hiromi Wajima VS Mohammad Siasarani Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Hiromi_Wajima-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Mohammad Siasarani",
+            "shortName": "Siasarani",
+            "country": "Iran",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/11/Mohammad-Siasarani-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-6-1",
+        "weightClass": "Bantamweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Taiju Shiratori",
+            "shortName": "Shiratori",
+            "country": "Taiju Shiratori VS Shota Tezuka Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Taiju_Shiratori-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Shota Tezuka",
+            "shortName": "Tezuka",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/04/Shota_Tezuka-Avatar-500x345-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-6-2",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "TKO (R3)",
+        "fighters": [
+          {
+            "name": "Ryuya Okuwaki",
+            "shortName": "Okuwaki",
+            "country": "Ryuya Okuwaki VS Thongpoon PK Saenchai Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Ryuya_Okuwaki-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Thongpoon PK Saenchai",
+            "shortName": "Saenchai",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Thongpoon-avatar-500x345-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-6-3",
+        "weightClass": "Strawweight MMA",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "Submission (R3)",
+        "fighters": [
+          {
+            "name": "Hiroba Minowa",
+            "shortName": "Minowa",
+            "country": "Hiroba Minowa VS Fabio Henrique Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2018/06/Hiroba_Minowa-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Fabio Henrique",
+            "shortName": "Henrique",
+            "country": "Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/03/Fabio_Henrique-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-6-4",
+        "weightClass": "Bantamweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Ranma",
+            "shortName": "Ranma",
+            "country": "Ranma VS Masahito Okuyama Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/01/Ranma-Avatar-500x345-2.png",
+            "winner": true
+          },
+          {
+            "name": "Masahito Okuyama",
+            "shortName": "Okuyama",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/02/Masahito_Okuyama-Avatar-500x345-2.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-6-5",
+        "weightClass": "105 LBS Kickboxing",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Misaki",
+            "shortName": "Misaki",
+            "country": "Misaki VS Duangdawnoi Looksaikongdin Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Misaki-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Duangdawnoi Looksaikongdin",
+            "shortName": "Looksaikongdin",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Duangdawnoi-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-6-6",
+        "weightClass": "Lightweight MMA",
+        "state": "post",
+        "date": "2026-12-02T08:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Taiga Orii",
+            "shortName": "Orii",
+            "country": "Taiga Orii VS Ryo Hirayama Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/03/Taiga_Orii-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Ryo Hirayama",
+            "shortName": "Hirayama",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/11/Ryo_Hirayama-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-181",
+    "name": "ONE Friday Fights 181 & The Inner Circle 41",
+    "shortName": "ONE Friday Fights 181",
+    "date": "2026-12-04T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-181/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-181-0",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Petsangwan Sor Samarngarment",
+            "shortName": "Samarngarment",
+            "country": "Petsangwan Sor Samarngarment VS Jomhod Por Amornlada Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/08/Petsangwan_Sor_Samarngarment-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jomhod Por Amornlada",
+            "shortName": "Amornlada",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/09/Jomhod_VK_Khaoyai-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-1",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Anusorn Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Anusorn Jitmuangnon VS Petsuphan Lookmuangpet Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Anusorn-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Petsuphan Lookmuangpet",
+            "shortName": "Lookmuangpet",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/06/Petsuphan-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-2",
+        "weightClass": "Lightweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "TKO (R1)",
+        "fighters": [
+          {
+            "name": "Kompikart Sor Tawanrung",
+            "shortName": "Tawanrung",
+            "country": "Kompikart Sor Tawanrung VS Marley Zwanenberg Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Kompikart-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Marley Zwanenberg",
+            "shortName": "Zwanenberg",
+            "country": "Netherlands",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Marley_Zwanenberg-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-3",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Burengnong Lukjaoporongtom",
+            "shortName": "Lukjaoporongtom",
+            "country": "Burengnong Lukjaoporongtom VS Kritngern Gigpraram7 Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/10/Burengnong-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Kritngern Gigpraram7",
+            "shortName": "Gigpraram7",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Kritngern-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-4",
+        "weightClass": "Featherweight MMA",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Oliver Axelsson",
+            "shortName": "Axelsson",
+            "country": "Oliver Axelsson VS Eduard Khubezhov Sweden",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/03/Oliver_Axelsson-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Eduard Khubezhov",
+            "shortName": "Khubezhov",
+            "country": "Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Eduard_Khubezhov-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-5",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "No Contest",
+        "fighters": [
+          {
+            "name": "Kumanthong Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Kumanthong Jitmuangnon VS Berkbarn Lookmuangpet Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Kumanthong-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Berkbarn Lookmuangpet",
+            "shortName": "Lookmuangpet",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Berkbarn-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-6",
+        "weightClass": "Featherweight MMA",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Oscar Marquez",
+            "shortName": "Marquez",
+            "country": "Oscar Marquez VS Julian Mayorga Spain",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Oscar_Marquez-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Julian Mayorga",
+            "shortName": "Mayorga",
+            "country": "United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/02/Julian_Mayorga-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-7",
+        "weightClass": "Bantamweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Walid Sakhraji",
+            "shortName": "Sakhraji",
+            "country": "Walid Sakhraji VS Kosei Yoshida France / Morocco",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Walid_Sakhraji-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kosei Yoshida",
+            "shortName": "Yoshida",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Yoshida_Kosei-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-8",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Lamnamoonlek TDed99",
+            "shortName": "TDed99",
+            "country": "Lamnamoonlek TDed99 VS Panpayak Jitmuangnon Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/02/Lamnamoonlek-Avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Panpayak Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/10/Panpayak-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-9",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Gingsanglek Wor Kumchamnarn",
+            "shortName": "Kumchamnarn",
+            "country": "Gingsanglek Wor Kumchamnarn VS Petmuangsri TDed99 Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/11/Gingsanglek-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Petmuangsri TDed99",
+            "shortName": "TDed99",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Petmuangsri-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-10",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Yonis Anane",
+            "shortName": "Anane",
+            "country": "Yonis Anane VS Abdessamie Rhenimi France / Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Yonis-Anane-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Abdessamie Rhenimi",
+            "shortName": "Rhenimi",
+            "country": "Morocco",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/05/Abdessamie_Rhenimi-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-11",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Cherry Duangjaiphor",
+            "shortName": "Duangjaiphor",
+            "country": "Cherry Duangjaiphor VS Kritpet PK Saenchai Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Cherry-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Kritpet PK Saenchai",
+            "shortName": "Saenchai",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/02/Kritpet-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-181-12",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-04T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Ilyas Musaev",
+            "shortName": "Musaev",
+            "country": "Ilyas Musaev VS Lauri Suomela Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Ilyas_Musaev-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Lauri Suomela",
+            "shortName": "Suomela",
+            "country": "Finland",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Lauri_Suomela-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-182",
+    "name": "ONE Friday Fights 182 & The Inner Circle 42",
+    "shortName": "ONE Friday Fights 182",
+    "date": "2026-12-11T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-182/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-182-0",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "TKO (R3)",
+        "fighters": [
+          {
+            "name": "Dedduanglek Torfunfarm",
+            "shortName": "Torfunfarm",
+            "country": "Dedduanglek Torfunfarm VS Denis Dotsenko Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/02/Dedduanglek_Tded99-avatar-500x345-2.png",
+            "winner": true
+          },
+          {
+            "name": "Denis Dotsenko",
+            "shortName": "Dotsenko",
+            "country": "Ukraine",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/03/Denis_Dotsenko-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-1",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Sonrak Fairtex",
+            "shortName": "Fairtex",
+            "country": "Sonrak Fairtex VS Korpai Sor Yingcharoenkarnchang Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/02/Sonrak-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Korpai Sor Yingcharoenkarnchang",
+            "shortName": "Yingcharoenkarnchang",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/08/Korpai-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-2",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Khunponnoi Sor Sommai",
+            "shortName": "Sommai",
+            "country": "Khunponnoi Sor Sommai VS Saw Min Min Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/07/Khunponnoi_Sor_Sommai-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Saw Min Min",
+            "shortName": "Min",
+            "country": "Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Saw_Min_Min-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-3",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Petsiam T2A Waterubon",
+            "shortName": "Waterubon",
+            "country": "Petsiam T2A Waterubon VS Jung Hyun Woo Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Petsiam-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jung Hyun Woo",
+            "shortName": "Woo",
+            "country": "South Korea",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Jung_Hyun_Woo-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-4",
+        "weightClass": "Bantamweight MMA",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Rasul Rahimov",
+            "shortName": "Rahimov",
+            "country": "Rasul Rahimov VS Moses Mokhari Azerbaijan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/04/Rasul_Rahimov-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Moses Mokhari",
+            "shortName": "Mokhari",
+            "country": "South Africa",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Moses_Mokhari-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-5",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Knockout (R3)",
+        "fighters": [
+          {
+            "name": "Chalamkhao Sitkhunma",
+            "shortName": "Sitkhunma",
+            "country": "Chalamkhao Sitkhunma VS Slatan Jitmuangnon Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/08/Chalamkhao-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Slatan Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/08/Slatan_Jitmuangnon-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-6",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Bakjo Sitkhunma",
+            "shortName": "Sitkhunma",
+            "country": "Bakjo Sitkhunma VS Fergus Smith Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/05/Bakjo-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Fergus Smith",
+            "shortName": "Smith",
+            "country": "United Kingdom",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Fergus_Smith-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-7",
+        "weightClass": "Featherweight MMA",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "TKO (R1)",
+        "fighters": [
+          {
+            "name": "A’Keitheon Whitner",
+            "shortName": "Whitner",
+            "country": "A’Keitheon Whitner VS Go Todoroki United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/AKeitheon_Whitner-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Go Todoroki",
+            "shortName": "Todoroki",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Go_Todoroki-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-8",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Knockout (R3)",
+        "fighters": [
+          {
+            "name": "Doniyor Akhmatov",
+            "shortName": "Akhmatov",
+            "country": "Doniyor Akhmatov VS Tomoki Sato Uzbekistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Doniyor_Akhmatov-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Tomoki Sato",
+            "shortName": "Sato",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/02/Tomoki_Sato-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-9",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Aziz Calim",
+            "shortName": "Calim",
+            "country": "Aziz Calim VS Iszham Ramlan Indonesia / Philippines",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2018/11/Aziz_Calim-avatar-500x3451.png",
+            "winner": false
+          },
+          {
+            "name": "Iszham Ramlan",
+            "shortName": "Ramlan",
+            "country": "Malaysia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Iszham_Ramlan-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-10",
+        "weightClass": "Featherweight MMA World Championship",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R5)",
+        "fighters": [
+          {
+            "name": "Tang Kai",
+            "shortName": "Kai",
+            "country": "Tang Kai VS Enkh-Orgil Baatarkhuu China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2019/01/Tang_Kai-avatar-500x345-3.png",
+            "winner": true
+          },
+          {
+            "name": "Enkh-Orgil Baatarkhuu",
+            "shortName": "Baatarkhuu",
+            "country": "Mongolia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/04/Enkh-Orgil_Baatarkhuu-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "one-friday-fights-182-11",
+        "weightClass": "Strawweight Kickboxing World Championship",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R5)",
+        "fighters": [
+          {
+            "name": "Jonathan Di Bella",
+            "shortName": "Bella",
+            "country": "Jonathan Di Bella VS Wang Junguang Canada / Italy",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2022/10/Jonathan_Di_Bella-avatar-500x345-champ-1.png",
+            "winner": true
+          },
+          {
+            "name": "Wang Junguang",
+            "shortName": "Junguang",
+            "country": "China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2019/09/Wang_Junguangavatar-500x345.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "one-friday-fights-182-12",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Songchainoi Kiatsongrit",
+            "shortName": "Kiatsongrit",
+            "country": "Songchainoi Kiatsongrit VS Rifdean Masdor Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/01/Songchainoi-Kiatsongrit-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Rifdean Masdor",
+            "shortName": "Masdor",
+            "country": "Malaysia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/03/Rifdean_Masdor-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-182-13",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-11T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Johan Ghazali",
+            "shortName": "Ghazali",
+            "country": "Johan Ghazali VS Johan Estupinan Malaysia / United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Johan_Ghazali-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Johan Estupinan",
+            "shortName": "Estupinan",
+            "country": "Colombia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/05/Johan_Estupinan-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-183",
+    "name": "ONE Friday Fights 183 & The Inner Circle 43",
+    "shortName": "ONE Friday Fights 183",
+    "date": "2026-12-18T11:30:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/one-friday-fights-183/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-183-0",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Jaradchai Maxjandee",
+            "shortName": "Maxjandee",
+            "country": "Jaradchai Maxjandee VS Sandro Bosi Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/04/Jaradchai_Maxjandee-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Sandro Bosi",
+            "shortName": "Bosi",
+            "country": "France",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/09/Sandro_Bosi-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-1",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Akram Hamidi",
+            "shortName": "Hamidi",
+            "country": "Akram Hamidi VS Teeyai TDed99 Algeria",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/06/Akram_Hamidi-avatar-500x345-2.png",
+            "winner": true
+          },
+          {
+            "name": "Teeyai TDed99",
+            "shortName": "TDed99",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/08/Teeyai-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-2",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Knockout (R2)",
+        "fighters": [
+          {
+            "name": "Petninmungkorn NamkangIceland",
+            "shortName": "NamkangIceland",
+            "country": "Petninmungkorn NamkangIceland VS Saw Kyaw Phawt Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/05/Petninmungkorn-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Saw Kyaw Phawt",
+            "shortName": "Phawt",
+            "country": "Myanmar [Burma]",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Saw_Kyaw_Phawt-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-3",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Konstantin Shakhtarin",
+            "shortName": "Shakhtarin",
+            "country": "Konstantin Shakhtarin VS Amir Vahabnia Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Konstantin_Shakhtarin-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Amir Vahabnia",
+            "shortName": "Vahabnia",
+            "country": "Iran",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Amir_Vahabnia-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-4",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Split Decision (R3)",
+        "fighters": [
+          {
+            "name": "Sunday Boomdeksean",
+            "shortName": "Boomdeksean",
+            "country": "Sunday Boomdeksean VS Alex Usieto Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/02/Sunday_Boomdeksean-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Alex Usieto",
+            "shortName": "Usieto",
+            "country": "Spain",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Alex_Usieto-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-5",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "TKO (R3)",
+        "fighters": [
+          {
+            "name": "Michel Dirlenbach",
+            "shortName": "Dirlenbach",
+            "country": "Michel Dirlenbach VS Michael Baranov Germany",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Michel_Dirlenbach-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Michael Baranov",
+            "shortName": "Baranov",
+            "country": "Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Michael_Baranov-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-6",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Nongfahsai Pooksuphan PK",
+            "shortName": "PK",
+            "country": "Nongfahsai Pooksuphan PK VS Looknam Kor Khomkleaw Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/09/Nongfahsai-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Looknam Kor Khomkleaw",
+            "shortName": "Khomkleaw",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/05/Looknam_Kor_Khomkleaw-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-7",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Yodkatanyu Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Yodkatanyu Jitmuangnon VS Kyo Kawakami Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Yodkatanyu-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Kyo Kawakami",
+            "shortName": "Kawakami",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/09/Kyo_Kawakami-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-8",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Superbest Winnermuaythai",
+            "shortName": "Winnermuaythai",
+            "country": "Superbest Winnermuaythai VS Hiroyuki Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Superbest-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Hiroyuki",
+            "shortName": "Hiroyuki",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/08/Hiroyuki-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-9",
+        "weightClass": "Featherweight Muay Thai World Championship",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Unanimous Decision (R5)",
+        "fighters": [
+          {
+            "name": "Nico Carrillo",
+            "shortName": "Carrillo",
+            "country": "Nico Carrillo VS Nabil Anane Scotland",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/04/Nico_Carrillo-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Nabil Anane",
+            "shortName": "Anane",
+            "country": "Algeria / Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Nabil_Anane-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "one-friday-fights-183-10",
+        "weightClass": "Strawweight Muay Thai World Championship",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Unanimous Decision (R5)",
+        "fighters": [
+          {
+            "name": "Aliff Sor Dechapan",
+            "shortName": "Dechapan",
+            "country": "Aliff Sor Dechapan VS Abdallah Ondash Malaysia / Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/04/Aliff-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Abdallah Ondash",
+            "shortName": "Ondash",
+            "country": "Lebanon",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/08/Abdallah_Ondash-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "one-friday-fights-183-11",
+        "weightClass": "Bantamweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "Knockout (R3)",
+        "fighters": [
+          {
+            "name": "Sangarthit Looksaikongdin",
+            "shortName": "Looksaikongdin",
+            "country": "Sangarthit Looksaikongdin VS Zhao Chongyang Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/03/Sangarthit-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Zhao Chongyang",
+            "shortName": "Chongyang",
+            "country": "China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/09/Zhao_Chongyang-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-12",
+        "weightClass": "Heavyweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Jeremy Mercera",
+            "shortName": "Mercera",
+            "country": "Jeremy Mercera VS Karim El Omrani Curaçao / Netherlands",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Jeremy_Mercera-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Karim El Omrani",
+            "shortName": "Omrani",
+            "country": "Morocco",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Karim_El_Omrani-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-friday-fights-183-13",
+        "weightClass": "102 LBS Muay Thai",
+        "state": "post",
+        "date": "2026-12-18T11:30:00.000Z",
+        "detail": "TKO (R2)",
+        "fighters": [
+          {
+            "name": "Olivia Bahsous",
+            "shortName": "Bahsous",
+            "country": "Olivia Bahsous VS Rabiatul Yunus Canada",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/06/Olivia_Bahsous-avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Rabiatul Yunus",
+            "shortName": "Yunus",
+            "country": "Malaysia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Rabiatul_Yunus-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "onefightnight50",
+    "name": "ONE Fight Night 50: Bravo Vs. Kouyate",
+    "shortName": "ONE Fight Night 50",
+    "date": "2026-12-19T02:00:00.000Z",
+    "state": "post",
+    "url": "https://www.onefc.com/events/onefightnight50/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "onefightnight50-0",
+        "weightClass": "Featherweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "TKO (R3)",
+        "fighters": [
+          {
+            "name": "Ricardo Bravo",
+            "shortName": "Bravo",
+            "country": "Ricardo Bravo VS Bampara Kouyate Argentina",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Ricardo_Bravo-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Bampara Kouyate",
+            "shortName": "Kouyate",
+            "country": "France / Mali",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/10/Bampara_Kouyate-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight50-1",
+        "weightClass": "Flyweight Submission Grappling World Championship",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "Unanimous Decision (R1)",
+        "fighters": [
+          {
+            "name": "Diogo Reis",
+            "shortName": "Reis",
+            "country": "Diogo Reis VS Bebeto Oliveira Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/03/Diogo_Reis-Avatar-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Bebeto Oliveira",
+            "shortName": "Oliveira",
+            "country": "Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/09/Bebeto_Oliveira-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "onefightnight50-2",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Suablack Tor Pran49",
+            "shortName": "Pran49",
+            "country": "Suablack Tor Pran49 VS Jordan Estupinan Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/06/Suablack-500x345-1.png",
+            "winner": true
+          },
+          {
+            "name": "Jordan Estupinan",
+            "shortName": "Estupinan",
+            "country": "Colombia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/01/Jordan_Estupinan-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight50-3",
+        "weightClass": "Flyweight MMA",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Antonio Cesar",
+            "shortName": "Cesar",
+            "country": "Antonio Cesar VS Viet Anh Do Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Antonio_Cesar-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Viet Anh Do",
+            "shortName": "Do",
+            "country": "New Zealand / Vietnam",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/11/Viet_Anh_Do-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight50-4",
+        "weightClass": "Lightweight MMA",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "TKO (R1)",
+        "fighters": [
+          {
+            "name": "Ok Rae Yoon",
+            "shortName": "Yoon",
+            "country": "Ok Rae Yoon VS Enzo Sanchez South Korea",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2021/04/Ok_Rae_Yoon-Avatar-500x345-2.png",
+            "winner": true
+          },
+          {
+            "name": "Enzo Sanchez",
+            "shortName": "Sanchez",
+            "country": "Argentina",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Enzo_Sanchez-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight50-5",
+        "weightClass": "Atomweight Muay Thai",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Kana",
+            "shortName": "Kana",
+            "country": "Kana VS Yu Yau Pui Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/11/Kana-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Yu Yau Pui",
+            "shortName": "Pui",
+            "country": "Hong Kong SAR China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/03/Yu_Yau_Pui-avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight50-6",
+        "weightClass": "Featherweight MMA",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "Knockout (R1)",
+        "fighters": [
+          {
+            "name": "Pedro Dantas",
+            "shortName": "Dantas",
+            "country": "Pedro Dantas VS Adlan Umarov Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Pedro_Dantas-avatar-500x345-3.png",
+            "winner": false
+          },
+          {
+            "name": "Adlan Umarov",
+            "shortName": "Umarov",
+            "country": "Kazakhstan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Adlan_Umarov-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight50-7",
+        "weightClass": "Bantamweight Kickboxing",
+        "state": "post",
+        "date": "2026-12-19T02:00:00.000Z",
+        "detail": "Unanimous Decision (R3)",
+        "fighters": [
+          {
+            "name": "Ferrari Fairtex",
+            "shortName": "Fairtex",
+            "country": "Ferrari Fairtex VS Denis Souza Jr. Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2022/09/Ferrari-Fairtex-Avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Denis Souza Jr.",
+            "shortName": "Souza Jr.",
+            "country": "Brazil",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/05/Denis_Souza_Jr-Avatar-500x345-1.png",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-samurai-7",
+    "name": "ONE SAMURAI 7",
+    "shortName": "ONE SAMURAI 7",
+    "date": "2027-01-16T08:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.onefc.com/events/one-samurai-7/",
+    "venue": {
+      "name": "EBARA WAVE Arena Ota",
+      "city": "Tokyo",
+      "country": "Japan"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-samurai-7-0",
+        "weightClass": "Flyweight MMA World Championship",
+        "state": "pre",
+        "date": "2027-01-16T08:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Avazbek Kholmirzaev",
+            "shortName": "Kholmirzaev",
+            "country": "Avazbek Kholmirzaev VS Yuya Wakamatsu Uzbekistan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/02/Avazbek_Kholmirzaev-avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Yuya Wakamatsu",
+            "shortName": "Wakamatsu",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2018/08/Yuya_Wakamatsu-avatar-500x345.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "one-samurai-7-1",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "pre",
+        "date": "2027-01-16T08:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Hyu",
+            "shortName": "Hyu",
+            "country": "Hyu VS Kongthoranee Sor Sommai Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/09/Hyu-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kongthoranee Sor Sommai",
+            "shortName": "Sommai",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/04/Kongthoranee_Sor_Sommai-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-7-2",
+        "weightClass": "Strawweight MMA",
+        "state": "pre",
+        "date": "2027-01-16T08:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Ryohei Kurosawa",
+            "shortName": "Kurosawa",
+            "country": "Ryohei Kurosawa VS Koyuru Tanoue Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/09/Ryohei_Kurosawa-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Koyuru Tanoue",
+            "shortName": "Tanoue",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Koyuru_Tanoue-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-7-3",
+        "weightClass": "Flyweight Kickboxing",
+        "state": "pre",
+        "date": "2027-01-16T08:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Kazuteru Yamazaki",
+            "shortName": "Yamazaki",
+            "country": "Kazuteru Yamazaki VS Shigeki Fujii Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Kazuteru_Yamazaki-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Shigeki Fujii",
+            "shortName": "Fujii",
+            "country": "Japan",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-7-4",
+        "weightClass": "Strawweight Muay Thai",
+        "state": "pre",
+        "date": "2027-01-16T08:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Jurai Ishii",
+            "shortName": "Ishii",
+            "country": "Jurai Ishii VS Petnamkhong Sor Maneekhot Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/11/Jurai_Ishii-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Petnamkhong Sor Maneekhot",
+            "shortName": "Maneekhot",
+            "country": "Laos",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/11/Petnamkhong_Mongkolpet-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "one-samurai-7-5",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "pre",
+        "date": "2027-01-16T08:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Makoto Komori",
+            "shortName": "Komori",
+            "country": "Makoto Komori VS Klarob NuiCafeboran Japan",
+            "winner": false
+          },
+          {
+            "name": "Klarob NuiCafeboran",
+            "shortName": "NuiCafeboran",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/08/Klarob-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "the-inner-circle-44",
+    "name": "The Inner Circle 44",
+    "shortName": "The Inner Circle 44",
+    "date": "2027-01-22T11:30:00.000Z",
+    "state": "pre",
+    "url": "https://www.onefc.com/events/the-inner-circle-44/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "the-inner-circle-44-0",
+        "weightClass": "Bantamweight Muay Thai World Championship",
+        "state": "pre",
+        "date": "2027-01-22T11:30:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Yod-IQ Or Pimolsri",
+            "shortName": "Pimolsri",
+            "country": "Yod-IQ Or Pimolsri VS Abdulla Dayakaev Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Yod-IQ-Avatar-500x345-3.png",
+            "winner": false
+          },
+          {
+            "name": "Abdulla Dayakaev",
+            "shortName": "Dayakaev",
+            "country": "Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/11/Abdollah_Dayakaev-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "the-inner-circle-44-1",
+        "weightClass": "Flyweight Muay Thai",
+        "state": "pre",
+        "date": "2027-01-22T11:30:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Johan Ghazali",
+            "shortName": "Ghazali",
+            "country": "Johan Ghazali VS Jaosuayai Mor Krungthepthonburi Malaysia / United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/03/Johan_Ghazali-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Jaosuayai Mor Krungthepthonburi",
+            "shortName": "Krungthepthonburi",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/06/Jaosuayai-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "one-friday-fights-184",
+    "name": "ONE Friday Fights 184",
+    "shortName": "ONE Friday Fights 184",
+    "date": "2027-01-22T13:30:00.000Z",
+    "state": "pre",
+    "url": "https://www.onefc.com/events/one-friday-fights-184/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "one-friday-fights-184-0",
+        "weightClass": "Bantamweight Muay Thai",
+        "state": "pre",
+        "date": "2027-01-22T13:30:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Suakim Pongsuphan PK",
+            "shortName": "PK",
+            "country": "Suakim Pongsuphan PK VS Nontachai Jitmuangnon Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/07/SuakimSorJorThongprajin.jpg",
+            "winner": false
+          },
+          {
+            "name": "Nontachai Jitmuangnon",
+            "shortName": "Jitmuangnon",
+            "country": "Thailand",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Nontachai-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "the-inner-circle-45",
+    "name": "The Inner Circle 45",
+    "shortName": "The Inner Circle 45",
+    "date": "2027-01-29T11:30:00.000Z",
+    "state": "pre",
+    "url": "https://www.onefc.com/events/the-inner-circle-45/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "the-inner-circle-45-0",
+        "weightClass": "Bantamweight MMA World Championship",
+        "state": "pre",
+        "date": "2027-01-29T11:30:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Elbek Alyshov",
+            "shortName": "Alyshov",
+            "country": "Elbek Alyshov VS Carlo Bumina-ang Azerbaijan / Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/06/Elbek_Alyshov-Avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Carlo Bumina-ang",
+            "shortName": "Bumina-ang",
+            "country": "Philippines",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/08/Carlo_Bumina-ang-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      }
+    ]
+  },
+  {
+    "id": "onefightnight51",
+    "name": "ONE Fight Night 51",
+    "shortName": "ONE Fight Night 51",
+    "date": "2027-01-30T02:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.onefc.com/events/onefightnight51/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "onefightnight51-0",
+        "weightClass": "Heavyweight MMA",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Ben Tynan",
+            "shortName": "Tynan",
+            "country": "Ben Tynan VS Marlon Godoy Canada",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/11/Ben-Tynan-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Marlon Godoy",
+            "shortName": "Godoy",
+            "country": "Brazil",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight51-1",
+        "weightClass": "Openweight Submission Grappling World Championship",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Helena Crevar",
+            "shortName": "Crevar",
+            "country": "Helena Crevar VS Kendall Reusing United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/01/Helena_Crevar-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Kendall Reusing",
+            "shortName": "Reusing",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/12/Kendall_Reusing-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "onefightnight51-2",
+        "weightClass": "Lightweight Muay Thai",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Charlie Guest",
+            "shortName": "Guest",
+            "country": "Charlie Guest VS Gasham Mammadov England",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/05/Charlie_Guest-avatar-500x345-2.png",
+            "winner": false
+          },
+          {
+            "name": "Gasham Mammadov",
+            "shortName": "Mammadov",
+            "country": "Azerbaijan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/10/Gasham_Mammadov-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight51-3",
+        "weightClass": "Welterweight MMA",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Chase Mann",
+            "shortName": "Mann",
+            "country": "Chase Mann VS Zhang Lipeng United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/01/Chase_Mann-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Zhang Lipeng",
+            "shortName": "Lipeng",
+            "country": "China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2021/07/Zhang_Lipeng-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight51-4",
+        "weightClass": "Strawweight Kickboxing",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Zhang Peimian",
+            "shortName": "Peimian",
+            "country": "Zhang Peimian VS Shoma Okumura China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2023/10/Zhang_Peimian-avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Shoma Okumura",
+            "shortName": "Okumura",
+            "country": "Japan",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/10/Shoma_Okumura-Avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight51-5",
+        "weightClass": "Featherweight Kickboxing",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Zhou Jiaqiang",
+            "shortName": "Jiaqiang",
+            "country": "Zhou Jiaqiang VS Abolfazl Alipourandi China",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/07/Zhou_Jiaqiang-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Abolfazl Alipourandi",
+            "shortName": "Alipourandi",
+            "country": "Iran",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2025/05/Abolfazl_Alipourandi-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "onefightnight51-6",
+        "weightClass": "Strawweight MMA",
+        "state": "pre",
+        "date": "2027-01-30T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Gilbert Nakatani",
+            "shortName": "Nakatani",
+            "country": "Gilbert Nakatani VS Karen Ghazaryan United States",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/12/Gilbert_Nakatani-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Karen Ghazaryan",
+            "shortName": "Ghazaryan",
+            "country": "Armenia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2026/03/Karen_Ghazaryan-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "the-inner-circle-46",
+    "name": "The Inner Circle 46",
+    "shortName": "The Inner Circle 46",
+    "date": "2027-02-05T11:30:00.000Z",
+    "state": "pre",
+    "url": "https://www.onefc.com/events/the-inner-circle-46/",
+    "venue": {
+      "name": "Lumpinee Stadium",
+      "city": "Bangkok",
+      "country": "Thailand"
+    },
+    "broadcast": "Watch.ONEFC.com",
+    "fights": [
+      {
+        "id": "the-inner-circle-46-0",
+        "weightClass": "Flyweight Muay Thai World Championship",
+        "state": "pre",
+        "date": "2027-02-05T11:30:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Asadula Imangazaliev",
+            "shortName": "Imangazaliev",
+            "country": "Asadula Imangazaliev VS Ubaid Hussain Russia",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/07/Asadula_Imangazaliev-Avatar-500x345-1.png",
+            "winner": false
+          },
+          {
+            "name": "Ubaid Hussain",
+            "shortName": "Hussain",
+            "country": "Pakistan / United Kingdom",
+            "photo": "https://cdn.onefc.com/wp-content/uploads/2024/12/Ubaid_Hussain-avatar-500x345-1.png",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      }
+    ]
+  }
+]

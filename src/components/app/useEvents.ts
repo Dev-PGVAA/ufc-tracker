@@ -14,7 +14,7 @@ export interface EventsState {
 /**
  * Loads a league's season once on mount (and whenever the loader changes), with
  * cache + graceful failure handling. The loader is injected so the same hook
- * drives both promotion scrapers.
+ * drives every promotion scraper.
  */
 const AUTO_REFRESH_MS = 30 * 60 * 1000;
 

@@ -3,6 +3,7 @@ import "@/styles/fonts.css";
 import "@/styles/global.css";
 import Nav from "@/components/Nav.astro";
 import Footer from "@/components/Footer.astro";
+import { LEAGUE_ORDER } from "@/lib/leagues";
 
 interface Props {
   title?: string;
@@ -10,8 +11,8 @@ interface Props {
 }
 
 const {
-  title = "Octagon·Live — UFC & RAF Fight Tracker",
-  description = "Live UFC and RAF fight cards, results and countdowns. Fully client-side, no backend.",
+  title = "Octagon·Live — Combat Sports Tracker",
+  description = "Fight cards, results and countdowns for UFC, PFL, ONE Championship, OKTAGON MMA, BKFC and RAF.",
 } = Astro.props;
 ---
 
@@ -49,11 +50,11 @@ const {
       type="font/woff2"
       crossorigin
     />
-    <script is:inline>
+    <script define:vars={{ leagueIds: LEAGUE_ORDER }}>
       try {
-        var l = localStorage.getItem("octagon:league");
-        if (l === "ufc" || l === "raf") document.documentElement.dataset.theme = l;
-      } catch (e) {}
+        const league = localStorage.getItem("octagon:league");
+        if (leagueIds.includes(league)) document.documentElement.dataset.theme = league;
+      } catch {}
     </script>
   </head>
   <body id="top">

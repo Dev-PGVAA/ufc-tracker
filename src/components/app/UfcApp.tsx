@@ -152,7 +152,7 @@ export default function UfcApp({ league }: { league: League }) {
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
           {/* Left: schedule + results */}
           <div className="min-w-0 space-y-20">
-            <section id="schedule" className="scroll-mt-24">
+            <section id="schedule" className="scroll-mt-32">
               <SectionHeader
                 eyebrow="Schedule"
                 title={<>Upcoming <span className="text-stroke">Cards</span></>}
@@ -169,7 +169,7 @@ export default function UfcApp({ league }: { league: League }) {
               </Reveal>
             </section>
 
-            <section id="results" className="scroll-mt-24">
+            <section id="results" className="scroll-mt-32">
               <SectionHeader
                 eyebrow="Results"
                 title={<>Fight <span className="text-stroke">Results</span></>}
@@ -190,9 +190,9 @@ export default function UfcApp({ league }: { league: League }) {
           {/* Right: sticky compact calendar, top-aligned with the boards */}
           <aside
             id="calendar"
-            className="order-first scroll-mt-24 lg:order-none lg:mt-[124px]"
+            className="order-first scroll-mt-32 lg:order-none lg:mt-[124px]"
           >
-            <div className="lg:sticky lg:top-24">
+            <div className="lg:sticky lg:top-32">
               <h3 className="eyebrow mb-3">
                 <span className="h-px w-6 bg-blood" />
                 Fight Calendar

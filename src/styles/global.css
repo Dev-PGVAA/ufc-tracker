@@ -14,12 +14,32 @@
     --c-secondary: 245 196 81;
   }
 
-  /* UFC — blood red + gold (the original identity). */
-  :root[data-theme="ufc"] {
-    --c-primary: 225 29 42;
-    --c-primary-bright: 255 38 56;
-    --c-primary-deep: 161 15 26;
-    --c-secondary: 245 196 81;
+  :root[data-theme="pfl"] {
+    --c-primary: 47 100 219;
+    --c-primary-bright: 110 164 255;
+    --c-primary-deep: 27 55 130;
+    --c-secondary: 228 232 245;
+  }
+
+  :root[data-theme="one"] {
+    --c-primary: 91 96 114;
+    --c-primary-bright: 194 199 214;
+    --c-primary-deep: 53 57 70;
+    --c-secondary: 245 201 104;
+  }
+
+  :root[data-theme="oktagon"] {
+    --c-primary: 137 99 0;
+    --c-primary-bright: 255 214 55;
+    --c-primary-deep: 96 66 0;
+    --c-secondary: 255 214 55;
+  }
+
+  :root[data-theme="bkfc"] {
+    --c-primary: 166 48 30;
+    --c-primary-bright: 255 117 87;
+    --c-primary-deep: 118 26 15;
+    --c-secondary: 245 171 99;
   }
 
   /* RAF — electric azure + cyan. A cool, distinct identity vs UFC's red. */

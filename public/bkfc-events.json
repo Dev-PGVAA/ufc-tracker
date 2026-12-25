@@ -1,0 +1,3720 @@
+[
+  {
+    "id": "bkfc-94-manchester",
+    "name": "BKFC 94 Manchester Till vs Romero",
+    "shortName": "BKFC 94",
+    "date": "2026-09-26T18:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-94-manchester",
+    "venue": {
+      "name": "AO Arena",
+      "city": "Ao Arena",
+      "country": "United Kingdom"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-94-manchester-9753",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "bfa61c93-8149-45de-913c-997f0ba086e9",
+            "name": "Darren Till",
+            "shortName": "Till",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1777076237/o/DARREN_TILL_AVATAR_400x533.png?1777076237",
+            "record": "2-0-0",
+            "odds": "-290",
+            "winner": false
+          },
+          {
+            "id": "882fa1bf-17f3-4b08-829c-e61dd1ebd94f",
+            "name": "Yoel Romero",
+            "shortName": "Romero",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755538044/o/YOEL_ROMERO_AVATAR_400x533.png?1755538044",
+            "record": "1-1-0",
+            "odds": "+237",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9752",
+        "weightClass": "Middleweight Title",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "Split Decision · R6 02:00",
+        "fighters": [
+          {
+            "id": "6a7334f0-0b2a-49e6-a239-39d029709303",
+            "name": "David Mundell",
+            "shortName": "Mundell",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1746034180/o/DAVID_MUNDELL_400x533.png?1746034180",
+            "record": "10-3-0",
+            "odds": "-140",
+            "winner": true
+          },
+          {
+            "id": "d264f058-b892-4500-8a24-68c92659fdb0",
+            "name": "Jack Cullen",
+            "shortName": "Cullen",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751000236/o/JACK_CULLEN_400x533.png?1751000236",
+            "record": "3-0-0",
+            "rank": "C",
+            "odds": "+120",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9751",
+        "weightClass": "Middleweight Title",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R3 00:26",
+        "fighters": [
+          {
+            "id": "d1313a9c-0cd1-4ff1-a8ff-e62905cf3650",
+            "name": "Gaz Corran",
+            "shortName": "Corran",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1750975588/o/GAZ_CORRAN_400x533.png?1750975588",
+            "record": "3-0-0",
+            "rank": "C",
+            "odds": "-200",
+            "winner": false
+          },
+          {
+            "id": "a1931e7b-f1fe-4385-8937-7013bf1ae247",
+            "name": "Mac Bygraves",
+            "shortName": "Bygraves",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1748031230/o/BYGRAVES_AVATAR_400x533.png?1748031230",
+            "record": "3-1-0",
+            "odds": "+174",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9750",
+        "weightClass": "Cruiserweight Title",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "9753d8bc-e877-4a8f-87dd-6db3ba11b0ae",
+            "name": "Karl Thompson",
+            "shortName": "Thompson",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745418697/o/KARL_THOMPSON_400x533.png?1745418697",
+            "record": "5-1-0",
+            "rank": "C",
+            "odds": "-118",
+            "winner": false
+          },
+          {
+            "id": "00550a2c-463e-44a9-9191-a864fa4b8893",
+            "name": "Andy Thornton",
+            "shortName": "Thornton",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755815896/o/ANDY_THORNTON_AVATAR_400x533.png?1755815896",
+            "record": "2-1-0",
+            "odds": "-112",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9749",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R2 01:58",
+        "fighters": [
+          {
+            "id": "0be9d567-072f-46cd-adc7-b857a6feaf4a",
+            "name": "Joe Lister",
+            "shortName": "Lister",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747679191/o/JOE_LISTER_400x533.png?1747679191",
+            "record": "3-1-0",
+            "odds": "-110",
+            "winner": false
+          },
+          {
+            "id": "061a1fa7-a45c-48ff-ab9f-01a589208dd4",
+            "name": "Harry Bray",
+            "shortName": "Bray",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1784838225/o/HARRY_BRAY_AVATAR_400x533.png?1784838225",
+            "record": "1-1-0",
+            "odds": "-110",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9748",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R1 02:00",
+        "fighters": [
+          {
+            "id": "5ba43201-69d5-4c99-ba81-3c2d0d9ca218",
+            "name": "Mikey Henderson",
+            "shortName": "Henderson",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751316695/o/MIKEY_HENDERSON_400x533.png?1751316695",
+            "record": "4-0-0",
+            "odds": "-160",
+            "winner": false
+          },
+          {
+            "id": "f12e61e8-6ac8-478b-b1f7-9f01ed109c2b",
+            "name": "Matthew Wiwczaryk",
+            "shortName": "Wiwczaryk",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751134052/o/MATTHEW_WIWCZARYK_AVATAR_400x533.png?1751134052",
+            "record": "3-2-1",
+            "odds": "+140",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9747",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "f566e790-248c-4cb8-a61c-0a635bf12ee0",
+            "name": "Stew Martin",
+            "shortName": "Martin",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1770226597/o/STEW_MARTIN_AVATAR_400x533.png?1770226597",
+            "record": "2-1-0",
+            "winner": false
+          },
+          {
+            "id": "624c8d6c-2a7d-4ec6-bf5b-fe711e88e099",
+            "name": "Joshy Williams",
+            "shortName": "Williams",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1790011618/o/JOSHY_WILLIAMS_AVATAR_400x533.png?1790011618",
+            "record": "0-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9746",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R1 00:55",
+        "fighters": [
+          {
+            "id": "9ab9586d-9be6-4a7c-b17a-71687994181d",
+            "name": "Luke Vaughan",
+            "shortName": "Vaughan",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1786736263/o/LUKE_VAUGHAN_AVATAR_400x533.png?1786736263",
+            "record": "0-1-0",
+            "odds": "+600",
+            "winner": true
+          },
+          {
+            "id": "369fe798-93ae-498c-bd03-bf7d724a202c",
+            "name": "Bartlomiej Krol",
+            "shortName": "Krol",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747698410/o/BART_KROL_400x533.png?1747698410",
+            "record": "6-2-0",
+            "odds": "-900",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9745",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "624a4788-4426-4eb1-874e-3893bff5f48b",
+            "name": "Ste Wallwork",
+            "shortName": "Wallwork",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1786735687/o/STE_WALLWORK_AVATAR_400x533.png?1786735687",
+            "record": "2-1-0",
+            "odds": "+105",
+            "winner": true
+          },
+          {
+            "id": "3227cf91-2c5d-4ea8-beae-ee1e21682fb8",
+            "name": "Leigh Cohoon",
+            "shortName": "Cohoon",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1786736022/o/LEIGH_COHOON_AVATAR_400x533.png?1786736022",
+            "record": "4-2-0",
+            "odds": "-125",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9744",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "TKO · R1 01:42",
+        "fighters": [
+          {
+            "id": "19854f2d-605c-41b9-b8e0-53db69b1429c",
+            "name": "Benjamin Lowe",
+            "shortName": "Lowe",
+            "record": "1-2-0",
+            "odds": "+120",
+            "winner": false
+          },
+          {
+            "id": "017e33ad-3b94-4f2f-9900-6fe5600ce59d",
+            "name": "Dan Mcgraffin",
+            "shortName": "Mcgraffin",
+            "record": "4-4-0",
+            "odds": "-140",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9743",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "KO · R3 01:59",
+        "fighters": [
+          {
+            "id": "cef20ff2-ff0c-49c0-b701-0e8eba7bd02a",
+            "name": "Tyrone Hamer",
+            "shortName": "Hamer",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "821ef23a-cf22-48fc-8800-7bc66f1cdc30",
+            "name": "Liam Dooley",
+            "shortName": "Dooley",
+            "record": "1-2-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-94-manchester-9742",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-09-26T18:00:00.000Z",
+        "detail": "KO · R2 01:57",
+        "fighters": [
+          {
+            "id": "682b67a2-6f12-4946-abe2-702872fa607c",
+            "name": "Luke Bassnett",
+            "shortName": "Bassnett",
+            "record": "2-0-0",
+            "winner": false
+          },
+          {
+            "id": "ee5966ce-9e18-4bfa-9973-687dd328ee9c",
+            "name": "Darren Willans",
+            "shortName": "Willans",
+            "record": "0-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      }
+    ]
+  },
+  {
+    "id": "bkfc-fight-night-australia",
+    "name": "BKFC Fight Night Australia Kuhne vs Curran",
+    "shortName": "BKFC Fight Night Australia",
+    "date": "2026-10-03T08:30:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-fight-night-australia",
+    "venue": {
+      "city": "Queensland"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-fight-night-australia-0",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "23435c56-7cc8-4e0c-b0e5-2f0ef2729b9b",
+            "name": "Josh Kuhne",
+            "shortName": "Kuhne",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1775229011/o/JOSH_KUHNE_AVATAR_400x533.png?1775229011",
+            "record": "2-0-0",
+            "winner": false
+          },
+          {
+            "id": "13dd79b4-992a-41af-acf9-d8f9747a1d87",
+            "name": "Shaun Curran",
+            "shortName": "Curran",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1788923458/o/SHAUN_CURRAN_AVATAR_400x533.png?1788923458",
+            "record": "0-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-1",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "e0e39fe7-8c21-4a4a-b1c0-7c6679a68303",
+            "name": "Mark Flanagan",
+            "shortName": "Flanagan",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1775228842/o/MARK_FLANAGAN_AVATAR_400x533.png?1775228842",
+            "record": "1-1-0",
+            "winner": false
+          },
+          {
+            "id": "48aee5f5-085b-4e2d-8080-0ecb5c4a584b",
+            "name": "Kaylib Heke",
+            "shortName": "Heke",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-2",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "3f04ac32-8c80-4224-b1b2-5b8474070d3d",
+            "name": "Viktor Lyall",
+            "shortName": "Lyall",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1790969930/o/VIKTOR_LYALL_AVATAR_400x533.png?1790969930",
+            "record": "0-1-0",
+            "winner": false
+          },
+          {
+            "id": "8e493e50-0deb-4232-b0a5-0495410cb209",
+            "name": "Santo Joma",
+            "shortName": "Joma",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1790970002/o/SANTO_JOMA_AVATAR_400x533.png?1790970002",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-3",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "2a904be8-5762-4aa8-92e9-efd1169f08f3",
+            "name": "Mick Whitehead",
+            "shortName": "Whitehead",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1775229116/o/MICK_WHITEHEAD_AVATAR_400x533.png?1775229116",
+            "record": "1-1-0",
+            "winner": false
+          },
+          {
+            "id": "27d2d656-6cda-4d7c-89de-172fec3d2ee3",
+            "name": "Ryan Winnett",
+            "shortName": "Winnett",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1776111995/o/RYAN_WINNETT_AVATAR_400x533.png?1776111995",
+            "record": "1-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-4",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "cde395fb-1bbf-49b6-b5d7-d20313db4e41",
+            "name": "Mario Loga",
+            "shortName": "Loga",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1788923985/o/MARIO_LOGA_AVATAR_400x533.png?1788923985",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "f8451bf2-e732-4633-9293-a967c3aa1ade",
+            "name": "Alvin Kanehailua",
+            "shortName": "Kanehailua",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1776439244/o/ALVIN_KANEHAILUA_AVATAR_400x533.png?1776439244",
+            "record": "0-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-5",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "9939af05-0252-4ceb-8a42-83f2eef88838",
+            "name": "Hunter Ioane",
+            "shortName": "Ioane",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "15ef6285-ce42-40be-82a1-2b008ca391d7",
+            "name": "Luke Bampton",
+            "shortName": "Bampton",
+            "record": "0-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-6",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "c9f13151-acfc-4fc4-a18b-54d389c9e681",
+            "name": "Mel Tolone",
+            "shortName": "Tolone",
+            "record": "2-1-0",
+            "winner": false
+          },
+          {
+            "id": "6afe36a8-f763-451e-8a22-8f099dd313b2",
+            "name": "Ricky Rowles-Brown",
+            "shortName": "Rowles-Brown",
+            "record": "0-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-australia-7",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-03T08:30:00.000Z",
+        "detail": "Final",
+        "fighters": [
+          {
+            "id": "73941a3b-2a37-4c6a-a955-0a8d12545e88",
+            "name": "Timothy Randel",
+            "shortName": "Randel",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "52fbc8e9-9166-4468-8e0c-e80d15ef8a33",
+            "name": "Ahmad Muhtaseb",
+            "shortName": "Muhtaseb",
+            "record": "0-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      }
+    ]
+  },
+  {
+    "id": "bkfc-fight-night-bethlehem",
+    "name": "BKFC Fight Night Bethlehem Cisneros vs Petersen",
+    "shortName": "BKFC Fight Night Bethlehem",
+    "date": "2026-10-10T00:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-fight-night-bethlehem",
+    "venue": {
+      "name": "Wind Creek Event Center",
+      "city": "Wind Creek Event Center",
+      "country": "United States"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-fight-night-bethlehem-9937",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "TKO · R1 01:59",
+        "fighters": [
+          {
+            "id": "2038b794-fc7a-4a18-a789-894525353932",
+            "name": "Gregoris Cisneros",
+            "shortName": "Cisneros",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1776797034/o/GREGORIS_CISNEROS_AVATAR_400x533.png?1776797034",
+            "record": "5-2-0",
+            "odds": "-467",
+            "winner": true
+          },
+          {
+            "id": "83ce0b21-1e64-4ec6-aa8d-f2aac61afe51",
+            "name": "Ryan Petersen",
+            "shortName": "Petersen",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1762459986/o/RYAN_PETERSEN_AVATAR_400x533.png?1762459986",
+            "record": "3-2-0",
+            "odds": "+306",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9936",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "KO · R1 01:47",
+        "fighters": [
+          {
+            "id": "a40d2543-c007-4758-90c3-81c17bafe48c",
+            "name": "Lex Ludlow",
+            "shortName": "Ludlow",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1752782762/o/LEX_LUDLOW_AVATAR_400x533.png?1752782762",
+            "record": "5-1-0",
+            "odds": "-379",
+            "winner": true
+          },
+          {
+            "id": "aac01243-d668-4aa8-aee6-cd4975b430eb",
+            "name": "Sean Schultz",
+            "shortName": "Schultz",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1758745397/o/SEAN_SCHULTZ_AVATAR_400x533.png?1758745397",
+            "record": "1-1-0",
+            "odds": "+259",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9935",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "KO · R2 00:00",
+        "fighters": [
+          {
+            "id": "45b0ae2c-2312-428c-9906-5f6590c1e01d",
+            "name": "Jay Haas",
+            "shortName": "Haas",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1795533686-1-071835cb_JAY_HAAS_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "-113",
+            "winner": true
+          },
+          {
+            "id": "667ec9c0-3cbe-45a3-8bfe-c0cb80b053a2",
+            "name": "Antonio Castillo Jr",
+            "shortName": "Castillo Jr",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1760644580/o/ANTONIO_CASTILLO_JR_AVATAR_400x533.png?1760644580",
+            "record": "1-1-0",
+            "odds": "-118",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9934",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "TKO · R1 01:24",
+        "fighters": [
+          {
+            "id": "82c481e1-4d0d-4c5c-bccf-463c0822e65c",
+            "name": "Douglas Lobasso",
+            "shortName": "Lobasso",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1791231169/o/DOUGLAS_LOBASSO_AVATAR_400x533.png?1791231169",
+            "record": "1-0-0",
+            "odds": "+133",
+            "winner": false
+          },
+          {
+            "id": "d61499c4-cce9-4e74-88a3-acdfcf107a5e",
+            "name": "Justin Walters",
+            "shortName": "Walters",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919967-1-ec21f8c5_JUSTIN_WALTERS_AVATAR_400x533.png",
+            "record": "1-4-0",
+            "odds": "-178",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9933",
+        "weightClass": "Light Heavyweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "KO · R1 01:59",
+        "fighters": [
+          {
+            "id": "66d5a737-aa91-4701-b786-46a5d4ae043b",
+            "name": "Mike Liberto",
+            "shortName": "Liberto",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1790265043/o/MIKE_LIBERTO_AVATAR_400x533.png?1790265043",
+            "record": "1-1-0",
+            "odds": "-227",
+            "winner": false
+          },
+          {
+            "id": "50121ae5-07fd-468a-9efe-b0439ec364d6",
+            "name": "Jojo Schillizzi",
+            "shortName": "Schillizzi",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1773181453/o/JOJO_SCHILLIZZI_AVATAR_400x533.png?1773181453",
+            "record": "0-2-0",
+            "odds": "+166",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9932",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "ab86eb17-e354-4639-aeae-768707781fda",
+            "name": "Travis Thompson",
+            "shortName": "Thompson",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745244943/o/TRAVIS_THOMPSON_400x533.png?1745244943",
+            "record": "7-8-0",
+            "odds": "-201",
+            "winner": false
+          },
+          {
+            "id": "1cdf04cc-7a87-470a-a4a7-607bcba7ff6c",
+            "name": "Nick Burgos",
+            "shortName": "Burgos",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1749833050/o/NICK_BURGOS_AVATAR_400x533.png?1749833050",
+            "record": "0-3-0",
+            "odds": "+149",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9931",
+        "weightClass": "Ironweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "7e61b144-1b5e-4193-bf02-280a08e5c5cb",
+            "name": "Lewis Rumsey",
+            "shortName": "Rumsey",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745347611/o/LEWIS_RUMSEY_400x533.png?1745347611",
+            "record": "2-6-0",
+            "odds": "-324",
+            "winner": true
+          },
+          {
+            "id": "91ad1ee9-c83d-443b-9151-1a114a2aa4a6",
+            "name": "Maurice Morris",
+            "shortName": "Morris",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1790265126/o/MAURICE_MORRIS_AVATAR_400x533.png?1790265126",
+            "record": "2-0-0",
+            "odds": "+227",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9930",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "KO · R1 00:16",
+        "fighters": [
+          {
+            "id": "2f560fad-01ba-4e4e-a154-74ff60ee5cd6",
+            "name": "Christian Torres",
+            "shortName": "Torres",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744595844/o/1744595844078_67f9431cfe3a0e22d84942eb_CHRISTIAN_TORRES_400x533_compressed.png?1744595844",
+            "record": "3-6-0",
+            "odds": "+120",
+            "winner": false
+          },
+          {
+            "id": "3678982c-086e-430a-a0ff-0d3d13420c8c",
+            "name": "Brett Shoenfelt",
+            "shortName": "Shoenfelt",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1769536970/o/BRETT_SHOENFELT_AVATAR_400x533.png?1769536970",
+            "record": "0-2-0",
+            "odds": "-160",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9929",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "TKO · R1 00:21",
+        "fighters": [
+          {
+            "id": "4e4c0d4e-5695-4084-b895-be22a9f0f126",
+            "name": "Brian Newman",
+            "shortName": "Newman",
+            "record": "1-0-1",
+            "winner": false
+          },
+          {
+            "id": "5981cbe8-c0c9-4d4b-b8d1-def96ee2b608",
+            "name": "Mark Culp",
+            "shortName": "Culp",
+            "record": "0-2-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9928",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "Unanimous Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "38bc0808-594e-4863-841a-7611c2433ea0",
+            "name": "Taylor Dagner",
+            "shortName": "Dagner",
+            "record": "0-1-1",
+            "odds": "-216",
+            "winner": true
+          },
+          {
+            "id": "819a5ff2-b71f-43d6-82fb-23a9d9f5d25f",
+            "name": "Marisol Ruelas",
+            "shortName": "Ruelas",
+            "record": "1-2-0",
+            "odds": "+159",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-bethlehem-9927",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-10T00:00:00.000Z",
+        "detail": "KO · R2 00:32",
+        "fighters": [
+          {
+            "id": "b0b4fcd5-7e9c-415d-bfcb-1764973cbe2d",
+            "name": "Nathaniel James",
+            "shortName": "James",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "d0f0f368-908b-4b8a-ab41-551f97ec9c05",
+            "name": "Marc Worthington",
+            "shortName": "Worthington",
+            "record": "0-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      }
+    ]
+  },
+  {
+    "id": "bkfc-95-newark",
+    "name": "BKFC 95 Newark Herring vs Dodson",
+    "shortName": "BKFC 95",
+    "date": "2026-10-18T00:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-95-newark",
+    "venue": {
+      "name": "Prudential Center",
+      "city": "The Prudential Center",
+      "country": "United States"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-95-newark-9999",
+        "weightClass": "Bantamweight Title",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "Split Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "3e5216b0-c032-4e12-991b-7800d9528987",
+            "name": "Jamel Herring",
+            "shortName": "Herring",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1777056075/o/JAMEL_HERRING_AVATAR_400x533.png?1777056075",
+            "record": "2-0-0",
+            "rank": "C",
+            "odds": "-266",
+            "winner": false
+          },
+          {
+            "id": "7ab0c072-60e6-4b74-8c61-af5f736fbad9",
+            "name": "John Dodson",
+            "shortName": "Dodson",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792099278-1-cbc37ccf_JOHN_DODSON_AVATAR_400x533.png",
+            "record": "4-0-1",
+            "odds": "+192",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-95-newark-9998",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "KO · R4 00:46",
+        "fighters": [
+          {
+            "id": "079b4f1d-f73b-4845-a163-1793aa2dc1d5",
+            "name": "Jimmie Rivera",
+            "shortName": "Rivera",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745425081/o/JIMMIE_RIVERA_400x533.png?1745425081",
+            "record": "4-2-1",
+            "odds": "-793",
+            "winner": false
+          },
+          {
+            "id": "052e1cf7-4cba-4a75-bb6c-9cd046ec069e",
+            "name": "Brandon Meyer",
+            "shortName": "Meyer",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744596852/o/1744596851894_67cf77c11f95f0149bad08f2_BRANDON_MEYER_AVATAR_400x533_compressed.png?1744596852",
+            "record": "3-5-0",
+            "odds": "+449",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-95-newark-9996",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "KO · R2 00:40",
+        "fighters": [
+          {
+            "id": "7886bdaf-dd6c-4b1e-b750-e5a7cf869bac",
+            "name": "Tony Soto",
+            "shortName": "Soto",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792099596-1-7d31da45_TONY_SOTO_AVATAR_400x533.png",
+            "record": "7-4-0",
+            "odds": "-245",
+            "winner": false
+          },
+          {
+            "id": "ad7c59c1-ebc8-4973-994b-86af487b31fe",
+            "name": "Anthony Pike",
+            "shortName": "Pike",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1791217335/o/ANTHONY_PIKE_AVATAR_400x533.png?1791217335",
+            "record": "1-2-0",
+            "odds": "+178",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-95-newark-9997",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "KO · R2 00:37",
+        "fighters": [
+          {
+            "id": "ecd0a6e9-5b6e-409e-9b4a-a39ed4b29e05",
+            "name": "Santo Curatolo",
+            "shortName": "Curatolo",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1791217605/o/SANTO_CURATOLO_AVATAR_400x533.png?1791217605",
+            "record": "1-0-0",
+            "odds": "-233",
+            "winner": false
+          },
+          {
+            "id": "1f51a8e6-306b-42f0-b302-8f9b161396eb",
+            "name": "Anthony Yost",
+            "shortName": "Yost",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1791217359/o/ANTHONY_YOST_AVATAR_400x533.png?1791217359",
+            "record": "2-3-0",
+            "odds": "+170",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-95-newark-9995",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "KO · R1 01:22",
+        "fighters": [
+          {
+            "id": "b861b8df-ec6b-4ae9-95ea-47b38709b6d8",
+            "name": "Dalvin Blair",
+            "shortName": "Blair",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792099523-1-cecf8a2f_DALVIN_BLAIR_AVATAR_400x533.png",
+            "record": "3-1-0",
+            "odds": "-324",
+            "winner": false
+          },
+          {
+            "id": "10339ab0-f82d-4fd8-b0b3-31a651490a43",
+            "name": "Paris Boyd",
+            "shortName": "Boyd",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792099455-1-57d28d3e_PARRIS_BOYD_AVATAR_400x533.png",
+            "record": "1-1-0",
+            "odds": "+227",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-95-newark-9994",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "Unanimous Draw · R3 02:00",
+        "fighters": [
+          {
+            "id": "738114a8-1050-459e-9aac-091a31a12369",
+            "name": "Noah Getahoun",
+            "shortName": "Getahoun",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1791859336-1-5e57db18_NOAH_GETAHOUN_AVATAR_400x533.png",
+            "record": "0-0-1",
+            "odds": "+100",
+            "winner": false
+          },
+          {
+            "id": "6e6e2b92-40d1-4322-9b6a-5883d78d2b58",
+            "name": "Dustin Bailey",
+            "shortName": "Bailey",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1791859338-1-bee950b1_DUSTIN_BAILEY_AVATAR_400x533.png",
+            "record": "0-0-1",
+            "odds": "+100",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-95-newark-9991",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "KO · R1 01:44",
+        "fighters": [
+          {
+            "id": "79a3f0e5-f45b-4d7f-9bca-d38282706220",
+            "name": "Phil Caracappa",
+            "shortName": "Caracappa",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792099815-1-ebba30ce_PHIL_CARACAPPA_AVATAR_400x533.png",
+            "record": "1-2-0",
+            "odds": "-594",
+            "winner": true
+          },
+          {
+            "id": "cb05465f-7287-4ed1-aff6-51375a078778",
+            "name": "Cole Cameron",
+            "shortName": "Cameron",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1790786219/o/COLE_CAMERON_AVATAR_400x533.png?1790786219",
+            "record": "1-0-0",
+            "odds": "+367",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-95-newark-9992",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "Split Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "00f04f78-9024-4f52-b6bc-118a17cfd4df",
+            "name": "Mike Medrano",
+            "shortName": "Medrano",
+            "record": "1-0-0",
+            "odds": "+419",
+            "winner": false
+          },
+          {
+            "id": "22a9da65-0c74-4eff-bdd3-7a92966bbde6",
+            "name": "Rob Emerson",
+            "shortName": "Emerson",
+            "record": "0-1-0",
+            "odds": "-714",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-95-newark-9993",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "TKO · R1 00:52",
+        "fighters": [
+          {
+            "id": "123ad410-fcf4-44da-b5df-ea439f0cda7e",
+            "name": "Dylan Pitt",
+            "shortName": "Pitt",
+            "record": "1-0-0",
+            "odds": "+100",
+            "winner": false
+          },
+          {
+            "id": "920bdd64-9626-47ee-9566-c0d11940b582",
+            "name": "Nicholas Saragosa",
+            "shortName": "Saragosa",
+            "record": "1-1-0",
+            "odds": "+100",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-95-newark-9990",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-18T00:00:00.000Z",
+        "detail": "TKO · R2 01:59",
+        "fighters": [
+          {
+            "id": "45014162-2bf3-49c6-8f0c-ea68c6ce274c",
+            "name": "Gabrielle Roman",
+            "shortName": "Roman",
+            "record": "2-4-1",
+            "odds": "+120",
+            "winner": true
+          },
+          {
+            "id": "b1efa93d-2898-4c31-a0e8-11e4ad81e1fa",
+            "name": "Brooke Evans",
+            "shortName": "Evans",
+            "record": "2-0-0",
+            "odds": "-160",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      }
+    ]
+  },
+  {
+    "id": "bkfc-fight-night-clearwater-4",
+    "name": "BKFC Fight Night Clearwater Reber vs Street",
+    "shortName": "BKFC Fight Night Clearwater",
+    "date": "2026-10-24T00:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-fight-night-clearwater-4",
+    "venue": {
+      "name": "OCC Road House &amp; Museum",
+      "city": "Occ Road House",
+      "country": "United States"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-fight-night-clearwater-4-10046",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "75985490-141a-4834-9523-c5b4f9a06f7e",
+            "name": "Ryan Reber",
+            "shortName": "Reber",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792682032-1-e90c6a13_RYAN_REBER_AVATAR_400x533.png",
+            "record": "9-2-0",
+            "odds": "-104",
+            "winner": false
+          },
+          {
+            "id": "e363764e-95c7-488a-b834-0541595ec9f3",
+            "name": "Justin Street",
+            "shortName": "Street",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792682031-1-71c37a84_JUSTIN_STREET_AVATAR_400x533.png",
+            "record": "4-3-0",
+            "odds": "-128",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10045",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "KO · R2 01:31",
+        "fighters": [
+          {
+            "id": "b3b2356e-fda0-402f-93ed-ccbd1275bc8d",
+            "name": "Michael Larrimore",
+            "shortName": "Larrimore",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747674504/o/MICAHEL_LARRIMORE_400x533.png?1747674504",
+            "record": "4-2-0",
+            "odds": "-163",
+            "winner": false
+          },
+          {
+            "id": "69162084-8937-4d78-8f53-585f3707ba5f",
+            "name": "Nate Morrow",
+            "shortName": "Morrow",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747673863/o/NATE_MORROW_400x533.png?1747673863",
+            "record": "2-1-0",
+            "odds": "+122",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10044",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "KO · R2 00:53",
+        "fighters": [
+          {
+            "id": "74cbdd70-a5d8-45bf-848b-9e050d1f12fc",
+            "name": "Tony Murphy",
+            "shortName": "Murphy",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747671147/o/TONY_MURPHY_400x533.png?1747671147",
+            "record": "3-1-0",
+            "odds": "+124",
+            "winner": true
+          },
+          {
+            "id": "89cf6139-9bcd-4e43-978f-a3652444a4e9",
+            "name": "Doug Coltrane",
+            "shortName": "Coltrane",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1752865006/o/doug-coltrane-400x533.png?1752865006",
+            "record": "5-2-0",
+            "odds": "-166",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10043",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "TKO · R3 00:47",
+        "fighters": [
+          {
+            "id": "a6c90844-738e-4766-8bc1-d57817443fab",
+            "name": "Mike Heckert",
+            "shortName": "Heckert",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751316562/o/MIKE_HECKERT_400x533.png?1751316562",
+            "record": "2-2-0",
+            "odds": "-227",
+            "winner": true
+          },
+          {
+            "id": "2c529161-3570-464c-93b0-4f1613713d0f",
+            "name": "Rickie McCONNICO",
+            "shortName": "McCONNICO",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1752880649/o/RICKIE-McCONNICIO-400x533.png?1752880649",
+            "record": "1-1-0",
+            "odds": "+166",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10041",
+        "weightClass": "Men Flyweight",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "Majority Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "5ca68570-fef1-441c-a7e1-e1de65329ee6",
+            "name": "Chachi Versace",
+            "shortName": "Versace",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744594145/o/1744594144651_67d358ae3a721f6b3323fceb_VERSACE_AVATAR_400x533_compressed.png?1744594145",
+            "record": "1-2-1",
+            "odds": "-134",
+            "winner": false
+          },
+          {
+            "id": "906ebe51-5189-4bfd-91c0-759cebcd0566",
+            "name": "Angelo Trujillo",
+            "shortName": "Trujillo",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744596467/o/1744596466944_67f6d52199894f745c09e6c4_ANGELO_TRUJILLO_400x533_compressed.png?1744596467",
+            "record": "0-3-0",
+            "odds": "+101",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10040",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "2c59fdc9-625a-482f-850d-b0ad44073714",
+            "name": "Jadon Lee",
+            "shortName": "Lee",
+            "record": "0-1-0",
+            "winner": true
+          },
+          {
+            "id": "38298375-09ba-4da0-8e32-04488bbf36b9",
+            "name": "Donny Korbel",
+            "shortName": "Korbel",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10039",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "Unanimous Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "65866001-24b8-4493-80e0-2ec90092ced1",
+            "name": "Sam Delao",
+            "shortName": "Delao",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "38a7f435-d85d-485b-94cb-b318876c3754",
+            "name": "Chris Keirn",
+            "shortName": "Keirn",
+            "record": "0-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      },
+      {
+        "id": "bkfc-fight-night-clearwater-4-10038",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-10-24T00:00:00.000Z",
+        "detail": "KO · R1 00:43",
+        "fighters": [
+          {
+            "id": "5198401b-d68f-4238-aa68-4624bb20222b",
+            "name": "Tyler Baker",
+            "shortName": "Baker",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "0aa398f8-5460-434c-9f0e-7540398be082",
+            "name": "Yari Kaganovsky",
+            "shortName": "Kaganovsky",
+            "record": "0-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 3
+      }
+    ]
+  },
+  {
+    "id": "bkfc-glasgow",
+    "name": "BKFC 96 Glasgow Weir vs Cohoon",
+    "shortName": "BKFC 96",
+    "date": "2026-11-07T19:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-glasgow",
+    "venue": {
+      "name": "OVO Hydro",
+      "city": "Ovo Hydro",
+      "country": "United Kingdom"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-glasgow-10184",
+        "weightClass": "Light Heavyweight Title",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R1 01:41",
+        "fighters": [
+          {
+            "id": "624a4788-4426-4eb1-874e-3893bff5f48b",
+            "name": "Sean Weir",
+            "shortName": "Weir",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1773340029/o/SEAN_WEIR_AVATAR_400x533.png?1773340029",
+            "record": "4-0-0",
+            "rank": "C",
+            "odds": "-467",
+            "winner": false
+          },
+          {
+            "id": "ed6710a2-dba0-4edd-830f-27b6118493e5",
+            "name": "Leigh Cohoon",
+            "shortName": "Cohoon",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1786736022/o/LEIGH_COHOON_AVATAR_400x533.png?1786736022",
+            "record": "4-2-0",
+            "odds": "+306",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10183",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "e79ef0c5-595d-4b48-abcd-fb6b2650c31e",
+            "name": "Stevie Ray",
+            "shortName": "Ray",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792610364-1-d504f7b3_STEVIE_RAY_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "-197",
+            "winner": true
+          },
+          {
+            "id": "87cd9486-ebb0-46b6-86ff-5488619b74d9",
+            "name": "Danny Christie",
+            "shortName": "Christie",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1746761862/o/CHRISTIE_AVATAR_400x533.png?1746761862",
+            "record": "6-3-0",
+            "odds": "+146",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10182",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "01c41075-2e46-48a8-9010-9b914ac1d8ec",
+            "name": "Gzim Selmani",
+            "shortName": "Selmani",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1791217579/o/GZIM_SELMANI_AVATAR_400x533.png?1791217579",
+            "record": "2-0-0",
+            "odds": "-557",
+            "winner": false
+          },
+          {
+            "id": "0a668dce-fd7e-4ca5-b2e8-38d6d931c70e",
+            "name": "Reece Heer",
+            "shortName": "Heer",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793370606-1-6c28da89_REECE_HEER_AVATAR_400x533.png",
+            "record": "1-2-0",
+            "odds": "+350",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10181",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "Unanimous Decision · R6 02:00",
+        "fighters": [
+          {
+            "id": "49874e5c-703a-434c-ae22-e35230703c0c",
+            "name": "Scott Malone",
+            "shortName": "Malone",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792610364-1-1e8c4275_SCOTT_MALONE_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "+166",
+            "winner": false
+          },
+          {
+            "id": "b1a8ce81-e219-4c0c-bb75-d4d633189112",
+            "name": "Kieron Sewell",
+            "shortName": "Sewell",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1758126280/o/KIERON_SEWELL_AVATAR_400x533.png?1758126280",
+            "record": "2-2-0",
+            "odds": "-227",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10180",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "KO · R2 00:44",
+        "fighters": [
+          {
+            "id": "11aadd24-d854-4fdf-bb88-e8a1ba6ea4ac",
+            "name": "Barry Boyle",
+            "shortName": "Boyle",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792612705-1-d6c2ac61_BARRY_BOYLE_AVATAR_400x533.png",
+            "record": "1-1-0",
+            "odds": "-143",
+            "winner": false
+          },
+          {
+            "id": "721df2b2-02b7-4fb4-a700-14436af7bd34",
+            "name": "Kaseem Saleem",
+            "shortName": "Saleem",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1777646024/o/KASEEM_SALEEM_AVATAR_400x533.png?1777646024",
+            "record": "1-3-0",
+            "odds": "+107",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10179",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R2 01:14",
+        "fighters": [
+          {
+            "id": "563633e0-2709-494e-a4df-db9c2659c6a6",
+            "name": "Doalty Torrance",
+            "shortName": "Torrance",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792612703-1-ab4ced93_DOALTY_TORRANCE_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "-143",
+            "winner": true
+          },
+          {
+            "id": "dbb7c0be-9779-4542-a273-decbab58c257",
+            "name": "Kj Metcalfe",
+            "shortName": "Metcalfe",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1783621492/o/KJ_METCALFE_AVATAR_400x533.png?1783621492",
+            "record": "2-0-0",
+            "odds": "+107",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10178",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "KO · R1 00:40",
+        "fighters": [
+          {
+            "id": "df1c52cf-df9a-475c-8bdf-e990e8986238",
+            "name": "Cory Chapman",
+            "shortName": "Chapman",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792612704-1-6d901c33_CORY_CHAPMAN_AVATAR_400x533.png",
+            "record": "2-0-0",
+            "odds": "-240",
+            "winner": false
+          },
+          {
+            "id": "01e423f2-321b-4a4f-bcdc-8b8fe883d8fc",
+            "name": "Lewis Dixon",
+            "shortName": "Dixon",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792610362-1-f32d6d6a_LEWIS_DIXON_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "+175",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10177",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R4 01:17",
+        "fighters": [
+          {
+            "id": "9b879022-60d1-422e-beb9-746a19604a53",
+            "name": "Dan Morel",
+            "shortName": "Morel",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792610366-1-9d3b1204_DAN_MOREL_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "-178",
+            "winner": false
+          },
+          {
+            "id": "8b315b7b-d39c-4d13-a83b-b6e0bd2bedf7",
+            "name": "Owen Webster",
+            "shortName": "Webster",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1784837732/o/OWEN_WEBSTER_AVATAR_400x533.png?1784837732",
+            "record": "0-2-0",
+            "odds": "+133",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10176",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R4 01:27",
+        "fighters": [
+          {
+            "id": "1598435d-98f4-43ce-93f5-e063c257cf60",
+            "name": "Lewis Knox",
+            "shortName": "Knox",
+            "record": "6-2-0",
+            "odds": "-379",
+            "winner": false
+          },
+          {
+            "id": "37ed2d94-469e-45b4-8dc8-cda3fd088972",
+            "name": "Tommy Carus",
+            "shortName": "Carus",
+            "record": "0-2-0",
+            "odds": "+259",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10175",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R1 01:22",
+        "fighters": [
+          {
+            "id": "766581f9-a8d9-4a16-8670-1d029e72916d",
+            "name": "Rhys Pagan",
+            "shortName": "Pagan",
+            "record": "1-0-0",
+            "odds": "+148",
+            "winner": false
+          },
+          {
+            "id": "644935df-f367-4a0a-b40b-168070bd0778",
+            "name": "Danny Moir",
+            "shortName": "Moir",
+            "record": "3-2-1",
+            "odds": "-200",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-glasgow-10174",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-11-07T19:00:00.000Z",
+        "detail": "TKO · R4 01:26",
+        "fighters": [
+          {
+            "id": "2d9ba271-c835-49e7-82b5-6eb961e83b87",
+            "name": "Ian Mulroy",
+            "shortName": "Mulroy",
+            "record": "0-1-0",
+            "odds": "+120",
+            "winner": true
+          },
+          {
+            "id": "b785a692-87cf-4669-8996-49d54607640e",
+            "name": "Charlie Thomson",
+            "shortName": "Thomson",
+            "record": "1-0-0",
+            "odds": "-160",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      }
+    ]
+  },
+  {
+    "id": "bkfc-fight-night-myrtle-beach",
+    "name": "BKFC Fight Night Myrtle Beach Richardson vs Oxendine",
+    "shortName": "BKFC Fight Night Myrtle",
+    "date": "2026-11-21T02:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-fight-night-myrtle-beach",
+    "venue": {
+      "name": "John T. Rhodes Myrtle Beach Sports Center",
+      "city": "Myrtle Beach",
+      "country": "United States"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10265",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "TKO · R3 02:00",
+        "fighters": [
+          {
+            "id": "67d0cfce-d6f4-444e-b88b-2b624d0f39ee",
+            "name": "Keith Richardson",
+            "shortName": "Richardson",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745418286/o/KEITH_RICHARDSON_400x533.png?1745418286",
+            "record": "6-2-0",
+            "odds": "-130",
+            "winner": false
+          },
+          {
+            "id": "e09e1117-65dd-47a0-b502-13afcd71393e",
+            "name": "Joshua Oxendine",
+            "shortName": "Oxendine",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1769451462/o/JOSHUA_OXENDINE_AVATAR_400x533.png?1769451462",
+            "record": "1-2-0",
+            "odds": "-102",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10264",
+        "weightClass": "Cruiserweight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "TKO · R2 00:36",
+        "fighters": [
+          {
+            "id": "496c2e1a-43e2-45ea-a6ea-4d525dd9920f",
+            "name": "Derek Brunson",
+            "shortName": "Brunson",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792508170-1-e83cab45_DEREK_BRUNSON_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "-2603",
+            "winner": false
+          },
+          {
+            "id": "e9763ddf-3103-4cdd-9d81-5cb9964cf51a",
+            "name": "Theo Doukas",
+            "shortName": "Doukas",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1757628224/o/theo-doukas_400x533.png?1757628224",
+            "record": "0-2-0",
+            "odds": "+835",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10263",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "Majority Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "2fdb5612-6ba4-4216-8623-99e7281904ef",
+            "name": "Ryan Jett",
+            "shortName": "Jett",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1794247325-1-5ea8510b_RYAN_JETT_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "+306",
+            "winner": true
+          },
+          {
+            "id": "5979241e-47e5-438d-8c94-bdb09802a5a0",
+            "name": "Rodney Hinton",
+            "shortName": "Hinton",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744594139/o/1744594139100_67d43f39777c7488894545dc_RODNEY_HINTON_AVATAR_400x533_compressed.png?1744594139",
+            "record": "3-0-0",
+            "odds": "-467",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10262",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "TKO · R4 01:02",
+        "fighters": [
+          {
+            "id": "932574e4-95f6-4a0f-b9b9-8ea5e3df849c",
+            "name": "Brandon Bushaw",
+            "shortName": "Bushaw",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1752878553/o/brandon-bushaw-400x533.png?1752878553",
+            "record": "3-2-0",
+            "odds": "-356",
+            "winner": false
+          },
+          {
+            "id": "4e2ae5ce-78de-44d7-993e-a9376c528c37",
+            "name": "Joshua Claudio",
+            "shortName": "Claudio",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792613128-1-937db03d_JOSHUA_CLAUDIO_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "+246",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10261",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "TKO · R2 00:39",
+        "fighters": [
+          {
+            "id": "445c69ae-686f-4322-be05-4f12882071da",
+            "name": "Windson Ramos",
+            "shortName": "Ramos",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792613676-1-cbfd9499_WINDSON_RAMOS_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "-434",
+            "winner": false
+          },
+          {
+            "id": "d0025d23-ab80-4dfc-a6a9-eb0cbe6170b5",
+            "name": "Robert Fichtner",
+            "shortName": "Fichtner",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1780945986/o/ROBERT_FICHTER_AVATAR_400x533.png?1780945986",
+            "record": "0-3-0",
+            "odds": "+289",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10260",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "TKO · R4 02:00",
+        "fighters": [
+          {
+            "id": "d63df24a-ac89-49be-ad68-04d8cea17394",
+            "name": "Evan Pierce",
+            "shortName": "Pierce",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792614095-1-6f91c6f2_EVAN_PIERCE_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "+135",
+            "winner": false
+          },
+          {
+            "id": "61b6b9c8-6f59-4fd6-a0b8-d3ef1cdbe178",
+            "name": "Diego Romo",
+            "shortName": "Romo",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745431238/o/DIEGO_ROMO_400x533.png?1745431238",
+            "record": "0-2-1",
+            "odds": "-181",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10259",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "KO · R1 01:30",
+        "fighters": [
+          {
+            "id": "36674845-be05-4c32-958f-ac3dd7f4529c",
+            "name": "Austin Coleman",
+            "shortName": "Coleman",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792614097-1-b8dbc121__AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "-467",
+            "winner": false
+          },
+          {
+            "id": "4d96a1f3-f172-4101-9d6c-eff529a16242",
+            "name": "Alex Eliam",
+            "shortName": "Eliam",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792614097-1-d6a36c32_ALEX_ELIAM_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "+306",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10258",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "Split Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "0a4e4354-3659-42c4-b7b4-f2a7bfd1842d",
+            "name": "Amos Collins",
+            "shortName": "Collins",
+            "record": "0-1-0",
+            "odds": "+100",
+            "winner": true
+          },
+          {
+            "id": "88e75922-b1b9-43f8-8edf-335094b67462",
+            "name": "Ashton Caniglia",
+            "shortName": "Caniglia",
+            "record": "2-3-0",
+            "odds": "+100",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10257",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "Unanimous Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "df0aaab1-0823-4aa0-b94e-54df9d3ad413",
+            "name": "Justin Howell",
+            "shortName": "Howell",
+            "record": "0-1-0",
+            "odds": "+100",
+            "winner": true
+          },
+          {
+            "id": "8b2b2579-0ea3-4e7e-a214-edbc18503907",
+            "name": "Brian Maxwell",
+            "shortName": "Maxwell",
+            "record": "2-9-0",
+            "odds": "+100",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-myrtle-beach-10256",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-11-21T02:00:00.000Z",
+        "detail": "Unanimous Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "1152da16-3e5a-47e7-9aca-ad90b6235741",
+            "name": "Maurice Morris",
+            "shortName": "Morris",
+            "record": "2-0-0",
+            "odds": "-266",
+            "winner": false
+          },
+          {
+            "id": "7e61b144-1b5e-4193-bf02-280a08e5c5cb",
+            "name": "Lewis Glover",
+            "shortName": "Glover",
+            "record": "1-3-0",
+            "odds": "+192",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      }
+    ]
+  },
+  {
+    "id": "bkfc-fight-night-hershey",
+    "name": "BKFC Fight Night Hershey Pague vs Richman",
+    "shortName": "BKFC Fight Night Hershey",
+    "date": "2026-12-05T01:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-fight-night-hershey",
+    "venue": {
+      "name": "Giant Center",
+      "city": "Hershey",
+      "country": "United States"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-fight-night-hershey-10346",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R4 02:00",
+        "fighters": [
+          {
+            "id": "b8e3c53e-a914-43e8-90fd-acaeaf05c1f7",
+            "name": "Dustin Pague",
+            "shortName": "Pague",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744595338/o/1744595338669_67d4a8171abba14b3e213d12_dustin-pague-400x533_compressed.webp?1744595338",
+            "record": "7-2-0",
+            "odds": "-260",
+            "winner": false
+          },
+          {
+            "id": "b4cd55c4-f9cb-48e3-ba1f-a8598f3f93ab",
+            "name": "Mike Richman",
+            "shortName": "Richman",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745342318/o/MIKE_RICHMAN_400x533.png?1745342318",
+            "record": "8-5-0",
+            "odds": "+188",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10345",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "6d0b3745-0b1c-49f8-b371-aaf46ea758bc",
+            "name": "Sam Alvey",
+            "shortName": "Alvey",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793648363-1-b59654dc_SAM_ALVEY_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "-500",
+            "winner": false
+          },
+          {
+            "id": "10e95e90-5744-4501-ad2e-c85771698327",
+            "name": "Jonathan Miller",
+            "shortName": "Miller",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747678928/o/JONATHAN_MILLER_400x533.png?1747678928",
+            "record": "2-3-0",
+            "odds": "+322",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10344",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "Unanimous Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "9911a738-e24b-4e75-9833-ab8d776ddc19",
+            "name": "Matt Semelsberger",
+            "shortName": "Semelsberger",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1767713133/o/MATT_SEMELSBERGER_AVATAR_400x533.png?1767713133",
+            "record": "1-0-0",
+            "odds": "-324",
+            "winner": false
+          },
+          {
+            "id": "b40e5100-ee9b-4308-972f-f6e6a26340ae",
+            "name": "Michael Manno",
+            "shortName": "Manno",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747674438/o/MICHAEL_MANNO_400x533.png?1747674438",
+            "record": "2-3-0",
+            "odds": "+227",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10343",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "KO · R1 01:58",
+        "fighters": [
+          {
+            "id": "20ccfd6e-add4-4ecf-9082-f2121706ea1f",
+            "name": "Benjamin Moser",
+            "shortName": "Moser",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793720408-1-928f736d_BENJAMIN_MOSER_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "-235",
+            "winner": false
+          },
+          {
+            "id": "f9c86555-f7e6-4d30-83f9-887297a0b8c6",
+            "name": "Julian Valencia",
+            "shortName": "Valencia",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1795533685-1-27d07346_JULIAN_VALENCIA_AVATAR_400x533.png",
+            "record": "0-3-0",
+            "odds": "+171",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10342",
+        "weightClass": "Heavyweight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R1 01:46",
+        "fighters": [
+          {
+            "id": "5a0745dd-61b1-499e-9ef2-d75ae0b4004a",
+            "name": "Pat Carroll",
+            "shortName": "Carroll",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793203276-1-a308244f_PAT_CARROLL_AVATAR_400x533.png",
+            "record": "3-0-0",
+            "odds": "-165",
+            "winner": false
+          },
+          {
+            "id": "e9b89d55-7ca7-43a3-89da-b5ed0991bdd4",
+            "name": "Nelson Best",
+            "shortName": "Best",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1762457165/o/NELSON_BEST_AVATAR_400x533.png?1762457165",
+            "record": "0-1-0",
+            "odds": "+124",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10341",
+        "weightClass": "Bantamweight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "2ac74350-70a0-4d04-a579-3819d3b4c2ed",
+            "name": "Blaine Shutt",
+            "shortName": "Shutt",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793734000-1-66a49acb_BLAINE_SHUTT_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "odds": "+109",
+            "winner": false
+          },
+          {
+            "id": "a9daf7a0-5cf9-460d-91ff-1627f6b68b43",
+            "name": "Hunter Starner",
+            "shortName": "Starner",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793733999-1-b5580422_HUNTER_STARNER_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "-145",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10340",
+        "weightClass": "Featherweight",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "4727f226-ae3d-460d-b192-6f1cb983aeb1",
+            "name": "Jay Haas",
+            "shortName": "Haas",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1795533686-1-071835cb_JAY_HAAS_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "odds": "+102",
+            "winner": true
+          },
+          {
+            "id": "667ec9c0-3cbe-45a3-8bfe-c0cb80b053a2",
+            "name": "Eduardo Peralta",
+            "shortName": "Peralta",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744596259/o/1744596259155_67cf5dbc636b9b20cc61e6f5_EDUARDO_PERALTA_AVATAR_400x533_compressed.png?1744596259",
+            "record": "3-4-0",
+            "odds": "-130",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10339",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R1 00:25",
+        "fighters": [
+          {
+            "id": "8380c800-65a5-4eec-b4ab-59f054017fa7",
+            "name": "Elijah Harris",
+            "shortName": "Harris",
+            "record": "3-3-0",
+            "odds": "+161",
+            "winner": false
+          },
+          {
+            "id": "06cf361b-c059-4c02-9ece-5fce036bb18f",
+            "name": "Stevo Morris",
+            "shortName": "Morris",
+            "record": "3-4-0",
+            "odds": "-220",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10338",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "TKO · R1 02:00",
+        "fighters": [
+          {
+            "id": "50121ae5-07fd-468a-9efe-b0439ec364d6",
+            "name": "Lex Ludlow",
+            "shortName": "Ludlow",
+            "record": "5-1-0",
+            "odds": "-257",
+            "winner": false
+          },
+          {
+            "id": "aac01243-d668-4aa8-aee6-cd4975b430eb",
+            "name": "Mike Liberto",
+            "shortName": "Liberto",
+            "record": "1-1-0",
+            "odds": "+186",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-fight-night-hershey-10335",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-12-05T01:00:00.000Z",
+        "detail": "Majority Draw · R3 02:00",
+        "fighters": [
+          {
+            "id": "ea3b5e9d-b662-4323-96a7-8eaf8e56f581",
+            "name": "Brian Newman",
+            "shortName": "Newman",
+            "record": "1-0-1",
+            "odds": "-115",
+            "winner": false
+          },
+          {
+            "id": "5981cbe8-c0c9-4d4b-b8d1-def96ee2b608",
+            "name": "Dale Reed",
+            "shortName": "Reed",
+            "record": "0-0-1",
+            "odds": "-115",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      }
+    ]
+  },
+  {
+    "id": "bkfc-hollywood-3",
+    "name": "BKFC 97 Hollywood Henry vs Collard",
+    "shortName": "BKFC 97",
+    "date": "2026-12-12T00:00:00.000Z",
+    "state": "post",
+    "url": "https://www.bkfc.com/events/bkfc-hollywood-3",
+    "venue": {
+      "name": "Seminole Hard Rock Hotel &amp; Casino",
+      "city": "Hard Rock Live",
+      "country": "United States"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-hollywood-3-10388",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "TKO · R3 02:00",
+        "fighters": [
+          {
+            "id": "4a29bbe8-6886-43fd-abb7-1ea1cefb9e20",
+            "name": "Bryce Henry",
+            "shortName": "Henry",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1750959539/o/BRYCE_HENRY_400x533.png?1750959539",
+            "record": "9-0-0",
+            "odds": "-275",
+            "winner": false
+          },
+          {
+            "id": "2bd4e0aa-239a-49cf-a673-f0cd706ae0d8",
+            "name": "Clay Collard",
+            "shortName": "Collard",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1785514191/o/CLAY_COLLARD_AVATAR_400x533.png?1785514191",
+            "record": "1-1-0",
+            "odds": "+195",
+            "winner": true
+          }
+        ],
+        "isMain": true,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10387",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "TKO · R2 00:59",
+        "fighters": [
+          {
+            "id": "7251f411-9e2e-471d-9037-4098a9607bfa",
+            "name": "Gorjan Slaveski",
+            "shortName": "Slaveski",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919972-1-84d4951f_GOGO_SLAVESKI_AVATAR_400x533.png",
+            "record": "9-1-0",
+            "odds": "-582",
+            "winner": false
+          },
+          {
+            "id": "dda08c3f-89ce-4424-bd71-74594af5fe41",
+            "name": "Joe Elmore",
+            "shortName": "Elmore",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919966-1-13c30bf9_JOE_ELMORE_AVATAR_400x533.png",
+            "record": "2-6-0",
+            "odds": "+362",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10386",
+        "weightClass": "Featured Fight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "Split Decision · R5 02:00",
+        "fighters": [
+          {
+            "id": "9d9ee1b7-39ba-4d46-8edd-ff7fac999697",
+            "name": "Jessica Eye",
+            "shortName": "Eye",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793918717-1-8567a8f6_JESSICA_EYE_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "594a0ebe-6ad7-4a07-8524-1449b596a017",
+            "name": "Sofia Landi",
+            "shortName": "Landi",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1796767436-1-36d8f89a_SOFIA_LANDI_AVATAR_400x533.png",
+            "record": "0-2-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10385",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "Majority Draw · R5 02:00",
+        "fighters": [
+          {
+            "id": "24688b86-dc55-452a-b371-1587f64b7780",
+            "name": "Howard Davis",
+            "shortName": "Davis",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919971-1-2128210d_HOWARD_DAVIS_AVATAR_400x533.png",
+            "record": "8-4-2",
+            "odds": "-356",
+            "winner": false
+          },
+          {
+            "id": "95dfb866-614d-44ce-baca-bdc7a0d4289b",
+            "name": "Elvin Brito",
+            "shortName": "Brito",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751491631/o/ELVIN_BRITO_AVATAR_400x533.png?1751491631",
+            "record": "7-8-1",
+            "odds": "+246",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10383",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "TKO · R4 01:38",
+        "fighters": [
+          {
+            "id": "d568c7d2-5ab0-4899-b744-f36cf99b0a0d",
+            "name": "Francesco Ricchi",
+            "shortName": "Ricchi",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745429675/o/FRANCESCO_RICCHI_400x533.png?1745429675",
+            "record": "8-3-0",
+            "odds": "-368",
+            "winner": false
+          },
+          {
+            "id": "a0a39342-c784-406b-8658-1d00273a70b1",
+            "name": "Zeb Vincent",
+            "shortName": "Vincent",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745240539/o/ZEB_VINCENT_400x533.png?1745240539",
+            "record": "3-6-0",
+            "odds": "+252",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10384",
+        "weightClass": "Ironweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "KO · R1 00:44",
+        "fighters": [
+          {
+            "id": "a05972b6-7347-41ef-8440-de086c2691e1",
+            "name": "Brandon Alfano",
+            "shortName": "Alfano",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919791-1-a94b1409_BRANDON_ALFANO_AVATAR_400x533.png",
+            "record": "2-0-0",
+            "odds": "-275",
+            "winner": false
+          },
+          {
+            "id": "1b474e2e-a344-4ab4-b6c2-881995a83b70",
+            "name": "Alex Davis",
+            "shortName": "Davis",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919792-1-715b1caf_ALEX_DAVIS_AVATAR_400x533.png",
+            "record": "1-4-0",
+            "odds": "+197",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10382",
+        "weightClass": "Welterweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "KO · R1 01:41",
+        "fighters": [
+          {
+            "id": "2dd85fb1-3911-4196-9bed-99155c3277e4",
+            "name": "Murat Kazgan",
+            "shortName": "Kazgan",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919969-1-b78c5e8a_MURAT_KAZGAN_AVATAR_400x533.png",
+            "record": "3-2-0",
+            "odds": "-287",
+            "winner": false
+          },
+          {
+            "id": "fdee4a52-385d-4b4b-9e1f-460ef1e2f6de",
+            "name": "Israel Rodriguez",
+            "shortName": "Rodriguez",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919970-1-62c906c5_ISRAEL_RODRIGUEZ_AVATAR_400x533.png",
+            "record": "0-2-0",
+            "odds": "+205",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10381",
+        "weightClass": "Middleweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "TKO · R2 01:09",
+        "fighters": [
+          {
+            "id": "82c481e1-4d0d-4c5c-bccf-463c0822e65c",
+            "name": "Leo Acanda",
+            "shortName": "Acanda",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919968-1-3085c2c6_LEO_ACANDA_AVATAR_400x533.png",
+            "record": "2-0-0",
+            "odds": "-645",
+            "winner": false
+          },
+          {
+            "id": "90185d53-97a0-47d9-bd50-e388e1a4fd51",
+            "name": "Justin Walters",
+            "shortName": "Walters",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919967-1-ec21f8c5_JUSTIN_WALTERS_AVATAR_400x533.png",
+            "record": "1-4-0",
+            "odds": "+390",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 6
+      },
+      {
+        "id": "bkfc-hollywood-3-10380",
+        "weightClass": "Lightweight",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "Unanimous Decision · R3 02:00",
+        "fighters": [
+          {
+            "id": "73d6a9c2-7cda-4fe7-a620-2a367fd726f6",
+            "name": "Lazar Stojadinovic",
+            "shortName": "Stojadinovic",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1796937574-1-9db1e883_LAZAR_STOJANDINOVIC_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "280cb1ba-8250-4023-ac00-48987e9c935f",
+            "name": "Rey Trujillo",
+            "shortName": "Trujillo",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1796937573-1-a959b08a_REY_TRUJILLO_AVATAR_400x533.png",
+            "record": "0-1-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-hollywood-3-10379",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "TKO · R2 01:59",
+        "fighters": [
+          {
+            "id": "b9845063-4772-45c0-8152-65c515bb1c9a",
+            "name": "Romain Courcier",
+            "shortName": "Courcier",
+            "record": "2-1-0",
+            "odds": "-259",
+            "winner": false
+          },
+          {
+            "id": "26d2c41a-be1c-4a20-adc7-11db28874c6a",
+            "name": "Alex Castro",
+            "shortName": "Castro",
+            "record": "0-4-0",
+            "odds": "+187",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-hollywood-3-10378",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "TKO · R2 02:00",
+        "fighters": [
+          {
+            "id": "7cbc3645-518d-47f0-a464-27d222befda7",
+            "name": "Billy Gonzalez",
+            "shortName": "Gonzalez",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "73771fca-cb75-4f59-86d4-cb4efa077d82",
+            "name": "Angelo Colon",
+            "shortName": "Colon",
+            "record": "0-3-0",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      },
+      {
+        "id": "bkfc-hollywood-3-10377",
+        "weightClass": "Undercard",
+        "state": "post",
+        "date": "2026-12-12T00:00:00.000Z",
+        "detail": "KO · R1 00:27",
+        "fighters": [
+          {
+            "id": "43a7690b-0bd9-43a1-9deb-216ac9c49ac2",
+            "name": "Rudoleh Cameron",
+            "shortName": "Cameron",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "5e7b5203-87bb-4848-86cf-a09942ff0d07",
+            "name": "Carlo Ricci",
+            "shortName": "Ricci",
+            "record": "0-1-1",
+            "winner": true
+          }
+        ],
+        "isMain": false,
+        "rounds": 4
+      }
+    ]
+  },
+  {
+    "id": "bkfsea-bruise-cruise",
+    "name": "BKFC 98 At Sea Stewart vs Duran",
+    "shortName": "BKFC 98",
+    "date": "2027-01-24T02:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.bkfc.com/events/bkfsea-bruise-cruise",
+    "venue": {
+      "city": "Bkfsea Bruise Cruise"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfsea-bruise-cruise-0",
+        "weightClass": "Featherweight Title",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "58efbc14-5e7f-4e18-97f0-531fadd8ae0b",
+            "name": "Kai Stewart",
+            "shortName": "Stewart",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792517579-1-2c95e2e0_KAI_STEWART_AVATAR_400x533.png",
+            "record": "10-0-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "9aeefe1b-fae9-497d-874a-abb5444b80cb",
+            "name": "Bryan Duran",
+            "shortName": "Duran",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792517476-1-feb5ffff_BRYAN_DURAN_AVATAR_400x533.png",
+            "record": "9-1-1",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-1",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "13dd79b4-992a-41af-acf9-d8f9747a1d87",
+            "name": "George Thorpe",
+            "shortName": "Thorpe",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1748033078/o/THORPE_AVATAR_400x533.png?1748033078",
+            "record": "2-1-1",
+            "winner": false
+          },
+          {
+            "id": "1f4658a8-5dc4-4335-b012-527598b52c70",
+            "name": "Josh Kuhne",
+            "shortName": "Kuhne",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1775229011/o/JOSH_KUHNE_AVATAR_400x533.png?1775229011",
+            "record": "2-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-2",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "18d76311-77c5-4307-93fe-4e2d00aa8252",
+            "name": "Nathan Rivera",
+            "shortName": "Rivera",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745339157/o/NATHAN_RIVERA_400x533.png?1745339157",
+            "record": "5-1-0",
+            "winner": false
+          },
+          {
+            "id": "f4e8bbe7-929a-4fea-8956-f087a063c34e",
+            "name": "Brandon Meneses",
+            "shortName": "Meneses",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747340085/o/BRANDON_MENESES_AVATAR_400x533.png?1747340085",
+            "record": "3-2-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-3",
+        "weightClass": "Ironweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "8d37a8c7-8826-4c74-b103-f425bb35bfc7",
+            "name": "Julio Perez Rodriguez",
+            "shortName": "Rodriguez",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1780419579/o/JULIO_PEREZ_AVATAR_400x533.png?1780419579",
+            "record": "4-2-0",
+            "winner": false
+          },
+          {
+            "id": "5b570628-00c4-46b7-a989-db1d2fafeb1c",
+            "name": "Gabriel Mota",
+            "shortName": "Mota",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1781725857/o/GABRIEL_MOTA_AVATAR_400x533.png?1781725857",
+            "record": "2-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-4",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "27d2d656-6cda-4d7c-89de-172fec3d2ee3",
+            "name": "Ramiro Figueroa",
+            "shortName": "Figueroa",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1767804499/o/RAMIRO_FIGUEROA_AVATAR_400x533.png?1767804499",
+            "record": "5-1-0",
+            "winner": false
+          },
+          {
+            "id": "6a2344e8-9851-4333-8e82-198b21ce9aac",
+            "name": "Mick Whitehead",
+            "shortName": "Whitehead",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1775229116/o/MICK_WHITEHEAD_AVATAR_400x533.png?1775229116",
+            "record": "1-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-5",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "a724cec8-2c03-4825-af8d-1512c89b8238",
+            "name": "Famez",
+            "shortName": "Famez",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744597131/o/1744597130829_67d0b24ca9e389b3a4b6f074_famez-james-alvarez-400x533_compressed.png?1744597131",
+            "record": "4-6-0",
+            "winner": false
+          },
+          {
+            "id": "e945b129-e380-4485-a853-6968de1c417e",
+            "name": "Josh Marer",
+            "shortName": "Marer",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1746031182/o/MARER_AVATAR_400x533.png?1746031182",
+            "record": "1-4-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-6",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "943c3db8-da52-4ee7-b003-b0f095fa2017",
+            "name": "Joey Gambino",
+            "shortName": "Gambino",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1766441091/o/JOEY_GAMBINO_AVATAR_400x533.png?1766441091",
+            "record": "2-0-0",
+            "winner": false
+          },
+          {
+            "id": "57189ec3-4048-4851-a8e4-288ff9576cee",
+            "name": "Matt Denning",
+            "shortName": "Denning",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1785815838/o/MATT_DENNING_AVATAR_400x533.png?1785815838",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfsea-bruise-cruise-7",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-01-24T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "b957cd8a-6dfb-4b26-9691-3018bf50601b",
+            "name": "Cole Ferrell",
+            "shortName": "Ferrell",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1750960934/o/COLE_FERRELL_400x533.png?1750960934",
+            "record": "2-1-0",
+            "winner": false
+          },
+          {
+            "id": "17b12848-8eea-419c-91f4-778161e2acd7",
+            "name": "Robert Armas",
+            "shortName": "Armas",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744598858/o/1744598858623_67d0cf0f41414a7c28455dbf_roberto-armas-400x533_compressed.webp?1744598858",
+            "record": "5-5-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      }
+    ]
+  },
+  {
+    "id": "bkfc-fight-night-palm-desert",
+    "name": "BKFC Fight Night Palm Desert Kurdanov vs Peralta",
+    "shortName": "BKFC Fight Night Palm",
+    "date": "2027-02-06T02:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.bkfc.com/events/bkfc-fight-night-palm-desert",
+    "venue": {
+      "city": "Palm Desert"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-fight-night-palm-desert-0",
+        "weightClass": "Catchweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "27003c0d-9c43-4c29-a304-3c62e4789e15",
+            "name": "Evgenii Kurdanov",
+            "shortName": "Kurdanov",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747690548/o/EVGENII_KURDANOV_400x533.png?1747690548",
+            "record": "6-3-0",
+            "winner": false
+          },
+          {
+            "id": "d2871ea7-3f62-4350-a7f1-852b28f9e32d",
+            "name": "Robbie Peralta",
+            "shortName": "Peralta",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751926741/o/ROBBIE_PERALTA_AVATAR_400x533.png?1751926741",
+            "record": "4-2-1",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-1",
+        "weightClass": "Welterweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "9bf34af0-5bd8-4da8-98eb-b5a7dbbe34e9",
+            "name": "Ryan Petersen",
+            "shortName": "Petersen",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1762459986/o/RYAN_PETERSEN_AVATAR_400x533.png?1762459986",
+            "record": "3-2-0",
+            "winner": false
+          },
+          {
+            "id": "2038b794-fc7a-4a18-a789-894525353932",
+            "name": "Josenaldo Silva",
+            "shortName": "Silva",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1746043645/o/JOSENALDO_SILVA_AVATAR_400x533.png?1746043645",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-2",
+        "weightClass": "Featured Fight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "b473eb0c-2981-43da-a4b2-5bde4beea518",
+            "name": "Anthony Gonzalez",
+            "shortName": "Gonzalez",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1796686116-1-164fe159_ANTHONY_GONZALEZ_AVATAR_400x533.png",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "id": "f0db69d5-a2bc-4bc0-80bf-bd20e151ed46",
+            "name": "Zach Russ",
+            "shortName": "Russ",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1780679282/o/ZACH_RUSS_AVATAR_400x533.png?1780679282",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-3",
+        "weightClass": "Cruiserweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "a40d2543-c007-4758-90c3-81c17bafe48c",
+            "name": "Iman Williams",
+            "shortName": "Williams",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745428127/o/IMAN_WILLIAMS_400x533.png?1745428127",
+            "record": "3-0-0",
+            "winner": false
+          },
+          {
+            "id": "f0db69d5-a2bc-4bc0-80bf-bd20e151ed46",
+            "name": "Sean Schultz",
+            "shortName": "Schultz",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1758745397/o/SEAN_SCHULTZ_AVATAR_400x533.png?1758745397",
+            "record": "1-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-4",
+        "weightClass": "Heavyweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "34f2330f-da1e-4c8a-9004-adde1ce51b49",
+            "name": "Eric Soto",
+            "shortName": "Soto",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1776185492/o/ERIC_SOTO_AVATAR_400x533.png?1776185492",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "8e64c927-57aa-4cc8-a98d-1457e9498841",
+            "name": "Juan Figuerva",
+            "shortName": "Figuerva",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1767803733/o/JUAN_FIGUERVA_AVATAR_400x533.png?1767803733",
+            "record": "1-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-5",
+        "weightClass": "Bantamweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "a87ae480-e1bc-4b08-b668-0f30188e0057",
+            "name": "Mike Hansen",
+            "shortName": "Hansen",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1772134788/o/MIKE_HANSEN_AVATAR_400x533.png?1772134788",
+            "record": "2-1-0",
+            "winner": false
+          },
+          {
+            "id": "9b04d969-47b4-48c0-87ce-e36f354db703",
+            "name": "Jared Lennon",
+            "shortName": "Lennon",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1746471462/o/JARED_LENNON_AVATAR_400x533.png?1746471462",
+            "record": "1-2-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-6",
+        "weightClass": "Light Heavyweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "52bf2eae-e1ec-4383-bbef-2962c378ae52",
+            "name": "Daniel Bradley",
+            "shortName": "Bradley",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "id": "aec34463-9fb4-4fb4-a0c7-d6589e84a11f",
+            "name": "Rodney Thomas",
+            "shortName": "Thomas",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745334107/o/RODNEY_THOMAS_400x533.png?1745334107",
+            "record": "1-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-7",
+        "weightClass": "Ironweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "91ad1ee9-c83d-443b-9151-1a114a2aa4a6",
+            "name": "Chase Gormley",
+            "shortName": "Gormley",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1750960334/o/CHASE_GORMLEY_400x533.png?1750960334",
+            "record": "1-2-0",
+            "winner": false
+          },
+          {
+            "id": "aec34463-9fb4-4fb4-a0c7-d6589e84a11f",
+            "name": "Lewis Rumsey",
+            "shortName": "Rumsey",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745347611/o/LEWIS_RUMSEY_400x533.png?1745347611",
+            "record": "2-6-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-8",
+        "weightClass": "Cruiserweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Caleb Joseph Avila",
+            "shortName": "Avila",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1762457295/o/CALEB_AVILA_AVATAR_400x533.png?1762457295",
+            "record": "1-3-0",
+            "winner": false
+          },
+          {
+            "id": "9760fb32-e86b-4602-a810-a23401cbc846",
+            "name": "James Delsid",
+            "shortName": "Delsid",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1796686115-1-50a6fe7f_JAMES_DELSID_AVATAR_400x533.png",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-9",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "38bc0808-594e-4863-841a-7611c2433ea0",
+            "name": "Caden Williams",
+            "shortName": "Williams",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "id": "01fb7b9d-da43-4867-ab1b-355398abf729",
+            "name": "Daniel Rivera",
+            "shortName": "Rivera",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-fight-night-palm-desert-10",
+        "weightClass": "Women Bantamweight",
+        "state": "pre",
+        "date": "2027-02-06T02:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "38bc0808-594e-4863-841a-7611c2433ea0",
+            "name": "Crystal Pittman",
+            "shortName": "Pittman",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1785513288/o/CRYSTAL_PITTMAN_AVATAR_400x533.png?1785513288",
+            "record": "3-5-0",
+            "winner": false
+          },
+          {
+            "id": "01fb7b9d-da43-4867-ab1b-355398abf729",
+            "name": "Marisol Ruelas",
+            "shortName": "Ruelas",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751490957/o/MARISOL_RUELAS_AVATAR_400x533.png?1751490957",
+            "record": "1-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      }
+    ]
+  },
+  {
+    "id": "bkfc-99-sheffield-bonner-vs-franco",
+    "name": "BKFC 99 Sheffield Bonner vs Franco",
+    "shortName": "BKFC 99",
+    "date": "2027-02-13T20:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco",
+    "venue": {
+      "city": "Sheffield"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-0",
+        "weightClass": "Lightweight Title",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "c610a062-e073-48f4-b6f3-b7a812b21a4c",
+            "name": "Ben Bonner",
+            "shortName": "Bonner",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1779906637/o/BEN_BONNER_AVATAR_400x533.png?1779906637",
+            "record": "6-2-0",
+            "rank": "C",
+            "winner": false
+          },
+          {
+            "id": "93151b90-12f6-4310-b95a-ee16f62dc090",
+            "name": "Rico Franco",
+            "shortName": "Franco",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751474368/o/RICO_FRANCO_400x533.png?1751474368",
+            "record": "11-3-0",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-1",
+        "weightClass": "Lightweight Title",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "85b94759-f2a0-4254-b515-85a267e5f005",
+            "name": "Jimmy Sweeney",
+            "shortName": "Sweeney",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1756405925/o/JIMMY_SWEENEY_AVATAR_400x533.png?1756405925",
+            "record": "30-6-0",
+            "winner": false
+          },
+          {
+            "id": "823bedfb-cd63-44ab-bad1-17f566aae126",
+            "name": "James Lilley",
+            "shortName": "Lilley",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747680355/o/JAMES_LILLEY_400x533.png?1747680355",
+            "record": "10-3-1",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-2",
+        "weightClass": "Featured Fight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "624a4788-4426-4eb1-874e-3893bff5f48b",
+            "name": "Matty Hodgson",
+            "shortName": "Hodgson",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1773339938/o/MATT_HODGSON_AVATAR_400x533.png?1773339938",
+            "record": "7-5-0",
+            "winner": false
+          },
+          {
+            "id": "eb6e7f90-3799-4e95-9667-73781101f527",
+            "name": "Leigh Cohoon",
+            "shortName": "Cohoon",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1786736022/o/LEIGH_COHOON_AVATAR_400x533.png?1786736022",
+            "record": "4-2-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-3",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "8b315b7b-d39c-4d13-a83b-b6e0bd2bedf7",
+            "name": "Tommy Hawthorn",
+            "shortName": "Hawthorn",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1763401032/o/TOMMY_HAWTHORN_AVATAR_400x533.png?1763401032",
+            "record": "2-0-0",
+            "winner": false
+          },
+          {
+            "id": "c7debc22-a05c-426a-92dc-01a79740ef53",
+            "name": "Dan Morel",
+            "shortName": "Morel",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792610366-1-9d3b1204_DAN_MOREL_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-4",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "0be9d567-072f-46cd-adc7-b857a6feaf4a",
+            "name": "Stew Martin",
+            "shortName": "Martin",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1770226597/o/STEW_MARTIN_AVATAR_400x533.png?1770226597",
+            "record": "2-1-0",
+            "winner": false
+          },
+          {
+            "id": "624c8d6c-2a7d-4ec6-bf5b-fe711e88e099",
+            "name": "Craig Kennerdale",
+            "shortName": "Kennerdale",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-5",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "0be9d567-072f-46cd-adc7-b857a6feaf4a",
+            "name": "Benjamin Lowe",
+            "shortName": "Lowe",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755815997/o/BEN_LOWE_AVATAR_400x533.png?1755815997",
+            "record": "1-2-0",
+            "winner": false
+          },
+          {
+            "id": "017e33ad-3b94-4f2f-9900-6fe5600ce59d",
+            "name": "Harry Bray",
+            "shortName": "Bray",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1784838225/o/HARRY_BRAY_AVATAR_400x533.png?1784838225",
+            "record": "1-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-6",
+        "weightClass": "Featherweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Kieran Bevan",
+            "shortName": "Bevan",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "name": "Sam Blakesley",
+            "shortName": "Blakesley",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-7",
+        "weightClass": "Bantamweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "name": "Hanan Nawaz",
+            "shortName": "Nawaz",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "name": "Garon Singh",
+            "shortName": "Singh",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-8",
+        "weightClass": "Women Flyweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "ed7cb142-db78-4928-ad66-221a36ec4b35",
+            "name": "Sally Mcdonald",
+            "shortName": "Mcdonald",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "name": "Dani Lee Ashfield",
+            "shortName": "Ashfield",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-9",
+        "weightClass": "Light Heavyweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "ed7cb142-db78-4928-ad66-221a36ec4b35",
+            "name": "Taz Vaznys",
+            "shortName": "Vaznys",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          },
+          {
+            "id": "061a1fa7-a45c-48ff-ab9f-01a589208dd4",
+            "name": "Patryk Fornalski",
+            "shortName": "Fornalski",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744594346/o/1744594346043_67d3131b3e5d8f044b2979ea_FORNALSKI_AVATAR_400x533_compressed.png?1744594346",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-10",
+        "weightClass": "Middleweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "24fb7925-1907-41b0-a6dc-0644122a3f55",
+            "name": "Joe Lister",
+            "shortName": "Lister",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1747679191/o/JOE_LISTER_400x533.png?1747679191",
+            "record": "3-1-0",
+            "winner": false
+          },
+          {
+            "id": "061a1fa7-a45c-48ff-ab9f-01a589208dd4",
+            "name": "Dylan Fail",
+            "shortName": "Fail",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1784833719/o/DYLAN_FAIL_AVATAR_400x533.png?1784833719",
+            "record": "1-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "bkfc-99-sheffield-bonner-vs-franco-11",
+        "weightClass": "Lightweight",
+        "state": "pre",
+        "date": "2027-02-13T20:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "f01bfe09-6085-481f-8086-0ec7d73f32f2",
+            "name": "Stevie Devenport",
+            "shortName": "Devenport",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1776197880/o/STEVIE_DEVENPORT_AVATAR_400x533.png?1776197880",
+            "record": "4-1-0",
+            "winner": false
+          },
+          {
+            "id": "9cd5fa7e-8a98-496e-b3cd-16f62d883c15",
+            "name": "Cory Hardy",
+            "shortName": "Hardy",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1763257681/o/CORY_HARDY_AVATAR_400x533.png?1763257681",
+            "record": "0-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      }
+    ]
+  },
+  {
+    "id": "knucklemania-vii",
+    "name": "BKFC Knucklemania VII",
+    "shortName": "BKFC Knucklemania VII",
+    "date": "2027-02-28T00:00:00.000Z",
+    "state": "pre",
+    "url": "https://www.bkfc.com/events/knucklemania-vii",
+    "venue": {
+      "city": "Kaseya Center"
+    },
+    "broadcast": "BKFC+ / DAZN",
+    "fights": [
+      {
+        "id": "knucklemania-vii-0",
+        "weightClass": "Heavyweight Title",
+        "state": "pre",
+        "date": "2027-02-28T00:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "7f1d6f90-1b56-4403-b536-cd972a8d01df",
+            "name": "Leonardo Perdomo",
+            "shortName": "Perdomo",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745034410/o/leo-perdomo-400x533.png?1745034410",
+            "record": "12-0-0",
+            "winner": false
+          },
+          {
+            "id": "c36806b6-55e7-41f6-b359-16b80e629be5",
+            "name": "Ben Rothwell",
+            "shortName": "Rothwell",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1744598134/o/1744598134079_67f93886d433ef76bc91c7d9_BEN_ROTHWELL_400x533_compressed.png?1744598134",
+            "record": "4-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": true,
+        "rounds": 5
+      },
+      {
+        "id": "knucklemania-vii-1",
+        "weightClass": "Welterweight Title",
+        "state": "pre",
+        "date": "2027-02-28T00:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "2bd4e0aa-239a-49cf-a673-f0cd706ae0d8",
+            "name": "Gorjan Slaveski",
+            "shortName": "Slaveski",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1793919972-1-84d4951f_GOGO_SLAVESKI_AVATAR_400x533.png",
+            "record": "9-1-0",
+            "winner": false
+          },
+          {
+            "id": "dda08c3f-89ce-4424-bd71-74594af5fe41",
+            "name": "Bryce Henry",
+            "shortName": "Henry",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1750959539/o/BRYCE_HENRY_400x533.png?1750959539",
+            "record": "9-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "knucklemania-vii-2",
+        "weightClass": "Featured Fight",
+        "state": "pre",
+        "date": "2027-02-28T00:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "d5dcf20d-9b45-4d74-bbc1-0d5cff196ea0",
+            "name": "Derek Brunson",
+            "shortName": "Brunson",
+            "photo": "https://static-media.gigcasters.com/images/gm4h/1792508170-1-e83cab45_DEREK_BRUNSON_AVATAR_400x533.png",
+            "record": "1-0-0",
+            "winner": false
+          },
+          {
+            "id": "e9763ddf-3103-4cdd-9d81-5cb9964cf51a",
+            "name": "Anthony Smith",
+            "shortName": "Smith",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1755717859/o/TBA_FIGHTER_AVATAR_400x533.png?1755717859",
+            "record": "0-0-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      },
+      {
+        "id": "knucklemania-vii-3",
+        "weightClass": "Ironweight Title",
+        "state": "pre",
+        "date": "2027-02-28T00:00:00.000Z",
+        "detail": "",
+        "fighters": [
+          {
+            "id": "d5dcf20d-9b45-4d74-bbc1-0d5cff196ea0",
+            "name": "Lorenzo Hunt",
+            "shortName": "Hunt",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1751315367/o/LORENZO_HUNT_400x533.png?1751315367",
+            "record": "14-2-0",
+            "winner": false
+          },
+          {
+            "id": "3b7e8da2-1279-4f16-9160-bc6770d51634",
+            "name": "Esteban Rodriguez",
+            "shortName": "Rodriguez",
+            "photo": "https://bkfc-cdn.gigcasters.com/a/881f5d0d-02d9-493b-b7ba-bced0210f9d9/39d1e984-6f40-4d73-a661-ad11c69477db/1745429942/o/ESTEBAN_RODRIGUEZ_400x533.png?1745429942",
+            "record": "7-1-0",
+            "winner": false
+          }
+        ],
+        "isMain": false,
+        "rounds": 5
+      }
+    ]
+  }
+]

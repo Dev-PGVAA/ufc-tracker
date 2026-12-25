@@ -12,7 +12,7 @@ const UNANNOUNCED = new Set(["TBA", "TBD"]);
 function resultLabel(fighter: Fighter, hasWinner: boolean, detail: string): string {
   if (hasWinner) return fighter.winner ? "Win" : "Loss";
   if (/no contest|could not continue|\bnc\b/i.test(detail)) return "NC";
-  if (/draw|decision/i.test(detail)) return "Draw";
+  if (/\bdraw\b/i.test(detail)) return "Draw";
   return "—";
 }
 
