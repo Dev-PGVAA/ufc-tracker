@@ -1,0 +1,27 @@
+name: Refresh league snapshots
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: octagon-pages-refresh
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Trigger the production Cloudflare Pages build
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_HOOK }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! "$DEPLOY_HOOK" =~ ^https://api\.cloudflare\.com/client/v4/pages/webhooks/deploy_hooks/[a-zA-Z0-9_-]+$ ]]; then
+            echo "::error::Set CLOUDFLARE_PAGES_DEPLOY_HOOK to the production Pages deploy hook"
+            exit 1
+          fi
+          status=$(curl --silent --show-error --max-time 45 --request POST --output /dev/null --write-out '%{http_code}' "$DEPLOY_HOOK")
+          [[ "$status" == 2?? ]] || { echo "::error::Pages returned HTTP $status"; exit 1; }

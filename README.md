@@ -1,8 +1,12 @@
+![Octagon·Live](assets/banner.png)
+
 # Octagon·Live
 
 A combat sports tracker for UFC, PFL, ONE Championship, OKTAGON MMA, BKFC and Real American Freestyle. Browse upcoming cards, check results, follow fighters and export events to your calendar. Dates and times appear in your local time zone.
 
 Built with Astro, React, Tailwind CSS and Framer Motion. The production site is static. No account, database or API key is required.
+
+![Saved fight card in offline mode](assets/screenshots/calendar.png)
 
 ## Quick start
 
@@ -45,3 +49,16 @@ The app displays saved cards immediately and checks for updates on a 30-minute i
 The application code is licensed under the [MIT License](LICENSE). The bundled [Barlow Condensed](public/fonts/OFL-Barlow.txt), [Inter](public/fonts/OFL-Inter.txt) and [Oswald](public/fonts/OFL-Oswald.txt) fonts use the SIL Open Font License.
 
 Promotion names, images and source content belong to their respective owners. Octagon·Live is an independent project with no affiliation with the listed promotions.
+
+## Scheduled deployment
+
+Connect the production branch to Cloudflare Pages at the domain root. Set
+Node to 24.14.0, pnpm to 10.28.0, build command to `pnpm build` and output
+directory to `dist`. Create a production deploy hook in Pages and save its
+URL as the GitHub Actions secret `CLOUDFLARE_PAGES_DEPLOY_HOOK`. Keep the URL private.
+
+Run **Refresh league snapshots** from Actions on the default branch. The
+workflow requests a fresh deployment at 00:17, 06:17, 12:17 and 18:17 UTC.
+A successful request confirms acceptance only. Check the Pages build log
+and the six deployed JSON files to verify freshness. A failed scraper stops
+the build so the previous successful deployment stays available.
